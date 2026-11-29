@@ -1,0 +1,50 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-11-29T09:15:19-03:00",
+  "fim": "2026-11-29T09:23:00-03:00",
+  "branch": "claude/pd-checagem-20261129-0915",
+  "publicou": [
+    "video-tumulo-l-inacio-da-silva-nao-e-de-lula",
+    "post-investigacao-internacional-eleicao-conta-imita-trump",
+    "flavio-nao-protocolou-impeachment-moraes-pedido-e-de-2025"
+  ],
+  "descartou": [
+    {
+      "tema": "Vídeo diz que o governo Trump pode prender Moraes a qualquer momento",
+      "motivo": "fonte-unica",
+      "pauta": "video-moraes-pode-ser-preso-governo-trump"
+    }
+  ],
+  "bloqueios": [
+    {
+      "host": "api.firecrawl.dev",
+      "erro": "outro",
+      "detalhe": "ferramenta sem permissão nesta execução"
+    },
+    {
+      "host": "g1.globo.com",
+      "erro": "outro",
+      "detalhe": "leitura recusada pela ferramenta de busca de páginas"
+    },
+    {
+      "host": "www.estadao.com.br",
+      "erro": "outro",
+      "detalhe": "leitura recusada pela ferramenta de busca de páginas"
+    },
+    {
+      "host": "noticias.uol.com.br",
+      "erro": "outro",
+      "detalhe": "leitura recusada pela ferramenta de busca de páginas"
+    },
+    {
+      "host": "www.bbc.com",
+      "erro": "outro",
+      "detalhe": "leitura recusada pela ferramenta de busca de páginas"
+    },
+    {
+      "host": "checamos.afp.com",
+      "erro": "http-403"
+    }
+  ],
+  "pr": null
+}
