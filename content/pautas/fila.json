@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T12:25:40-03:00",
+  "atualizadoEm": "2026-11-29T15:28:39-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2057,6 +2057,34 @@
       "ultimaRevisao": "2026-11-29T09:23:00-03:00",
       "status": "aberta",
       "falta": "abrir fontes primárias ou segunda checagem; ficou fora pelo limite de 3 por rodada"
+    },
+    {
+      "id": "taiwan-eleicoes-locais-28-novembro-2026",
+      "rotina": "noticias",
+      "tema": "Taiwan: partido governista avança nas eleições locais de 28/11 e China diz que resultado não muda a relação entre os dois lados",
+      "motivo": "numeros-divergentes",
+      "falta": "resultado oficial da comissão eleitoral (fontes citam 9 e 10 cidades e condados para o DPP, com recontagem pendente); ficou fora pelo limite de 2 por rodada",
+      "fontesAbertas": [
+        "https://focustaiwan.tw/politics/202611290008",
+        "https://focustaiwan.tw/politics/202611290010",
+        "https://www.taiwanplus.com/news/taiwan-news/politics/261129002/kmt-taipei-mayor-chiang-wan-an-wins-second-term-as-dpp-expands-local-footprint"
+      ],
+      "primeiraVezVisto": "2026-11-29T15:28:39-03:00",
+      "ultimaRevisao": "2026-11-29T15:28:39-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "kataguiri-pl-5996-plebiscito-salario-congresso",
+      "rotina": "noticias",
+      "tema": "PL 5996/2026, de Kim Kataguiri, condiciona aumento de salários e benefícios de deputados e senadores a plebiscito",
+      "motivo": "aguardando-fato",
+      "falta": "despacho às comissões ou outro andamento; ficou fora pelo limite de 2 por rodada",
+      "fontesAbertas": [
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660437"
+      ],
+      "primeiraVezVisto": "2026-11-29T15:28:39-03:00",
+      "ultimaRevisao": "2026-11-29T15:28:39-03:00",
+      "status": "aberta"
     }
   ]
 }
