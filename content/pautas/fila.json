@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T09:23:00-03:00",
+  "atualizadoEm": "2026-11-29T09:26:11-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -1956,9 +1956,9 @@
         "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro"
       ],
       "primeiraVezVisto": "2026-11-27T18:20:20-03:00",
-      "ultimaRevisao": "2026-11-28T21:20:18-03:00",
-      "status": "aberta",
-      "falta": "bandeira verde anunciada em 27/11 (Agência Brasil); ficou fora em 28/11 pelo limite de 2 por rodada"
+      "ultimaRevisao": "2026-11-29T09:26:11-03:00",
+      "status": "publicada",
+      "slug": "conta-de-luz-dezembro-sem-taxa-extra"
     },
     {
       "id": "livro-dinheiro-eleicoes-e-poder-carazza",
@@ -1994,7 +1994,7 @@
         "https://www.correiobraziliense.com.br/politica/2026/11/7546037-alckmin-aceita-convite-para-ministerio-da-seguranca-publica.html"
       ],
       "primeiraVezVisto": "2026-11-28T21:20:18-03:00",
-      "ultimaRevisao": "2026-11-28T21:20:18-03:00",
+      "ultimaRevisao": "2026-11-29T09:26:11-03:00",
       "status": "aberta",
       "falta": "anúncio oficial do Planalto ou confirmação do vice-presidente"
     },
@@ -2028,7 +2028,18 @@
       "falta": "resultado oficial da votação, com fonte do governo espanhol ou dois veículos",
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-11-29T06:20:18-03:00",
-      "ultimaRevisao": "2026-11-29T06:20:18-03:00",
+      "ultimaRevisao": "2026-11-29T09:26:11-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "equador-eleicoes-locais-29-novembro-2026",
+      "rotina": "noticias",
+      "tema": "Equador vota em eleições locais para prefeitos e governadores em 29/11",
+      "motivo": "aguardando-fato",
+      "falta": "resultado da votação, com fonte do conselho eleitoral equatoriano ou dois veículos",
+      "fontesAbertas": [],
+      "primeiraVezVisto": "2026-11-29T09:26:11-03:00",
+      "ultimaRevisao": "2026-11-29T09:26:11-03:00",
       "status": "aberta"
     },
     {

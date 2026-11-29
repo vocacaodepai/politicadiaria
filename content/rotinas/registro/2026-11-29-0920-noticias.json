@@ -1,0 +1,19 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-11-29T09:20:19-03:00",
+  "fim": "2026-11-29T09:26:11-03:00",
+  "branch": "claude/pd-noticias-20261129-0920",
+  "publicou": ["stf-brb-libera-316-milhoes-master", "conta-de-luz-dezembro-sem-taxa-extra"],
+  "descartou": [
+    {
+      "tema": "Equador vota em eleições locais para prefeitos e governadores em 29/11",
+      "motivo": "aguardando-fato",
+      "pauta": "equador-eleicoes-locais-29-novembro-2026"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.poder360.com.br", "erro": "outro", "detalhe": "leitor de páginas não acessa o domínio" },
+    { "host": "www.band.com.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
