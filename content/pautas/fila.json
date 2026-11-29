@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T09:26:11-03:00",
+  "atualizadoEm": "2026-11-29T12:25:40-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2025,10 +2025,13 @@
       "rotina": "noticias",
       "tema": "Espanha vota em eleições gerais antecipadas em 29/11; apuração a partir da noite",
       "motivo": "aguardando-fato",
-      "falta": "resultado oficial da votação, com fonte do governo espanhol ou dois veículos",
-      "fontesAbertas": [],
+      "falta": "resultado oficial da votação (participação até as 14h já publicada em espanha-vota-participacao-recorde-14h)",
+      "fontesAbertas": [
+        "https://www.eldebate.com/espana/20261129/participacion-elecciones-generales-29n-alcanza-456-1400-horas_485552.html",
+        "https://www.madridactual.es/nacional/politica-nacional/elecciones-generales-29n-directo-participacion-escrutinio-resultados-20261129-8131110.html"
+      ],
       "primeiraVezVisto": "2026-11-29T06:20:18-03:00",
-      "ultimaRevisao": "2026-11-29T09:26:11-03:00",
+      "ultimaRevisao": "2026-11-29T12:25:40-03:00",
       "status": "aberta"
     },
     {

@@ -1,0 +1,14 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-11-29T12:20:05-03:00",
+  "fim": "2026-11-29T12:26:00-03:00",
+  "branch": "claude/pd-noticias-20261129-1220",
+  "publicou": ["edinho-pt-rejeita-anistia-golpe-reuniao-pl", "espanha-vota-participacao-recorde-14h"],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "www.interior.gob.es", "erro": "http-403" },
+    { "host": "www.telecinco.es", "erro": "http-403" },
+    { "host": "www.rtp.pt", "erro": "outro", "detalhe": "resposta 406" }
+  ],
+  "pr": null
+}
