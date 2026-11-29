@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T15:28:39-03:00",
+  "atualizadoEm": "2026-11-29T18:38:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2025,14 +2025,15 @@
       "rotina": "noticias",
       "tema": "Espanha vota em eleições gerais antecipadas em 29/11; apuração a partir da noite",
       "motivo": "aguardando-fato",
-      "falta": "resultado oficial da votação (participação até as 14h já publicada em espanha-vota-participacao-recorde-14h)",
+      "falta": "publicada a parcial de 84,05%; resultado final segue em pauta própria",
       "fontesAbertas": [
         "https://www.eldebate.com/espana/20261129/participacion-elecciones-generales-29n-alcanza-456-1400-horas_485552.html",
         "https://www.madridactual.es/nacional/politica-nacional/elecciones-generales-29n-directo-participacion-escrutinio-resultados-20261129-8131110.html"
       ],
       "primeiraVezVisto": "2026-11-29T06:20:18-03:00",
-      "ultimaRevisao": "2026-11-29T12:25:40-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-11-29T18:38:00-03:00",
+      "status": "publicada",
+      "slug": "espanha-pp-vox-maioria-apuracao-parcial"
     },
     {
       "id": "equador-eleicoes-locais-29-novembro-2026",
@@ -2084,6 +2085,33 @@
       ],
       "primeiraVezVisto": "2026-11-29T15:28:39-03:00",
       "ultimaRevisao": "2026-11-29T15:28:39-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "espanha-resultado-final-investidura-2026",
+      "rotina": "noticias",
+      "tema": "Espanha: resultado final da eleição de 29/11, falas de Feijóo, Sánchez e Abascal e caminho da investidura",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://theobjective.com/espana/politica/2026-11-29/eleccions-generales-29-n-directo-urnas-gobierno/directo/",
+        "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html"
+      ],
+      "falta": "apuração concluída e declarações dos líderes sobre o resultado",
+      "primeiraVezVisto": "2026-11-29T18:38:00-03:00",
+      "ultimaRevisao": "2026-11-29T18:38:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "michelle-contas-campanha-mpe-tre-df",
+      "rotina": "noticias",
+      "tema": "MPE pede ao TRE-DF a desaprovação das contas de campanha de Michelle Bolsonaro ao Senado",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.cnnbrasil.com.br/politica/mpe-ve-irregularidades-graves-e-pede-rejeicao-das-contas-de-michelle/"
+      ],
+      "falta": "abrir segunda fonte independente (a busca indicou outros veículos); ficou fora pelo limite de 2 por rodada",
+      "primeiraVezVisto": "2026-11-29T18:38:00-03:00",
+      "ultimaRevisao": "2026-11-29T18:38:00-03:00",
       "status": "aberta"
     }
   ]

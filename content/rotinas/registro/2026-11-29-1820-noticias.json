@@ -1,0 +1,28 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-11-29T18:20:27-03:00",
+  "fim": "2026-11-29T18:39:00-03:00",
+  "branch": "claude/pd-noticias-20261129-1820",
+  "publicou": [
+    "espanha-pp-vox-maioria-apuracao-parcial",
+    "fachin-inadequado-sugerir-nomes-vaga-stf"
+  ],
+  "descartou": [
+    {
+      "tema": "Parecer do MPE contra as contas de campanha de Michelle Bolsonaro",
+      "motivo": "fonte-unica",
+      "pauta": "michelle-contas-campanha-mpe-tre-df"
+    },
+    {
+      "tema": "Resultado final da eleição na Espanha e investidura",
+      "motivo": "aguardando-fato",
+      "pauta": "espanha-resultado-final-investidura-2026"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.agazeta.com.br", "erro": "http-403" },
+    { "host": "resultados.29neleccionesgenerales.es", "erro": "http-403" },
+    { "host": "www.rtve.es", "erro": "outro", "detalhe": "leitura recusada pela ferramenta" }
+  ],
+  "pr": null
+}
