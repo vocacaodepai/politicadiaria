@@ -1,0 +1,19 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-11-29T06:20:18-03:00",
+  "fim": "2026-11-29T06:29:51-03:00",
+  "branch": "claude/pd-noticias-20261129-0620",
+  "publicou": ["pf-prende-augusto-lima-ordem-fachin", "valdemar-lula-indulto-8-de-janeiro"],
+  "descartou": [
+    {
+      "tema": "Espanha vota em eleições gerais antecipadas em 29/11; apuração a partir da noite",
+      "motivo": "aguardando-fato",
+      "pauta": "espanha-eleicoes-gerais-29-novembro-2026"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.cnnbrasil.com.br", "erro": "http-5xx", "detalhe": "página inicial" },
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "leitor de páginas não acessa o domínio" }
+  ],
+  "pr": null
+}
