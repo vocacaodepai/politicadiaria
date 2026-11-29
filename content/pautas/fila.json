@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T04:47:30-03:00",
+  "atualizadoEm": "2026-11-29T06:29:51-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2018,6 +2018,17 @@
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-11-29T04:47:30-03:00",
       "ultimaRevisao": "2026-11-29T04:47:30-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "espanha-eleicoes-gerais-29-novembro-2026",
+      "rotina": "noticias",
+      "tema": "Espanha vota em eleições gerais antecipadas em 29/11; apuração a partir da noite",
+      "motivo": "aguardando-fato",
+      "falta": "resultado oficial da votação, com fonte do governo espanhol ou dois veículos",
+      "fontesAbertas": [],
+      "primeiraVezVisto": "2026-11-29T06:20:18-03:00",
+      "ultimaRevisao": "2026-11-29T06:20:18-03:00",
       "status": "aberta"
     }
   ]
