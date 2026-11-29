@@ -1,0 +1,32 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-11-29T04:30:29-03:00",
+  "fim": "2026-11-29T04:48:00-03:00",
+  "branch": "claude/pd-livros-20261129-0430",
+  "publicou": [
+    "vicios-privados-beneficios-publicos-giannetti",
+    "continente-selvagem-keith-lowe-zahar",
+    "china-sacode-o-mundo-kynge-globo"
+  ],
+  "descartou": [
+    {
+      "tema": "Resenha de Declínio e Queda do Império Otomano, de Alan Palmer (Globo Livros, ISBN 9788525053619)",
+      "motivo": "fonte-unica",
+      "pauta": "livro-declinio-e-queda-do-imperio-otomano-palmer"
+    },
+    {
+      "tema": "Resenha de Cinco Dias em Londres, de John Lukacs (Zahar, 2001, ISBN 9788571106123)",
+      "motivo": "fonte-bloqueada",
+      "pauta": "livro-cinco-dias-em-londres-lukacs"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "http-5xx", "detalhe": "WebFetch recebeu HTTP 503 e curl recebeu página curta de verificação; capas vieram da Open Library" },
+    { "host": "www.newcriterion.com", "erro": "http-403" },
+    { "host": "www.scmp.com", "erro": "http-403" },
+    { "host": "boingboing.net", "erro": "http-403" },
+    { "host": "www.econ.puc-rio.br", "erro": "outro", "detalhe": "conexão recusada" },
+    { "host": "www.googleapis.com", "erro": "http-429" }
+  ],
+  "pr": null
+}
