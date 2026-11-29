@@ -389,12 +389,12 @@
       "motivo": "fonte-unica",
       "fontesAbertas": [
         "https://www.agencialupa.org/noticias/2026/11/13/foto-nao-mostra-protesto-de-1-milhao-de-pessoas-contra-o-governo-milei/",
-        "https://checamos.afp.com/doc.afp.com.D6WV7NQ"
+        "https://www.fastcheck.cl/2026/11/05/esta-imagen-de-una-multitud-en-argentina-no-corresponde-a-protestas-contra-milei-es-de-las-celebraciones-tras-el-mundial-2022/"
       ],
       "primeiraVezVisto": "2026-11-13T13:50:42-03:00",
-      "ultimaRevisao": "2026-11-29T09:23:00-03:00",
-      "status": "aberta",
-      "falta": "a checagem da AFP não abriu em 27/11 à noite; reabrir ou achar outra segunda fonte"
+      "ultimaRevisao": "2026-11-29T18:27:00-03:00",
+      "status": "publicada",
+      "slug": "foto-multidao-obelisco-copa-2022-nao-protesto-milei"
     },
     {
       "id": "agu-parecer-adpf-1362-psd-segundo-turno-rio",
@@ -1820,9 +1820,9 @@
         "https://noticias.uol.com.br/confere/ultimas-noticias/2026/11/24/globo-nao-noticiou-que-nicolas-maduro-negocia-delacao-premiada-nos-eua.ghtm"
       ],
       "primeiraVezVisto": "2026-11-26T18:30:00-03:00",
-      "ultimaRevisao": "2026-11-27T18:26:00-03:00",
-      "status": "aberta",
-      "falta": "segunda checagem já aberta; ficou fora pelo limite de 3 por rodada"
+      "ultimaRevisao": "2026-11-29T18:27:00-03:00",
+      "status": "publicada",
+      "slug": "maduro-delacao-lula-letreiro-inserido-reportagem-jornal-nacional"
     },
     {
       "id": "cmo-relatorio-preliminar-ploa-2027-corte-2-09-bilhoes",
@@ -2052,12 +2052,14 @@
       "tema": "Vídeo diz que o governo Trump pode prender Moraes a qualquer momento (Aos Fatos: falso, trecho é de julho de 2025)",
       "motivo": "fonte-unica",
       "fontesAbertas": [
-        "https://www.aosfatos.org/noticias/trump-prender-moraes/"
+        "https://www.aosfatos.org/noticias/trump-prender-moraes/",
+        "https://ofac.treasury.gov/recent-actions/20251212",
+        "https://home.treasury.gov/news/press-releases/sb0257"
       ],
       "primeiraVezVisto": "2026-11-29T09:23:00-03:00",
-      "ultimaRevisao": "2026-11-29T09:23:00-03:00",
-      "status": "aberta",
-      "falta": "abrir fontes primárias ou segunda checagem; ficou fora pelo limite de 3 por rodada"
+      "ultimaRevisao": "2026-11-29T18:27:00-03:00",
+      "status": "publicada",
+      "slug": "moraes-prisao-trump-qualquer-momento-audio-beattie"
     },
     {
       "id": "taiwan-eleicoes-locais-28-novembro-2026",
@@ -2085,6 +2087,32 @@
       ],
       "primeiraVezVisto": "2026-11-29T15:28:39-03:00",
       "ultimaRevisao": "2026-11-29T15:28:39-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "boato-trump-soldados-americanos-brasil-pos-eleicao",
+      "rotina": "checagem",
+      "tema": "Publicação diz que Trump enviou soldados americanos ao Brasil depois da eleição de Lula (Boatos.org: falso)",
+      "motivo": "fonte-unica",
+      "falta": "segunda checagem sobre a mesma publicação ou fonte oficial aberta; ficou fora do limite de 3 por rodada",
+      "fontesAbertas": [
+        "https://www.boatos.org/politica/donald-trump-enviou-soldados-dos-estados-unidos-ao-brasil-apos-a-eleicao-de-lula.html"
+      ],
+      "primeiraVezVisto": "2026-11-29T18:27:00-03:00",
+      "ultimaRevisao": "2026-11-29T18:27:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "boato-posse-lula-40-milhoes-caches-artistas",
+      "rotina": "checagem",
+      "tema": "Postagens dizem que a posse de Lula custará R$ 40 milhões em cachês de artistas internacionais (Boatos.org: sem comprovação)",
+      "motivo": "fonte-unica",
+      "falta": "orçamento ou nota oficial sobre a posse, ou segunda checagem aberta",
+      "fontesAbertas": [
+        "https://www.boatos.org/politica/posse-de-lula-vai-custar-r-40-milhoes-em-caches-de-artistas-internacionais.html"
+      ],
+      "primeiraVezVisto": "2026-11-29T18:27:00-03:00",
+      "ultimaRevisao": "2026-11-29T18:27:00-03:00",
       "status": "aberta"
     },
     {
