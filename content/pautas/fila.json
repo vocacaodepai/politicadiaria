@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T05:16:10-03:00",
+  "atualizadoEm": "2026-11-28T21:30:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -1952,11 +1952,13 @@
       "rotina": "noticias",
       "tema": "Aneel: bandeira tarifária das contas de luz de dezembro de 2026, com anúncio previsto no calendário para 27/11",
       "motivo": "aguardando-fato",
-      "fontesAbertas": [],
+      "fontesAbertas": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro"
+      ],
       "primeiraVezVisto": "2026-11-27T18:20:20-03:00",
-      "ultimaRevisao": "2026-11-27T18:20:20-03:00",
+      "ultimaRevisao": "2026-11-28T21:20:18-03:00",
       "status": "aberta",
-      "falta": "anúncio oficial da Aneel ou reportagem com a cor da bandeira"
+      "falta": "bandeira verde anunciada em 27/11 (Agência Brasil); ficou fora em 28/11 pelo limite de 2 por rodada"
     },
     {
       "id": "livro-dinheiro-eleicoes-e-poder-carazza",
@@ -1982,6 +1984,19 @@
       "primeiraVezVisto": "2026-11-28T05:16:10-03:00",
       "ultimaRevisao": "2026-11-28T05:16:10-03:00",
       "status": "aberta"
+    },
+    {
+      "id": "alckmin-convite-ministerio-seguranca-publica",
+      "rotina": "noticias",
+      "tema": "Relato de que Alckmin aceitou convite para o Ministério da Segurança Pública; assessoria do vice-presidente nega",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://www.correiobraziliense.com.br/politica/2026/11/7546037-alckmin-aceita-convite-para-ministerio-da-seguranca-publica.html"
+      ],
+      "primeiraVezVisto": "2026-11-28T21:20:18-03:00",
+      "ultimaRevisao": "2026-11-28T21:20:18-03:00",
+      "status": "aberta",
+      "falta": "anúncio oficial do Planalto ou confirmação do vice-presidente"
     }
   ]
 }

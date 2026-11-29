@@ -1,0 +1,15 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-11-28T21:20:18-03:00",
+  "fim": "2026-11-28T21:30:00-03:00",
+  "branch": "claude/pd-noticias-20261128-2120",
+  "publicou": ["stf-sumula-pautas-bomba-julgamento-dezembro", "lula-defende-trabuco-criticas-psol"],
+  "descartou": [
+    { "tema": "Alckmin no Ministério da Segurança Pública (assessoria do vice nega)", "motivo": "aguardando-fato", "pauta": "alckmin-convite-ministerio-seguranca-publica" }
+  ],
+  "bloqueios": [
+    { "host": "redeondadigital.com.br", "erro": "http-403" },
+    { "host": "esbrasil.com.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
