@@ -1,0 +1,30 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-11-29T18:15:19-03:00",
+  "fim": "2026-11-29T18:27:00-03:00",
+  "branch": "claude/pd-checagem-20261129-1815",
+  "publicou": [
+    "foto-multidao-obelisco-copa-2022-nao-protesto-milei",
+    "maduro-delacao-lula-letreiro-inserido-reportagem-jornal-nacional",
+    "moraes-prisao-trump-qualquer-momento-audio-beattie"
+  ],
+  "descartou": [
+    {
+      "tema": "Publicação diz que Trump enviou soldados americanos ao Brasil depois da eleição",
+      "motivo": "fonte-unica",
+      "pauta": "boato-trump-soldados-americanos-brasil-pos-eleicao"
+    },
+    {
+      "tema": "Postagens dizem que a posse de Lula custará R$ 40 milhões em cachês de artistas internacionais",
+      "motivo": "fonte-unica",
+      "pauta": "boato-posse-lula-40-milhoes-caches-artistas"
+    }
+  ],
+  "bloqueios": [
+    {
+      "host": "www.justicaeleitoral.jus.br",
+      "erro": "http-403"
+    }
+  ],
+  "pr": null
+}
