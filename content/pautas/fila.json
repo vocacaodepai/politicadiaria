@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T09:27:00-03:00",
+  "atualizadoEm": "2026-11-30T12:28:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2178,13 +2178,15 @@
       "rotina": "noticias",
       "tema": "Pedro Sánchez deixa a liderança do Partido Socialista espanhol e o mandato parlamentar em 30/11",
       "motivo": "aguardando-fato",
-      "falta": "abrir segunda fonte; ficou fora pelo limite de 2 por rodada e pela prioridade ao Brasil",
       "fontesAbertas": [
-        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/sanchez-renuncia-lideranca-do-partido-socialista-espanhol"
+        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/sanchez-renuncia-lideranca-do-partido-socialista-espanhol",
+        "https://www.infobae.com/espana/2026/11/30/pedro-sanchez-dimite-deja-su-cargo-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29n/",
+        "https://www.tiempoar.com.ar/ta_article/pedro-sanchez-renuncio-a-la-direccion-del-psoe-y-no-asumira-su-banca-de-diputado"
       ],
       "primeiraVezVisto": "2026-11-30T09:20:19-03:00",
-      "ultimaRevisao": "2026-11-30T09:20:19-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-11-30T12:20:19-03:00",
+      "status": "publicada",
+      "slug": "sanchez-deixa-lideranca-psoe-gestora"
     }
   ]
 }
