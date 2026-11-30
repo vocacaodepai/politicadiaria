@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-11-30T12:20:19-03:00",
+  "fim": "2026-11-30T12:28:00-03:00",
+  "branch": "claude/pd-noticias-20261130-1220",
+  "publicou": ["dino-reforco-federal-fogo-para-maranhao", "sanchez-deixa-lideranca-psoe-gestora"],
+  "descartou": [],
+  "bloqueios": [{ "host": "lasillarota.com", "erro": "http-403" }],
+  "pr": null
+}
