@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T06:28:27-03:00",
+  "atualizadoEm": "2026-11-30T09:25:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2155,6 +2155,32 @@
       ],
       "primeiraVezVisto": "2026-11-30T04:44:08-03:00",
       "ultimaRevisao": "2026-11-30T04:44:08-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "stf-estudo-reajuste-subsidio-ministros-2026",
+      "rotina": "noticias",
+      "tema": "STF avalia enviar ao Congresso projeto de reajuste do subsídio dos ministros, teto do funcionalismo",
+      "motivo": "aguardando-fato",
+      "falta": "decisão de Fachin sobre sessão administrativa ou envio do projeto; segunda apuração independente além da coluna do UOL",
+      "fontesAbertas": [
+        "https://www.em.com.br/politica/2026/11/7546456-stf-estuda-reajuste-de-salario-para-ministros.html"
+      ],
+      "primeiraVezVisto": "2026-11-30T09:20:19-03:00",
+      "ultimaRevisao": "2026-11-30T09:20:19-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "sanchez-renuncia-lideranca-psoe-30-novembro",
+      "rotina": "noticias",
+      "tema": "Pedro Sánchez deixa a liderança do Partido Socialista espanhol e o mandato parlamentar em 30/11",
+      "motivo": "aguardando-fato",
+      "falta": "abrir segunda fonte; ficou fora pelo limite de 2 por rodada e pela prioridade ao Brasil",
+      "fontesAbertas": [
+        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/sanchez-renuncia-lideranca-do-partido-socialista-espanhol"
+      ],
+      "primeiraVezVisto": "2026-11-30T09:20:19-03:00",
+      "ultimaRevisao": "2026-11-30T09:20:19-03:00",
       "status": "aberta"
     }
   ]
