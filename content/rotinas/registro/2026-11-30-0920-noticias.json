@@ -1,0 +1,23 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-11-30T09:20:19-03:00",
+  "fim": "2026-11-30T09:25:30-03:00",
+  "branch": "claude/pd-noticias-20261130-0920",
+  "publicou": ["valdemar-cancela-encontro-planalto-oposicao", "endividamento-outubro-maior-nivel-desde-2021"],
+  "descartou": [
+    {
+      "tema": "STF avalia projeto de reajuste do subsídio dos ministros",
+      "motivo": "aguardando-fato",
+      "pauta": "stf-estudo-reajuste-subsidio-ministros-2026"
+    },
+    {
+      "tema": "Sánchez deixa a liderança do Partido Socialista espanhol",
+      "motivo": "aguardando-fato",
+      "pauta": "sanchez-renuncia-lideranca-psoe-30-novembro"
+    }
+  ],
+  "bloqueios": [
+    { "host": "api.firecrawl.dev", "erro": "outro", "detalhe": "busca negada pela permissão do servidor; usada outra busca" }
+  ],
+  "pr": null
+}
