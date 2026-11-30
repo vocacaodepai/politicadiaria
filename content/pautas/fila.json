@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T18:38:00-03:00",
+  "atualizadoEm": "2026-11-29T21:33:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2043,7 +2043,7 @@
       "falta": "resultado da votação, com fonte do conselho eleitoral equatoriano ou dois veículos",
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-11-29T09:26:11-03:00",
-      "ultimaRevisao": "2026-11-29T09:26:11-03:00",
+      "ultimaRevisao": "2026-11-29T21:20:23-03:00",
       "status": "aberta"
     },
     {
@@ -2126,8 +2126,9 @@
       ],
       "falta": "apuração concluída e declarações dos líderes sobre o resultado",
       "primeiraVezVisto": "2026-11-29T18:38:00-03:00",
-      "ultimaRevisao": "2026-11-29T18:38:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-11-29T21:20:23-03:00",
+      "status": "publicada",
+      "slug": "sanchez-reconhece-derrota-feijoo-comemora"
     },
     {
       "id": "michelle-contas-campanha-mpe-tre-df",
@@ -2139,8 +2140,9 @@
       ],
       "falta": "abrir segunda fonte independente (a busca indicou outros veículos); ficou fora pelo limite de 2 por rodada",
       "primeiraVezVisto": "2026-11-29T18:38:00-03:00",
-      "ultimaRevisao": "2026-11-29T18:38:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-11-29T21:20:23-03:00",
+      "status": "publicada",
+      "slug": "michelle-contas-campanha-mpe-tre-df"
     }
   ]
 }
