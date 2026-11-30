@@ -1,0 +1,34 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-11-30T09:15:17-03:00",
+  "fim": "2026-11-30T09:28:00-03:00",
+  "branch": "claude/pd-checagem-20261130-0915",
+  "publicou": [
+    "pl-mercados-digitais-censura-governo-texto-trata-de-concorrencia",
+    "escala-5x2-uma-falta-nao-autoriza-desconto-de-quatro-dias",
+    "soldados-eua-treino-no-panama-nao-envio-ao-brasil"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    {
+      "host": "www.camara.leg.br",
+      "erro": "http-429",
+      "detalhe": "leitor de páginas recusado por limite; documento aberto por download direto"
+    },
+    {
+      "host": "www.in.gov.br",
+      "erro": "outro",
+      "detalhe": "conexão interrompida ao abrir a portaria"
+    },
+    {
+      "host": "pesquisa.in.gov.br",
+      "erro": "outro",
+      "detalhe": "conexão interrompida"
+    },
+    {
+      "host": "www.southcom.mil",
+      "erro": "http-403"
+    }
+  ],
+  "pr": null
+}
