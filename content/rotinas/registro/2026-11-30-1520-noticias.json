@@ -1,0 +1,26 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-11-30T15:20:19-03:00",
+  "fim": "2026-11-30T15:28:12-03:00",
+  "branch": "claude/pd-noticias-20261130-1520",
+  "publicou": ["caged-outubro-2026-emprego-formal", "sarkozy-condenado-apelacao-libia"],
+  "descartou": [
+    {
+      "tema": "Comissão especial da Câmara adia para quarta-feira a votação do parecer sobre redução da maioridade penal",
+      "motivo": "aguardando-fato",
+      "pauta": "maioridade-penal-comissao-especial-adia-voto-30-novembro"
+    },
+    {
+      "tema": "Deputada pagará R$ 100 mil para encerrar ação sobre assédio eleitoral",
+      "motivo": "aguardando-fato",
+      "pauta": "deputada-acordo-100-mil-assedio-eleitoral-30-novembro"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.moneytimes.com.br", "erro": "http-403" },
+    { "host": "www.ouest-france.fr", "erro": "http-403" },
+    { "host": "www.marinha.mil.br", "erro": "http-403" },
+    { "host": "www.poder360.com.br", "erro": "outro", "detalhe": "leitor de páginas recusou o endereço" }
+  ],
+  "pr": null
+}
