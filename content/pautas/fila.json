@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T06:28:27-03:00",
+  "atualizadoEm": "2026-11-30T09:27:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -1735,9 +1735,10 @@
         "https://www.agencialupa.org/verificacao/2026/11/25/fim-da-escala-6x1-nao-altera-regras-de-desconto-por-falta-injustificada/"
       ],
       "primeiraVezVisto": "2026-11-26T09:24:00-03:00",
-      "ultimaRevisao": "2026-11-26T18:30:00-03:00",
-      "status": "aberta",
-      "falta": "Portaria MTE 2.041/2026 no Diário Oficial (não abriu em 26/11) e regra de desconto por falta em fonte oficial"
+      "ultimaRevisao": "2026-11-30T09:27:00-03:00",
+      "status": "publicada",
+      "falta": "Portaria MTE 2.041/2026 no Diário Oficial (não abriu em 26/11) e regra de desconto por falta em fonte oficial",
+      "slug": "escala-5x2-uma-falta-nao-autoriza-desconto-de-quatro-dias"
     },
     {
       "id": "post-stf-medicamentos-fora-do-sus-decisao-antiga",
@@ -1763,9 +1764,10 @@
         "https://www.aosfatos.org/noticias/pl-mercados-digitais-censura/"
       ],
       "primeiraVezVisto": "2026-11-26T09:24:00-03:00",
-      "ultimaRevisao": "2026-11-26T09:24:00-03:00",
-      "status": "aberta",
-      "falta": "leitura do substitutivo no portal da Câmara"
+      "ultimaRevisao": "2026-11-30T09:27:00-03:00",
+      "status": "publicada",
+      "falta": "leitura do substitutivo no portal da Câmara",
+      "slug": "pl-mercados-digitais-censura-governo-texto-trata-de-concorrencia"
     },
     {
       "id": "stf-piso-magisterio-temas-1218-1324",
@@ -2099,8 +2101,9 @@
         "https://www.boatos.org/politica/donald-trump-enviou-soldados-dos-estados-unidos-ao-brasil-apos-a-eleicao-de-lula.html"
       ],
       "primeiraVezVisto": "2026-11-29T18:27:00-03:00",
-      "ultimaRevisao": "2026-11-29T18:27:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-11-30T09:27:00-03:00",
+      "status": "publicada",
+      "slug": "soldados-eua-treino-no-panama-nao-envio-ao-brasil"
     },
     {
       "id": "boato-posse-lula-40-milhoes-caches-artistas",
