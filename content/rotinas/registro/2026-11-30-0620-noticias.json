@@ -1,0 +1,18 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-11-30T06:20:20-03:00",
+  "fim": "2026-11-30T06:28:27-03:00",
+  "branch": "claude/pd-noticias-20261130-0620",
+  "publicou": [
+    "morre-eunicio-oliveira-ex-presidente-senado",
+    "chanceler-venezuela-blanco-visita-brasilia"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "www.poder360.com.br", "erro": "outro", "detalhe": "leitura recusada pela ferramenta" },
+    { "host": "revistaoeste.com", "erro": "http-403" },
+    { "host": "esbrasil.com.br", "erro": "http-403" },
+    { "host": "www.planalto.gov.br", "erro": "timeout" }
+  ],
+  "pr": null
+}
