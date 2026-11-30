@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T15:28:12-03:00",
+  "atualizadoEm": "2026-11-30T18:27:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2212,6 +2212,47 @@
       ],
       "primeiraVezVisto": "2026-11-30T15:20:19-03:00",
       "ultimaRevisao": "2026-11-30T15:20:19-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "boato-moraes-preso-aeroporto-30-novembro",
+      "rotina": "checagem",
+      "tema": "Post diz que Moraes foi preso em aeroporto ao tentar fugir do Brasil (Lupa: falso)",
+      "motivo": "fonte-unica",
+      "falta": "segunda fonte independente aberta; ficou fora do limite de 3 por rodada",
+      "fontesAbertas": [
+        "https://www.agencialupa.org/verificacao/2026/11/30/alexandre-de-moraes-nao-foi-preso-em-aeroporto-ao-tentar-fugir-do-brasil/"
+      ],
+      "primeiraVezVisto": "2026-11-30T18:15:18-03:00",
+      "ultimaRevisao": "2026-11-30T18:27:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-preco-peru-2025-atribuido-eleicao",
+      "rotina": "checagem",
+      "tema": "Vídeo de 2025 com peru a cerca de R$ 500 a peça é atribuído ao resultado da eleição (Estadão Verifica: enganoso)",
+      "motivo": "fonte-unica",
+      "falta": "fonte independente aberta; a Gazeta do Paraná repete a simulação do Estadão Verifica",
+      "fontesAbertas": [
+        "https://www.terra.com.br/noticias/brasil/politica/postagem-que-atribui-preco-do-peru-a-resultado-da-eleicao-presidencial-usa-video-de-2025,b8c2110a6a2964026161909ff69367b8mfrv390g.html",
+        "https://gazetadoparana.com.br/publico/checagem-video-do-peru-de-r-500-e-de-2025-e-voltou-a-circular-apos-a-eleicao"
+      ],
+      "primeiraVezVisto": "2026-11-30T18:15:18-03:00",
+      "ultimaRevisao": "2026-11-30T18:27:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-sintetico-bolsonaro-comendo-no-hospital",
+      "rotina": "checagem",
+      "tema": "Vídeo sintético mostra Jair Bolsonaro comendo no hospital; publicado por Carlos Bolsonaro em 27/11",
+      "motivo": "sem-angulo",
+      "falta": "checagem aberta que mostre o vídeo circulando como gravação real",
+      "fontesAbertas": [
+        "https://estadodoparaonline.com/carlos-bolsonaro-publica-video-feito-com-inteligencia-artificial-que-simula-recuperacao-do-pai",
+        "https://ligadanoticia.com.br/politica/carlos-bolsonaro-usa-imagem-antiga-para-criar-video-de-jair-bolsonaro-em-hospital/"
+      ],
+      "primeiraVezVisto": "2026-11-30T18:15:18-03:00",
+      "ultimaRevisao": "2026-11-30T18:27:00-03:00",
       "status": "aberta"
     }
   ]

@@ -1,0 +1,64 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-11-30T18:15:18-03:00",
+  "fim": "2026-11-30T18:27:00-03:00",
+  "branch": "claude/pd-checagem-20261130-1815",
+  "publicou": [
+    "pe-de-meia-universitario-nao-foi-cancelado-por-falta-de-verba",
+    "video-protesto-recife-cobra-auxilio-das-chuvas-do-governo-estadual",
+    "sardinha-de-michelle-internacao-bolsonaro-sem-provas"
+  ],
+  "descartou": [
+    {
+      "tema": "Post diz que Moraes foi preso em aeroporto ao tentar fugir do Brasil",
+      "motivo": "fonte-unica",
+      "pauta": "boato-moraes-preso-aeroporto-30-novembro"
+    },
+    {
+      "tema": "Vídeo de 2025 sobre preço do peru atribuído ao resultado da eleição",
+      "motivo": "fonte-unica",
+      "pauta": "video-preco-peru-2025-atribuido-eleicao"
+    },
+    {
+      "tema": "Vídeo sintético mostra Jair Bolsonaro comendo no hospital",
+      "motivo": "sem-angulo",
+      "pauta": "video-sintetico-bolsonaro-comendo-no-hospital"
+    }
+  ],
+  "bloqueios": [
+    {
+      "host": "www.estadao.com.br",
+      "erro": "outro",
+      "detalhe": "leitor de páginas recusado; checagens lidas na publicação do Terra"
+    },
+    {
+      "host": "g1.globo.com",
+      "erro": "outro",
+      "detalhe": "leitor de páginas recusado"
+    },
+    {
+      "host": "oglobo.globo.com",
+      "erro": "outro",
+      "detalhe": "leitor de páginas recusado"
+    },
+    {
+      "host": "www.reuters.com",
+      "erro": "outro",
+      "detalhe": "leitor de páginas recusado"
+    },
+    {
+      "host": "www.poder360.com.br",
+      "erro": "outro",
+      "detalhe": "leitor de páginas recusado"
+    },
+    {
+      "host": "diariodopoder.com.br",
+      "erro": "http-403"
+    },
+    {
+      "host": "www.leiaja.com",
+      "erro": "http-403"
+    }
+  ],
+  "pr": null
+}
