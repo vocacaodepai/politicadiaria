@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T12:28:00-03:00",
+  "atualizadoEm": "2026-11-30T15:28:12-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2187,6 +2187,32 @@
       "ultimaRevisao": "2026-11-30T12:20:19-03:00",
       "status": "publicada",
       "slug": "sanchez-deixa-lideranca-psoe-gestora"
+    },
+    {
+      "id": "maioridade-penal-comissao-especial-adia-voto-30-novembro",
+      "rotina": "noticias",
+      "tema": "Comissão especial da Câmara adia para quarta-feira a votação do parecer sobre redução da maioridade penal",
+      "motivo": "aguardando-fato",
+      "falta": "votação do parecer na comissão especial",
+      "fontesAbertas": [
+        "https://www.camara.leg.br/noticias/1323243-comissao-especial-adia-votacao-de-parecer-sobre-reducao-da-maioridade-penal-para-quarta-feira"
+      ],
+      "primeiraVezVisto": "2026-11-30T15:20:19-03:00",
+      "ultimaRevisao": "2026-11-30T15:20:19-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "deputada-acordo-100-mil-assedio-eleitoral-30-novembro",
+      "rotina": "noticias",
+      "tema": "Deputada pagará R$ 100 mil para encerrar ação sobre assédio eleitoral",
+      "motivo": "aguardando-fato",
+      "falta": "nota do MPT com os termos do acordo; ficou fora pelo limite de 2 por rodada",
+      "fontesAbertas": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/deputada-pagara-r-100-mil-para-encerrar-acao-sobre-assedio-eleitoral"
+      ],
+      "primeiraVezVisto": "2026-11-30T15:20:19-03:00",
+      "ultimaRevisao": "2026-11-30T15:20:19-03:00",
+      "status": "aberta"
     }
   ]
 }
