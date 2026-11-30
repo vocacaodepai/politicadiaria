@@ -1,0 +1,30 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-11-30T04:30:20-03:00",
+  "fim": "2026-11-30T04:45:00-03:00",
+  "branch": "claude/pd-livros-20261130-0430",
+  "publicou": [
+    "sobre-a-violencia-hannah-arendt",
+    "a-ditadura-escancarada-elio-gaspari",
+    "napoleao-uma-vida-vincent-cronin"
+  ],
+  "descartou": [
+    {
+      "tema": "Resenha de Insultos Impressos, de Isabel Lustosa (Companhia das Letras, 2000, ISBN 9788535900156)",
+      "motivo": "fonte-bloqueada",
+      "pauta": "livro-insultos-impressos-lustosa"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "http-5xx", "detalhe": "curl recebeu HTTP 503 nas páginas dos três livros; Playwright não instalado; capas vieram da Open Library" },
+    { "host": "www.scielo.br", "erro": "http-403" },
+    { "host": "www.linkedin.com", "erro": "http-403" },
+    { "host": "bibliotecadigital.tse.jus.br", "erro": "http-403" },
+    { "host": "paperspast.natlib.govt.nz", "erro": "http-403" },
+    { "host": "antigo.casaruibarbosa.gov.br", "erro": "timeout" },
+    { "host": "econtents.bc.unicamp.br", "erro": "dns" },
+    { "host": "www.ifch.unicamp.br", "erro": "dns" },
+    { "host": "en.wikipedia.org", "erro": "http-429", "detalhe": "página recusada; um verbete foi lido pela API oficial" }
+  ],
+  "pr": null
+}
