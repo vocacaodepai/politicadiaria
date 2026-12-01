@@ -13,6 +13,7 @@ import {
   fmtInt,
   fmtPct,
   finalistas,
+  resultadoFinalPresidente,
   getMeta,
   getResultados,
   segundoTurnoComecou,
@@ -22,16 +23,18 @@ import {
 import { Badge, Bars, ExternalLink, Legend, Panel, Section, SubNav, TableWrap, Tile, td, th, type BarRow, type Tone } from "./Shared";
 
 const PATH = "/eleicoes";
-const TITLE = "Eleições 2026: resultados, segundo turno e calendário";
-const DESC =
-  "Painel das eleições gerais de 2026 com dados do TSE: presidente (1º turno e 2º turno), governadores, Senado, Câmara, cláusula de desempenho e datas até a posse.";
+const FINAL = resultadoFinalPresidente();
+const TITLE = FINAL ? "Eleições 2026: resultado final para presidente e governadores" : "Eleições 2026: resultados, segundo turno e calendário";
+const DESC = FINAL
+  ? `Resultado final das eleições 2026 com dados do TSE: ${FINAL.eleito.nome} eleito presidente no 2º turno, governadores, Senado, Câmara e as datas até a posse.`
+  : "Painel das eleições gerais de 2026 com dados do TSE: presidente (1º turno e 2º turno), governadores, Senado, Câmara, cláusula de desempenho e datas até a posse.";
 
 export const eleicoesMetadata = (): Metadata => listingMetadata({ title: TITLE, description: DESC, path: PATH });
 
 const sobrenome = (nome: string) => nome.split(" ").slice(-1)[0];
 
 function situacaoRotulo(s: string): string {
-  if (s === "2º turno") return "Vai ao 2º turno";
+  if (s === "2º turno") return FINAL ? "Foi ao 2º turno" : "Vai ao 2º turno";
   if (s === "Eleito") return "Eleito";
   return "";
 }
@@ -92,7 +95,7 @@ function Turno2Presidente({ fin }: { fin: Candidato[] }) {
         <Legend items={[{ tone: "a", label: fin[0].nome }, { tone: "b", label: fin[1].nome }]} />
       </div>
       <p className="mt-3 text-xs text-muted">
-        Quer ver o que as pesquisas dizem? <Link href="/eleicoes/pesquisas#segundo-turno" className="text-accent underline underline-offset-2">Pesquisas do 2º turno</Link>.
+        Quer ver o que as pesquisas diziam? <Link href="/eleicoes/pesquisas#segundo-turno" className="text-accent underline underline-offset-2">Pesquisas do 2º turno</Link>.
       </p>
     </Panel>
   );
@@ -111,9 +114,14 @@ function Presidente() {
     <Section
       id="presidente"
       kicker="Presidente da República"
-      title={`Primeiro turno: ${fin[0].nome} e ${fin[1].nome} vão ao segundo`}
+      title={FINAL ? `${FINAL.eleito.nome} eleito no segundo turno com ${fmtPct(FINAL.eleito.pct)} dos votos válidos` : `Primeiro turno: ${fin[0].nome} e ${fin[1].nome} vão ao segundo`}
       lead={
         <>
+          {FINAL && (
+            <>
+              No 2º turno, em {fmtDate(getMeta().eleicao.turno2)}, {FINAL.eleito.nome} ({FINAL.eleito.partido}) teve {fmtPct(FINAL.eleito.pct)} dos votos válidos ({fmtInt(FINAL.eleito.votos)} votos) e {FINAL.outro.nome} ({FINAL.outro.partido}), {fmtPct(FINAL.outro.pct)} ({fmtInt(FINAL.outro.votos)} votos), segundo o TSE. No 1º turno,{" "}
+            </>
+          )}
           {a.nome} ({a.partido}) teve {fmtPct(a.pct)} dos votos válidos e {b.nome} ({b.partido}), {fmtPct(b.pct)}: uma diferença de {fmtInt(diff)} votos, ou {(a.pct - b.pct).toLocaleString("pt-BR", { minimumFractionDigits: 2 })} p.p.{" "}
           {alguemEleito ? "Houve candidato eleito no 1º turno." : "Nenhum candidato passou de 50% dos votos válidos, por isso a disputa foi decidida em segundo turno."}
         </>
@@ -236,10 +244,10 @@ function Governadores() {
     <Section
       id="governadores"
       kicker="Governadores"
-      title={`${eleitos.length} eleitos no 1º turno e ${segundo.length} estados com segundo turno`}
-      lead="Nos estados, vence no 1º turno quem passa de 50% dos votos válidos. Quem não chegou lá disputa o 2º turno em 25 de outubro, contra o segundo colocado."
+      title={`${eleitos.length} eleitos no 1º turno e ${segundo.length} decididos no segundo turno`}
+      lead="Nos estados, vence no 1º turno quem passa de 50% dos votos válidos. Onde ninguém chegou lá, os dois mais votados disputaram o 2º turno em 25 de outubro de 2026. Cada cartão mostra o resultado dos dois turnos."
     >
-      <h3 className="font-display text-xl font-bold">Vão ao segundo turno</h3>
+      <h3 className="font-display text-xl font-bold">Decididos no segundo turno</h3>
       <div className="mt-3 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {segundo.map((g) => (
           <GovCard key={g.uf} g={g} />
@@ -410,7 +418,7 @@ function Camara() {
 function Calendario() {
   const itens = calendario();
   return (
-    <Section id="calendario" kicker="Calendário" title="O que vem a seguir" lead="Do segundo turno à posse. Datas com fonte; o que não pôde ser confirmado aparece indicado.">
+    <Section id="calendario" kicker="Calendário" title="Calendário até a posse" lead="Do primeiro turno à posse. Datas com fonte; o que não pôde ser confirmado aparece indicado.">
       <ol className="relative border-l-2 border-foreground/70 pl-6">
         {itens.map((i) => (
           <li key={i.titulo} className="relative pb-6 last:pb-0">
@@ -443,7 +451,7 @@ function Fontes() {
     <Section id="fontes" kicker="Transparência" title="Fontes e atualização">
       <div className="border border-border bg-surface p-4 sm:p-5">
         <p className="text-sm">
-          <strong>Atualizado em {fmtDateTime(meta.atualizadoEm)}</strong> (horário de Brasília). Os dados de apuração são lidos do portal de resultados do TSE por um script
+          <strong>Atualizado em {fmtDateTime(meta.atualizadoEm)}</strong> (horário de Brasília).{meta.conferidoEm ? ` Resultado do 2º turno para presidente e governadores conferido de novo nos arquivos do TSE em ${fmtDate(meta.conferidoEm)}, sem mudança.` : ""} Os dados de apuração são lidos do portal de resultados do TSE por um script
           (<code className="font-mono text-xs">npm run eleicoes:update</code>) e conferidos antes de publicar. Cada número desta página vem de uma das fontes abaixo.
         </p>
         <ul className="mt-4 space-y-3 text-sm">
@@ -488,6 +496,7 @@ export function PainelPage() {
   const gov = res.governadores;
   const segundo = gov.filter((g) => g.segundoTurno);
   const fin = finalistas();
+  const decididos = segundo.filter((g) => g.turno2?.candidatos.some((c) => c.situacao === "Eleito"));
   const ld = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -495,7 +504,7 @@ export function PainelPage() {
     description: DESC,
     url: absoluteUrl(PATH),
     inLanguage: "pt-BR",
-    dateModified: meta.atualizadoEm,
+    dateModified: meta.conferidoEm ?? meta.atualizadoEm,
     hasPart: [{ "@type": "WebPage", name: "Pesquisas e ranking de acerto", url: absoluteUrl("/eleicoes/pesquisas") }],
   };
   return (
@@ -506,9 +515,13 @@ export function PainelPage() {
         <Breadcrumbs items={[{ name: "Início", href: "/" }, { name: "Eleições 2026" }]} className="mb-6" />
         <ListingHeader
           label="Eleições 2026"
-          title="Eleições 2026: o painel do primeiro turno e do que vem a seguir"
-          description="Resultados do TSE para presidente, governadores, Senado e Câmara, quem está na frente, quem foi ao segundo turno e as datas até a posse. Números apurados, com fonte e hora da coleta."
-          count={`Atualizado em ${fmtDateTime(meta.atualizadoEm)} · fonte: TSE`}
+          title={FINAL ? "Eleições 2026: resultado final do primeiro e do segundo turno" : "Eleições 2026: o painel do primeiro turno e do que vem a seguir"}
+          description={
+            FINAL
+              ? `${FINAL.eleito.nome} (${FINAL.eleito.partido}) foi eleito presidente no 2º turno, em ${fmtDate(meta.eleicao.turno2)}, com ${fmtPct(FINAL.eleito.pct)} dos votos válidos (${fmtInt(FINAL.eleito.votos)} votos), contra ${fmtPct(FINAL.outro.pct)} de ${FINAL.outro.nome} (${FINAL.outro.partido}), segundo o TSE. Abaixo, o resultado final para governadores, Senado e Câmara e as datas até a posse, com fonte e hora da coleta.`
+              : "Resultados do TSE para presidente, governadores, Senado e Câmara, quem está na frente, quem foi ao segundo turno e as datas até a posse. Números apurados, com fonte e hora da coleta."
+          }
+          count={`Dados do TSE coletados em ${fmtDateTime(meta.atualizadoEm)}${meta.conferidoEm ? ` · 2º turno conferido de novo em ${fmtDate(meta.conferidoEm)}` : ""}`}
         />
         <SubNav active="painel" />
 
@@ -516,14 +529,22 @@ export function PainelPage() {
           href="/eleicoes/dia-da-eleicao"
           className="mt-6 block border-2 border-accent bg-surface p-4 hover:bg-surface-2"
         >
-          <span className="label-mono text-accent">2º turno · domingo, 25 de outubro</span>
-          <span className="mt-1 block font-display text-xl font-bold leading-tight sm:text-2xl">Dia da eleição: como votar e acompanhar a apuração</span>
-          <span className="mt-1 block text-sm text-muted">Horário, documentos, celular, ordem do voto e apuração de presidente e governadores com dados do TSE.</span>
+          <span className="label-mono text-accent">2º turno · 25 de outubro de 2026</span>
+          <span className="mt-1 block font-display text-xl font-bold leading-tight sm:text-2xl">Resultado do 2º turno: apuração final de presidente e governadores</span>
+          <span className="mt-1 block text-sm text-muted">Os números finais do TSE para presidente e para os seis governadores decididos no 2º turno, e as regras que valeram no dia da votação.</span>
         </Link>
 
         <div className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
-          <Tile label="Presidente" value={`${sobrenome(fin[0].nome)} x ${sobrenome(fin[1].nome)}`} hint={`2º turno em ${fmtDate(meta.eleicao.turno2)}`} />
-          <Tile label="Governadores" value={`${gov.length - segundo.length} eleitos`} hint={`${segundo.length} estados em 2º turno: ${segundo.map((g) => g.uf).join(", ")}`} />
+          {FINAL ? (
+            <Tile label="Presidente" value={`${FINAL.eleito.nome} eleito`} hint={`${fmtPct(FINAL.eleito.pct)} dos votos válidos no 2º turno, em ${fmtDate(meta.eleicao.turno2)}`} />
+          ) : (
+            <Tile label="Presidente" value={`${sobrenome(fin[0].nome)} x ${sobrenome(fin[1].nome)}`} hint={`2º turno em ${fmtDate(meta.eleicao.turno2)}`} />
+          )}
+          {decididos.length === segundo.length ? (
+            <Tile label="Governadores" value={`${gov.length} eleitos`} hint={`${gov.length - segundo.length} no 1º turno e ${segundo.length} no 2º: ${segundo.map((g) => g.uf).join(", ")}`} />
+          ) : (
+            <Tile label="Governadores" value={`${gov.length - segundo.length} eleitos`} hint={`${segundo.length} estados em 2º turno: ${segundo.map((g) => g.uf).join(", ")}`} />
+          )}
           <Tile label="Senado" value={`${res.senado.eleitosTotal} eleitos`} hint="de 54 vagas renovadas" />
           <Tile label="Câmara" value={`${res.camara.eleitosTotal} eleitos`} hint="todas as 513 cadeiras" />
         </div>
