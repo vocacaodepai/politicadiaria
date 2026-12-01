@@ -7,14 +7,16 @@ import { ListingHeader } from "@/components/listing/ListingHeader";
 import { listingMetadata } from "@/components/listing/metadata";
 import { absoluteUrl, breadcrumbJsonLd } from "@/lib/seo";
 import { apuracaoAoVivo, algumaApuracaoComecou, type ApuracaoViva } from "@/lib/apuracao";
-import { fmtInt, fmtPct } from "@/lib/eleicoes";
+import { fmtInt, fmtPct, resultadoFinalPresidente } from "@/lib/eleicoes";
 import { AutoRefresh } from "./AutoRefresh";
 import { Badge, ExternalLink, Panel, Section, SubNav } from "./Shared";
 
 export const PATH = "/eleicoes/dia-da-eleicao";
-const TITLE = "Dia da eleição: como votar no 2º turno e acompanhar a apuração";
-const DESC =
-  "Guia do eleitor para o 2º turno de 25 de outubro de 2026 (horário, documentos, celular, ordem do voto) e apuração de presidente e governadores com dados do TSE.";
+const FINAL = resultadoFinalPresidente();
+const TITLE = FINAL ? "Resultado do 2º turno de 2026: apuração final, segundo o TSE" : "Dia da eleição: como votar no 2º turno e acompanhar a apuração";
+const DESC = FINAL
+  ? `Resultado final do 2º turno de 25 de outubro de 2026: ${FINAL.eleito.nome} eleito presidente e os seis governadores decididos, com os números oficiais do TSE por candidato.`
+  : "Guia do eleitor para o 2º turno de 25 de outubro de 2026 (horário, documentos, celular, ordem do voto) e apuração de presidente e governadores com dados do TSE.";
 
 export const diaEleicaoMetadata = (): Metadata => listingMetadata({ title: TITLE, description: DESC, path: PATH });
 
@@ -151,12 +153,14 @@ async function ApuracaoSection() {
   return (
     <Section
       id="apuracao"
-      kicker="Apuração ao vivo"
+      kicker={FINAL ? "Apuração encerrada" : "Apuração ao vivo"}
       title="Presidente e governadores, segundo o TSE"
       lead="Os números vêm dos arquivos de resultado do TSE e não passam por nenhuma conta nossa: sem projeção, sem previsão. Candidatos em ordem alfabética do sobrenome, igual para todos. A ordem não indica quem está à frente."
     >
       <div role="status" className="border-l-4 border-accent bg-surface-2 p-3 text-sm leading-relaxed">
-        {comecou
+        {FINAL
+          ? `A apuração do 2º turno terminou. ${FINAL.eleito.nome} (${FINAL.eleito.partido}) foi eleito presidente com ${fmtPct(FINAL.eleito.pct)} dos votos válidos, contra ${fmtPct(FINAL.outro.pct)} de ${FINAL.outro.nome} (${FINAL.outro.partido}). Os cartões abaixo mostram os números dos arquivos do TSE, com a hora de cada arquivo.`
+          : comecou
           ? "A apuração começou. Esta página consulta o TSE a cada 30 segundos e se atualiza sozinha enquanto estiver aberta."
           : todasFalharam
             ? "A apuração ainda não começou ou o TSE não respondeu agora. Esta página tenta de novo sozinha a cada poucos segundos."
@@ -185,7 +189,7 @@ async function ApuracaoSection() {
 function ComoVotar() {
   const li = "text-sm leading-relaxed sm:text-base";
   return (
-    <Section id="como-votar" kicker="Informações para o eleitor" title="Como votar no domingo, 25 de outubro" lead="Resumo do que as fontes oficiais e a imprensa identificada informam. Cada item traz o link de onde veio.">
+    <Section id="como-votar" kicker="Registro do dia da votação" title="As regras que valeram em 25 de outubro de 2026" lead="A votação já terminou. Este é o registro das regras do 2º turno, como foram publicadas antes do dia, pelas fontes oficiais e pela imprensa identificada. Cada item traz o link de onde veio.">
       <div className="grid gap-4 md:grid-cols-2">
         <Panel title="Horário">
           <ul className="list-disc space-y-2 pl-5">
@@ -274,11 +278,11 @@ function ComoVotar() {
 
 function QuandoSaem() {
   return (
-    <Section id="resultados" kicker="Resultados" title="Quando saem os resultados">
+    <Section id="resultados" kicker="Resultados" title="Como os resultados foram divulgados">
       <Panel>
         <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed sm:text-base">
           <li>
-            A divulgação oficial dos resultados do 2º turno começa a partir das 17h, segundo o calendário da <ExternalLink href={F.senCal}>Agência Senado</ExternalLink>. Não há hora prevista para o fim da apuração: ela depende do que o TSE for totalizando.
+            A divulgação oficial dos resultados do 2º turno estava prevista para começar a partir das 17h de 25 de outubro, segundo o calendário da <ExternalLink href={F.senCal}>Agência Senado</ExternalLink>. A hora da última totalização de cada disputa aparece no cartão correspondente, acima.
           </li>
           <li>
             Como esta página atualiza: o servidor lê os arquivos oficiais do TSE e guarda a leitura por até 30 segundos; com a página aberta, o navegador busca a versão nova a cada 45 segundos. Cada cartão mostra a hora do arquivo do TSE.
@@ -294,7 +298,7 @@ function QuandoSaem() {
 
 function Leitura() {
   const items = [
-    { href: "/eleicoes", label: "Painel das eleições", d: "Resultados do 1º turno, Senado, Câmara e calendário." },
+    { href: "/eleicoes", label: "Painel das eleições", d: "Resultado final de presidente, governadores, Senado e Câmara, e o calendário até a posse." },
     { href: "/eleicoes/pesquisas", label: "Pesquisas e ranking de acerto", d: "Intenção de voto e quanto os institutos acertaram." },
     { href: "/checagem", label: "Checagem", d: "Boatos sobre a votação, com veredito e fontes." },
     { href: "/noticias/celular-cabine-ordem-votacao-segundo-turno", label: "Celular fica fora da cabine e governador vota antes", d: "Notícia de 24/10." },
@@ -304,7 +308,7 @@ function Leitura() {
     { href: "/noticias/eleitor-nao-pode-ser-preso-segundo-turno", label: "Eleitor não pode ser preso até 48h após o 2º turno", d: "Regras e exceções." },
   ];
   return (
-    <Section id="leia-mais" kicker="Leia também" title="Painel, pesquisas, checagem e notícias do dia">
+    <Section id="leia-mais" kicker="Leia também" title="Painel, pesquisas, checagem e notícias da época">
       <ul className="grid gap-3 sm:grid-cols-2">
         {items.map((i) => (
           <li key={i.href} className="border-t border-border pt-3">
@@ -334,23 +338,27 @@ export async function DiaEleicaoPage() {
   return (
     <>
       <JsonLd data={ld} />
-      <JsonLd data={breadcrumbJsonLd([{ name: "Início", path: "/" }, { name: "Eleições 2026", path: "/eleicoes" }, { name: "Dia da eleição", path: PATH }])} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Início", path: "/" }, { name: "Eleições 2026", path: "/eleicoes" }, { name: "Resultado do 2º turno", path: PATH }])} />
       <AutoRefresh />
       <Container className="py-8 sm:py-12">
-        <Breadcrumbs items={[{ name: "Início", href: "/" }, { name: "Eleições 2026", href: "/eleicoes" }, { name: "Dia da eleição" }]} className="mb-6" />
+        <Breadcrumbs items={[{ name: "Início", href: "/" }, { name: "Eleições 2026", href: "/eleicoes" }, { name: "Resultado do 2º turno" }]} className="mb-6" />
         <ListingHeader
           label="Eleições 2026 · 2º turno"
-          title="Dia da eleição: como votar e acompanhar a apuração"
-          description="Domingo, 25 de outubro de 2026. Informações básicas para o eleitor e a apuração de presidente e governadores com dados do TSE, sem projeção."
-          count="Fonte dos números: TSE · atualização automática"
+          title={FINAL ? "Resultado do 2º turno de 2026: a apuração final" : "Dia da eleição: como votar e acompanhar a apuração"}
+          description={
+            FINAL
+              ? `O 2º turno foi no domingo, 25 de outubro de 2026. ${FINAL.eleito.nome} (${FINAL.eleito.partido}) foi eleito presidente com ${fmtPct(FINAL.eleito.pct)} dos votos válidos (${fmtInt(FINAL.eleito.votos)} votos), contra ${fmtPct(FINAL.outro.pct)} de ${FINAL.outro.nome} (${FINAL.outro.partido}), segundo o TSE. Abaixo, a apuração final de presidente e dos seis governadores e o registro das regras do dia.`
+              : "Domingo, 25 de outubro de 2026. Informações básicas para o eleitor e a apuração de presidente e governadores com dados do TSE, sem projeção."
+          }
+          count={FINAL ? "Fonte dos números: TSE · apuração encerrada" : "Fonte dos números: TSE · atualização automática"}
         />
         <SubNav active="dia" />
 
         <nav aria-label="Nesta página" className="mt-6 flex flex-wrap gap-x-5 gap-y-1 text-sm">
           {[
-            ["apuracao", "Apuração ao vivo"],
-            ["como-votar", "Como votar"],
-            ["resultados", "Quando saem os resultados"],
+            ["apuracao", "Resultado da apuração"],
+            ["como-votar", "Regras do dia da votação"],
+            ["resultados", "Como os resultados foram divulgados"],
             ["leia-mais", "Leia também"],
           ].map(([id, label]) => (
             <a key={id} href={`#${id}`} className="text-accent underline decoration-accent/40 underline-offset-4 hover:decoration-accent">

@@ -19,6 +19,7 @@ import {
   pesquisasSegundoTurno,
   quadroGeral,
   segundoTurnoComecou,
+  resultadoFinalPresidente,
   type AcertoConjunto,
   type AcertoLinha,
   type Pesquisa2,
@@ -79,13 +80,16 @@ function linhaSegundo(p: Pesquisa2) {
 function SegundoTurno() {
   const polls = pesquisasSegundoTurno();
   const comecou = segundoTurnoComecou();
+  const final = resultadoFinalPresidente();
   return (
     <Section
       id="segundo-turno"
       kicker="Segundo turno, 25 de outubro"
-      title="Flávio Bolsonaro e Lula: pesquisas depois do 1º turno"
+      title={final ? "Flávio Bolsonaro e Lula: as pesquisas antes do 2º turno" : "Flávio Bolsonaro e Lula: pesquisas depois do 1º turno"}
       lead={
-        comecou
+        final
+          ? `O 2º turno foi em 25 de outubro de 2026: ${final.eleito.nome} (${final.eleito.partido}) teve ${fmtPct(final.eleito.pct)} dos votos válidos e ${final.outro.nome} (${final.outro.partido}), ${fmtPct(final.outro.pct)}, segundo o TSE. As pesquisas abaixo foram feitas entre os dois turnos, da mais recente para a mais antiga.`
+          : comecou
           ? "A votação do 2º turno já começou: o resultado oficial está no painel. As pesquisas abaixo são anteriores à apuração."
           : "Tabela de pesquisas feitas depois do 1º turno, da mais recente para a mais antiga. Quando saírem novas pesquisas, elas entram aqui."
       }
@@ -516,7 +520,7 @@ export function PesquisasPage() {
         <ListingHeader
           label="Eleições 2026"
           title="Pesquisas eleitorais e quem mais acertou"
-          description="O que as pesquisas mostravam antes do 1º turno, o que saiu das urnas e a conta de quanto cada instituto errou. Mais as pesquisas do segundo turno, conforme forem saindo."
+          description="O que as pesquisas mostravam antes do 1º turno, o que saiu das urnas e a conta de quanto cada instituto errou. Mais as pesquisas feitas antes do segundo turno e o resultado oficial."
           count={`Resultado do TSE atualizado em ${fmtDateTime(meta.atualizadoEm)}`}
         />
         <SubNav active="pesquisas" />

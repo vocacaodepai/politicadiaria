@@ -103,6 +103,8 @@ export type CalendarioItem = {
 export type Meta = {
   eleicao: { ano: number; turno1: string; turno2: string; segundoTurnoGovernadores: string[]; fonteDatas: string };
   atualizadoEm: string;
+  /** Dia em que o resultado final foi conferido de novo nos arquivos do TSE (AAAA-MM-DD). */
+  conferidoEm?: string;
   avisosColeta?: string[];
   fontesResultados: { rotulo: string; url: string; arquivoTse: TseStamp | null }[];
   calendario: CalendarioItem[];
@@ -224,6 +226,14 @@ export function diasEntre(aIso: string, bIso: string): number {
 export function finalistas(): Candidato[] {
   const c = getResultados().presidente.turno1.candidatos.filter((x) => x.situacao === "2º turno");
   return [...c].sort((a, b) => a.nome.split(" ").slice(-1)[0].localeCompare(b.nome.split(" ").slice(-1)[0], "pt-BR"));
+}
+
+/** Eleito e segundo colocado do 2º turno para presidente; null enquanto o TSE não marca um eleito. */
+export function resultadoFinalPresidente(): { eleito: Candidato; outro: Candidato } | null {
+  const c = getResultados().presidente.turno2.candidatos;
+  const eleito = c.find((x) => x.situacao === "Eleito");
+  const outro = c.find((x) => x !== eleito);
+  return eleito && outro ? { eleito, outro } : null;
 }
 
 export function segundoTurnoComecou(): boolean {
@@ -447,7 +457,8 @@ export function calendario(hoje: string = new Date().toISOString().slice(0, 10))
 /* ------------------------------------------------------------------- sitemap */
 
 export function eleicoesUrls(): { path: string; lastModified: string; priority: number }[] {
-  const updated = getMeta().atualizadoEm;
+  const meta = getMeta();
+  const updated = meta.conferidoEm ? `${meta.conferidoEm}T12:00:00-03:00` : meta.atualizadoEm;
   return [
     { path: "/eleicoes", lastModified: updated, priority: 0.9 },
     { path: "/eleicoes/pesquisas", lastModified: updated, priority: 0.8 },

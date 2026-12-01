@@ -26,8 +26,8 @@ export const PRIMARY_NAV: NavItem[] = [
     label: "Eleições 2026",
     highlight: true,
     children: [
-      { href: "/eleicoes/dia-da-eleicao", label: "Dia da eleição e apuração", description: "Como votar no 2º turno e a apuração com dados do TSE" },
-      { href: "/eleicoes", label: "Painel das eleições", description: "Resultados, quem está na frente e o 2º turno" },
+      { href: "/eleicoes/dia-da-eleicao", label: "Resultado do 2º turno", description: "Apuração final de presidente e governadores, com dados do TSE" },
+      { href: "/eleicoes", label: "Painel das eleições", description: "Resultado final: presidente, governadores, Senado e Câmara" },
       { href: "/eleicoes/pesquisas", label: "Pesquisas e ranking", description: "Intenção de voto e quais institutos mais acertaram" },
     ],
   },
