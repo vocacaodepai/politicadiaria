@@ -1,0 +1,36 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-01T04:30:07-03:00",
+  "fim": "2026-12-01T04:43:30-03:00",
+  "branch": "claude/pd-livros-20261201-0430",
+  "publicou": [
+    "3000-dias-no-bunker-guilherme-fiuza-record",
+    "o-tumulo-de-lenin-david-remnick-companhia-das-letras",
+    "a-diplomacia-na-construcao-do-brasil-ricupero-versal"
+  ],
+  "descartou": [
+    {
+      "tema": "Resenha de A Gramática Política do Brasil, de Edson de Oliveira Nunes (Zahar, 1997, ISBN 9788571103849)",
+      "motivo": "fonte-bloqueada",
+      "pauta": "livro-a-gramatica-politica-do-brasil-nunes"
+    },
+    {
+      "tema": "Resenha de Os Onze, de Felipe Recondo e Luiz Weber (Companhia das Letras, ISBN 9788535932386)",
+      "motivo": "fonte-bloqueada",
+      "pauta": "livro-os-onze-recondo-weber"
+    },
+    {
+      "tema": "Resenha de Presidencialismo de Coalizão, de Sérgio Abranches (Companhia das Letras, ISBN 9788535931556)",
+      "motivo": "fonte-bloqueada",
+      "pauta": "livro-presidencialismo-de-coalizao-abranches"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "captcha", "detalhe": "curl recebeu página de verificação ou HTTP 503; Playwright não está instalado; capas vieram da Open Library" },
+    { "host": "core.ac.uk", "erro": "http-403" },
+    { "host": "www.pulitzer.org", "erro": "http-403" },
+    { "host": "en.wikipedia.org", "erro": "http-429" },
+    { "host": "www.googleapis.com", "erro": "http-429" }
+  ],
+  "pr": 735
+}
