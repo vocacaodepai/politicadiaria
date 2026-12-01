@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T12:27:00-03:00",
+  "atualizadoEm": "2026-12-01T15:26:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2358,7 +2358,20 @@
       "falta": "resultado da votação ou adiamento, conferido em fonte da Câmara",
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-12-01T12:20:23-03:00",
-      "ultimaRevisao": "2026-12-01T12:20:23-03:00",
+      "ultimaRevisao": "2026-12-01T15:20:21-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "orcamento-2027-relatorio-setorial-poderes-pessoal",
+      "rotina": "noticias",
+      "tema": "Relatório setorial de Poderes do Orçamento 2027 aponta diferença de R$ 2 bilhões nos limites de pessoal em relação à LDO",
+      "motivo": "aguardando-fato",
+      "falta": "votação do relatório setorial na CMO; ficou fora pelo limite de 2 por rodada",
+      "fontesAbertas": [
+        "https://www.camara.leg.br/noticias/1324530-relatorio-setorial-de-poderes-de-estado-no-orcamento-2027-aponta-divergencias-sobre-limite-de-despesas-com-pessoal"
+      ],
+      "primeiraVezVisto": "2026-12-01T15:20:21-03:00",
+      "ultimaRevisao": "2026-12-01T15:20:21-03:00",
       "status": "aberta"
     }
   ]
