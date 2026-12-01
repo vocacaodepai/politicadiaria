@@ -1,0 +1,13 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-01T18:15:23-03:00",
+  "fim": "2026-12-01T18:18:00-03:00",
+  "branch": "claude/pd-checagem-20261201-1200",
+  "publicou": [
+    "congresso-nao-cortou-r-488-milhoes-universidades-2027-valor-e-do-orcamento-2026",
+    "regras-aposentadoria-2027-nao-foram-mudadas-por-lula-transicao-e-de-2019"
+  ],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
