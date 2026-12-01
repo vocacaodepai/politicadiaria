@@ -1,0 +1,18 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-01T12:20:23-03:00",
+  "fim": "2026-12-01T12:28:00-03:00",
+  "branch": "claude/pd-noticias-20261201-1220",
+  "publicou": ["decreto-13177-contencao-orcamento-ministerios", "idh-2025-brasil-83-posicao-pnud"],
+  "descartou": [
+    {
+      "tema": "Votação do PL 4.675/2025, sobre mercados digitais, prevista para o Plenário da Câmara em 1º/12",
+      "motivo": "aguardando-fato",
+      "pauta": "pl-4675-big-techs-votacao-plenario-1-dezembro"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.undp.org", "erro": "http-403" }
+  ],
+  "pr": null
+}
