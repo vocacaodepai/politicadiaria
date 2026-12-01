@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T18:28:00-03:00",
+  "atualizadoEm": "2026-11-30T21:25:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -1996,9 +1996,10 @@
         "https://www.correiobraziliense.com.br/politica/2026/11/7546037-alckmin-aceita-convite-para-ministerio-da-seguranca-publica.html"
       ],
       "primeiraVezVisto": "2026-11-28T21:20:18-03:00",
-      "ultimaRevisao": "2026-11-30T18:20:20-03:00",
-      "status": "aberta",
-      "falta": "anúncio oficial do Planalto ou confirmação do vice-presidente"
+      "ultimaRevisao": "2026-11-30T21:20:22-03:00",
+      "status": "publicada",
+      "falta": "anúncio oficial do Planalto ou confirmação do vice-presidente",
+      "slug": "alckmin-ministro-seguranca-publica"
     },
     {
       "id": "livro-declinio-e-queda-do-imperio-otomano-palmer",
@@ -2265,8 +2266,9 @@
         "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos"
       ],
       "primeiraVezVisto": "2026-11-30T18:20:20-03:00",
-      "ultimaRevisao": "2026-11-30T18:20:20-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-11-30T21:20:22-03:00",
+      "status": "publicada",
+      "slug": "stf-turma-mantem-passaportes-flavio"
     },
     {
       "id": "grupo-coordenacao-posse-2027-janja",
