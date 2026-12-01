@@ -1,0 +1,12 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-01T06:20:19-03:00",
+  "fim": "2026-12-01T06:31:00-03:00",
+  "branch": "claude/pd-noticias-20261201-0620",
+  "publicou": ["fachin-nega-projeto-aumento-salario-ministros", "plenario-quarta-pec-fundo-df-quarentena"],
+  "descartou": [
+    { "tema": "Detalhamento de bloqueio no Orçamento de 2026", "motivo": "numeros-divergentes", "pauta": "bloqueio-orcamento-2026-detalhamento-30-novembro" }
+  ],
+  "bloqueios": [],
+  "pr": null
+}

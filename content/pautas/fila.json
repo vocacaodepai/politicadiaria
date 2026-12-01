@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T04:41:00-03:00",
+  "atualizadoEm": "2026-12-01T06:31:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2171,8 +2171,9 @@
         "https://www.em.com.br/politica/2026/11/7546456-stf-estuda-reajuste-de-salario-para-ministros.html"
       ],
       "primeiraVezVisto": "2026-11-30T09:20:19-03:00",
-      "ultimaRevisao": "2026-11-30T09:20:19-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-01T06:20:19-03:00",
+      "status": "publicada",
+      "slug": "fachin-nega-projeto-aumento-salario-ministros"
     },
     {
       "id": "sanchez-renuncia-lideranca-psoe-30-novembro",
@@ -2329,6 +2330,19 @@
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-12-01T04:41:00-03:00",
       "ultimaRevisao": "2026-12-01T04:41:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "bloqueio-orcamento-2026-detalhamento-30-novembro",
+      "rotina": "noticias",
+      "tema": "Detalhamento de bloqueio de R$ 12,55 bilhões no Orçamento de 2026 não bate com o relatório do 5º bimestre",
+      "motivo": "numeros-divergentes",
+      "falta": "decreto no Diário Oficial ou nota do Planejamento com valores por órgão e a divisão entre bloqueio e contingenciamento",
+      "fontesAbertas": [
+        "https://arede.info/cotidiano/696548/governo-detalha-bloqueio-de-r-1255-bilhoes-no-orcamento-de-2026"
+      ],
+      "primeiraVezVisto": "2026-12-01T06:20:19-03:00",
+      "ultimaRevisao": "2026-12-01T06:20:19-03:00",
       "status": "aberta"
     }
   ]
