@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T04:41:00-03:00",
+  "atualizadoEm": "2026-12-01T09:34:14-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2171,8 +2171,9 @@
         "https://www.em.com.br/politica/2026/11/7546456-stf-estuda-reajuste-de-salario-para-ministros.html"
       ],
       "primeiraVezVisto": "2026-11-30T09:20:19-03:00",
-      "ultimaRevisao": "2026-11-30T09:20:19-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-01T09:20:06-03:00",
+      "status": "publicada",
+      "slug": "plenario-definir-relatoria-banco-master"
     },
     {
       "id": "sanchez-renuncia-lideranca-psoe-30-novembro",
@@ -2329,6 +2330,20 @@
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-12-01T04:41:00-03:00",
       "ultimaRevisao": "2026-12-01T04:41:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "esocial-jornada-5x2-prazo-15-janeiro-2027",
+      "rotina": "noticias",
+      "tema": "Empregadores devem informar as novas jornadas no eSocial até 15 de janeiro de 2027",
+      "motivo": "aguardando-fato",
+      "falta": "ficou fora pelo limite de 2 por rodada",
+      "fontesAbertas": [
+        "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro"
+      ],
+      "primeiraVezVisto": "2026-12-01T09:20:06-03:00",
+      "ultimaRevisao": "2026-12-01T09:20:06-03:00",
       "status": "aberta"
     }
   ]
