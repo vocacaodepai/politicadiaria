@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-01T18:20:23-03:00",
+  "fim": "2026-12-01T18:22:11-03:00",
+  "branch": "claude/pd-noticias-20261201-1820",
+  "publicou": ["congresso-promulga-pec-seguranca-publica-quinta"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
