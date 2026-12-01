@@ -1,0 +1,19 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-01T09:20:06-03:00",
+  "fim": "2026-12-01T09:34:14-03:00",
+  "branch": "claude/pd-noticias-20261201-0920",
+  "publicou": ["mp-1401-brigadistas-contratos-dois-anos", "plenario-definir-relatoria-banco-master"],
+  "descartou": [
+    {
+      "tema": "Prazo de 15 de janeiro para informar novas jornadas no eSocial",
+      "motivo": "aguardando-fato",
+      "pauta": "esocial-jornada-5x2-prazo-15-janeiro-2027"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.poder360.com.br", "erro": "outro", "detalhe": "leitura da página recusada pela ferramenta" },
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "leitura da página recusada pela ferramenta" }
+  ],
+  "pr": null
+}
