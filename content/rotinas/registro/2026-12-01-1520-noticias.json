@@ -1,0 +1,20 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-01T15:20:21-03:00",
+  "fim": "2026-12-01T15:27:00-03:00",
+  "branch": "claude/pd-noticias-20261201-1520",
+  "publicou": ["mp-1403-diesel-etanol-11-bilhoes", "brb-caixa-acordo-confidencialidade-parceria"],
+  "descartou": [
+    {
+      "tema": "Relatório setorial de Poderes do Orçamento 2027 e limite de despesas com pessoal",
+      "motivo": "aguardando-fato",
+      "pauta": "orcamento-2027-relatorio-setorial-poderes-pessoal"
+    }
+  ],
+  "bloqueios": [
+    { "host": "atlaspublico.com.br", "erro": "http-403" },
+    { "host": "dcmais.com.br", "erro": "http-403" },
+    { "host": "www.planalto.gov.br", "erro": "timeout" }
+  ],
+  "pr": null
+}
