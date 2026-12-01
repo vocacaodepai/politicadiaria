@@ -1,0 +1,38 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-01T09:15:20-03:00",
+  "fim": "2026-12-01T09:51:00-03:00",
+  "branch": "claude/pd-checagem-20261201-0915",
+  "publicou": [
+    "video-ia-bolsonaro-tomando-sopa-nao-e-gravacao-atual",
+    "video-saudacao-nazista-anterior-eleicao-espanha-2026",
+    "posse-lula-40-milhoes-caches-sem-comprovacao"
+  ],
+  "descartou": [
+    {
+      "tema": "Vídeo sobre software que teria reduzido a abstenção e aumentado votos de Lula no 2º turno",
+      "motivo": "fonte-unica",
+      "pauta": "software-fraude-queda-abstencao-2-turno"
+    },
+    {
+      "tema": "Post diz que Moraes foi preso em aeroporto ao tentar fugir do Brasil",
+      "motivo": "fonte-unica",
+      "pauta": "boato-moraes-preso-aeroporto-30-novembro"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.estadao.com.br", "erro": "outro", "detalhe": "leitor de páginas recusado" },
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "leitor de páginas recusado" },
+    { "host": "noticias.uol.com.br", "erro": "outro", "detalhe": "leitor de páginas recusado" },
+    { "host": "checamos.afp.com", "erro": "outro", "detalhe": "leitor de páginas recusado" },
+    { "host": "www1.folha.uol.com.br", "erro": "outro", "detalhe": "leitor de páginas recusado" },
+    { "host": "elpais.com", "erro": "outro", "detalhe": "leitor de páginas recusado" },
+    { "host": "www.justicaeleitoral.jus.br", "erro": "http-403" },
+    { "host": "www.tse.jus.br", "erro": "http-403" },
+    { "host": "www.tre-sc.jus.br", "erro": "http-403" },
+    { "host": "www.tre-sp.jus.br", "erro": "http-403" },
+    { "host": "www.bnews.com.br", "erro": "http-403" },
+    { "host": "www.blogdobg.com.br", "erro": "http-403" }
+  ],
+  "pr": null
+}

@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T09:34:14-03:00",
+  "atualizadoEm": "2026-12-01T09:53:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -1663,12 +1663,13 @@
       "motivo": "fonte-unica",
       "fontesAbertas": [
         "https://www.estadao.com.br/estadao-verifica/provas-fraude-eleicao-software-aumentou-votos-de-lula-com-queda-abstencao-falso/",
-        "https://noticias.uol.com.br/confere/ultimas-noticias/2026/11/26/falso-software-manipulacao-votos-lula-2-turno.ghtm"
+        "https://noticias.uol.com.br/confere/ultimas-noticias/2026/11/26/falso-software-manipulacao-votos-lula-2-turno.ghtm",
+        "https://www.terra.com.br/noticias/brasil/politica/e-falso-que-software-tenha-aumentado-votos-para-lula-a-partir-de-queda-na-abstencao,c2d9d5efb5b9247e4d5cdde234b7c1978nnt9n3k.html"
       ],
       "primeiraVezVisto": "2026-11-25T18:26:00-03:00",
-      "ultimaRevisao": "2026-11-27T18:26:00-03:00",
+      "ultimaRevisao": "2026-12-01T09:28:00-03:00",
       "status": "aberta",
-      "falta": "Estadão e UOL não abriram em 27/11 à noite; reabrir ou achar outras fontes"
+      "falta": "fonte primária ou segunda fonte independente: o Terra reproduz o Estadão Verifica, e as páginas do TSE e dos TREs recusaram o acesso em 01/12"
     },
     {
       "id": "tcu-afasta-multas-dilma-pedaladas-2014",
@@ -2111,13 +2112,15 @@
       "rotina": "checagem",
       "tema": "Postagens dizem que a posse de Lula custará R$ 40 milhões em cachês de artistas internacionais (Boatos.org: sem comprovação)",
       "motivo": "fonte-unica",
-      "falta": "orçamento ou nota oficial sobre a posse, ou segunda checagem aberta",
       "fontesAbertas": [
-        "https://www.boatos.org/politica/posse-de-lula-vai-custar-r-40-milhoes-em-caches-de-artistas-internacionais.html"
+        "https://www.boatos.org/politica/posse-de-lula-vai-custar-r-40-milhoes-em-caches-de-artistas-internacionais.html",
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-posse-presidencial-de-2027",
+        "https://40graus.com.br/janjapalooza-lula-janja-posse-2027-gastos/"
       ],
       "primeiraVezVisto": "2026-11-29T18:27:00-03:00",
-      "ultimaRevisao": "2026-11-29T18:27:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-01T09:28:00-03:00",
+      "status": "publicada",
+      "slug": "posse-lula-40-milhoes-caches-sem-comprovacao"
     },
     {
       "id": "espanha-resultado-final-investidura-2026",
@@ -2221,12 +2224,12 @@
       "rotina": "checagem",
       "tema": "Post diz que Moraes foi preso em aeroporto ao tentar fugir do Brasil (Lupa: falso)",
       "motivo": "fonte-unica",
-      "falta": "segunda fonte independente aberta; ficou fora do limite de 3 por rodada",
+      "falta": "segunda fonte independente aberta sobre a alegação ou sobre a atividade do ministro após 21/11",
       "fontesAbertas": [
         "https://www.agencialupa.org/verificacao/2026/11/30/alexandre-de-moraes-nao-foi-preso-em-aeroporto-ao-tentar-fugir-do-brasil/"
       ],
       "primeiraVezVisto": "2026-11-30T18:15:18-03:00",
-      "ultimaRevisao": "2026-11-30T18:27:00-03:00",
+      "ultimaRevisao": "2026-12-01T09:28:00-03:00",
       "status": "aberta"
     },
     {
@@ -2254,8 +2257,9 @@
         "https://ligadanoticia.com.br/politica/carlos-bolsonaro-usa-imagem-antiga-para-criar-video-de-jair-bolsonaro-em-hospital/"
       ],
       "primeiraVezVisto": "2026-11-30T18:15:18-03:00",
-      "ultimaRevisao": "2026-11-30T18:27:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-01T09:28:00-03:00",
+      "status": "publicada",
+      "slug": "video-ia-bolsonaro-tomando-sopa-nao-e-gravacao-atual"
     },
     {
       "id": "stf-primeira-turma-passaportes-flavio-30-novembro",
