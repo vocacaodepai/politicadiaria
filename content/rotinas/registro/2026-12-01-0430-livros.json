@@ -32,5 +32,5 @@
     { "host": "en.wikipedia.org", "erro": "http-429" },
     { "host": "www.googleapis.com", "erro": "http-429" }
   ],
-  "pr": null
+  "pr": 735
 }
