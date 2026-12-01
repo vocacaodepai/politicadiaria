@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T09:53:00-03:00",
+  "atualizadoEm": "2026-12-01T12:27:00-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2348,6 +2348,17 @@
       ],
       "primeiraVezVisto": "2026-12-01T09:20:06-03:00",
       "ultimaRevisao": "2026-12-01T09:20:06-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "pl-4675-big-techs-votacao-plenario-1-dezembro",
+      "rotina": "noticias",
+      "tema": "Plenário da Câmara pode votar em 1º/12 o PL 4.675/2025, sobre concorrência em mercados digitais e o Cade",
+      "motivo": "aguardando-fato",
+      "falta": "resultado da votação ou adiamento, conferido em fonte da Câmara",
+      "fontesAbertas": [],
+      "primeiraVezVisto": "2026-12-01T12:20:23-03:00",
+      "ultimaRevisao": "2026-12-01T12:20:23-03:00",
       "status": "aberta"
     }
   ]
