@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-02T12:20:19-03:00",
+  "fim": "2026-12-02T12:21:30-03:00",
+  "branch": "claude/pd-noticias-20261202-1200",
+  "publicou": [],
+  "descartou": [
+    {
+      "tema": "Lula deixa a indicação para a vaga de Barroso no STF para 2027 (coluna do Metrópoles)",
+      "motivo": "fonte-unica",
+      "pauta": "lula-deixa-indicacao-stf-vaga-barroso-para-2027"
+    }
+  ],
+  "bloqueios": [],
+  "pr": null
+}

@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T21:23:30-03:00",
+  "atualizadoEm": "2026-12-02T12:21:30-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2373,6 +2373,20 @@
       ],
       "primeiraVezVisto": "2026-12-01T15:20:21-03:00",
       "ultimaRevisao": "2026-12-01T15:20:21-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "lula-deixa-indicacao-stf-vaga-barroso-para-2027",
+      "rotina": "noticias",
+      "tema": "Lula teria comunicado a Alcolumbre que a indicação para a vaga de Barroso no STF fica para 2027 (coluna do Metrópoles, fontes não identificadas)",
+      "motivo": "fonte-unica",
+      "falta": "nota do Planalto, declaração de Lula ou Alcolumbre, ou veículo de editoria com apuração própria; Brasil 247 repete a coluna",
+      "fontesAbertas": [
+        "https://www.metropoles.com/colunas/igor-gadelha/lula-avisa-a-alcolumbre-que-deixara-indicacao-ao-stf-para-2027",
+        "https://www.brasil247.com/poder/lula-comunica-a-alcolumbre-que-deixara-indicacao-ao-stf-para-2027/"
+      ],
+      "primeiraVezVisto": "2026-12-02T12:21:30-03:00",
+      "ultimaRevisao": "2026-12-02T12:21:30-03:00",
       "status": "aberta"
     }
   ]
