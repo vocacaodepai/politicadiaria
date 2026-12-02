@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T18:18:00-03:00",
+  "atualizadoEm": "2026-12-01T21:23:30-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2347,8 +2347,9 @@
         "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro"
       ],
       "primeiraVezVisto": "2026-12-01T09:20:06-03:00",
-      "ultimaRevisao": "2026-12-01T09:20:06-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-01T21:23:30-03:00",
+      "status": "publicada",
+      "slug": "esocial-novas-jornadas-prazo-15-janeiro-2027"
     },
     {
       "id": "pl-4675-big-techs-votacao-plenario-1-dezembro",

@@ -61,6 +61,7 @@ export const temas: Tema[] = [
       "dino-converte-rito-merito-nova-jornada-cautelares",
       "lula-assina-decreto-jornada-5x2-regras-16-dezembro",
       "cni-aciona-supremo-contra-portaria-2041-jornada",
+      "esocial-novas-jornadas-prazo-15-janeiro-2027",
     ],
   },
   {
