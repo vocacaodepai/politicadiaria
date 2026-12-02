@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-02T18:20:18-03:00",
+  "fim": "2026-12-02T18:28:00-03:00",
+  "branch": "claude/pd-noticias-20261202-1820",
+  "publicou": ["lula-envia-pl-processo-administrativo-antifaccao-cgu"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
