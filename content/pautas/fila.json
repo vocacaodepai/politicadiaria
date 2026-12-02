@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T12:21:30-03:00",
+  "atualizadoEm": "2026-12-02T15:22:30-03:00",
   "pautas": [
     {
       "id": "abin-contestacao-flavio-bolsonaro",
@@ -2388,6 +2388,21 @@
       "primeiraVezVisto": "2026-12-02T12:21:30-03:00",
       "ultimaRevisao": "2026-12-02T12:21:30-03:00",
       "status": "aberta"
+    },
+    {
+      "id": "cas-pl-4501-2020-ultraprocessados-cantinas-primeiro-turno",
+      "rotina": "noticias",
+      "tema": "CAS do Senado aprova em primeiro turno o PL 4.501/2020, que proíbe ultraprocessados em escolas da educação básica; falta o turno final",
+      "motivo": "aguardando-fato",
+      "falta": "votação final na CAS e eventual recurso ao Plenário",
+      "fontesAbertas": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-ultraprocessados-nas-cantinas-escolares-e-aprovada-na-cas",
+        "https://gazetabrasil.com.br/politica/2026/12/02/comissao-do-senado-aprova-projeto-que-proibe-venda-de-ultraprocessados-em-cantinas-escolares/"
+      ],
+      "primeiraVezVisto": "2026-12-02T15:21:43-03:00",
+      "ultimaRevisao": "2026-12-02T15:22:30-03:00",
+      "status": "publicada",
+      "slug": "cas-senado-ultraprocessados-cantinas-escolares-primeiro-turno"
     }
   ]
 }

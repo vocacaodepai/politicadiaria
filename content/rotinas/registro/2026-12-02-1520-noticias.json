@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-02T15:20:27-03:00",
+  "fim": "2026-12-02T15:22:30-03:00",
+  "branch": "claude/pd-noticias-20261202-1520",
+  "publicou": ["cas-senado-ultraprocessados-cantinas-escolares-primeiro-turno"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
