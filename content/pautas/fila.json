@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T06:28:00-03:00",
+  "atualizadoEm": "2026-12-03T09:21:30-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -985,7 +985,7 @@
       ],
       "falta": "segunda checagem aberta ou nota do SBT",
       "primeiraVezVisto": "2026-11-16T13:52:00-03:00",
-      "ultimaRevisao": "2026-11-25T18:26:00-03:00",
+      "ultimaRevisao": "2026-12-03T09:21:30-03:00",
       "status": "aberta"
     },
     {
@@ -1962,7 +1962,7 @@
         "https://www.agencialupa.org/verificacao/2026/11/24/e-antigo-video-que-mostra-protesto-com-faixa-contra-lula-em-petrolina/"
       ],
       "primeiraVezVisto": "2026-11-27T09:21:00-03:00",
-      "ultimaRevisao": "2026-11-27T09:21:00-03:00",
+      "ultimaRevisao": "2026-12-03T09:21:30-03:00",
       "status": "aberta",
       "falta": "segunda fonte independente aberta sobre a data do vídeo"
     },
@@ -2246,7 +2246,7 @@
         "https://www.agencialupa.org/verificacao/2026/11/30/alexandre-de-moraes-nao-foi-preso-em-aeroporto-ao-tentar-fugir-do-brasil/"
       ],
       "primeiraVezVisto": "2026-11-30T18:15:18-03:00",
-      "ultimaRevisao": "2026-12-01T09:28:00-03:00",
+      "ultimaRevisao": "2026-12-03T09:21:30-03:00",
       "status": "aberta"
     },
     {
@@ -2445,6 +2445,19 @@
       ],
       "primeiraVezVisto": "2026-12-03T04:47:22-03:00",
       "ultimaRevisao": "2026-12-03T04:47:22-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "planalto-iluminado-vermelho-consciencia-negra",
+      "rotina": "checagem",
+      "tema": "Vídeo insinua que o Planalto foi iluminado de vermelho em alusão ao PT; cores eram da Semana da Consciência Negra (Aos Fatos)",
+      "motivo": "sem-angulo",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/posts-enganam-ao-insinuar-que-planalto-foi-iluminado-de-vermelho-em-alusao-ao-pt/"
+      ],
+      "falta": "vaga na rodada (limite de 3); abrir segunda fonte",
+      "primeiraVezVisto": "2026-12-03T09:21:30-03:00",
+      "ultimaRevisao": "2026-12-03T09:21:30-03:00",
       "status": "aberta"
     }
   ]
