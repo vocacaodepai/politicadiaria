@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T04:47:22-03:00",
+  "atualizadoEm": "2026-12-03T06:28:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2219,8 +2219,9 @@
         "https://www.camara.leg.br/noticias/1323243-comissao-especial-adia-votacao-de-parecer-sobre-reducao-da-maioridade-penal-para-quarta-feira"
       ],
       "primeiraVezVisto": "2026-11-30T15:20:19-03:00",
-      "ultimaRevisao": "2026-11-30T15:20:19-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-03T06:20:17-03:00",
+      "status": "publicada",
+      "slug": "pec-maioridade-parecer-vista-voto-dia-8"
     },
     {
       "id": "deputada-acordo-100-mil-assedio-eleitoral-30-novembro",
