@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T15:32:00-03:00",
+  "atualizadoEm": "2026-12-03T18:26:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2485,6 +2485,19 @@
       "falta": "ficou fora pelo limite de 2 por rodada; próximo passo é o relatório geral",
       "primeiraVezVisto": "2026-12-03T15:20:19-03:00",
       "ultimaRevisao": "2026-12-03T15:20:19-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-lula-mulheres-negros-incompetentes-entrevista-2024",
+      "rotina": "checagem",
+      "tema": "Vídeo com letreiro diz que Lula chamou mulheres e negros de incompetentes; trecho é de entrevista de junho de 2024 (Lupa: falso)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.agencialupa.org/verificacao/2026/12/02/lula-nao-disse-que-mulheres-e-negros-sao-incompetentes/"
+      ],
+      "falta": "segunda fonte independente aberta com a fala original; ficou fora do limite de 3 por rodada",
+      "primeiraVezVisto": "2026-12-03T18:15:19-03:00",
+      "ultimaRevisao": "2026-12-03T18:26:00-03:00",
       "status": "aberta"
     }
   ]

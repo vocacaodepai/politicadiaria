@@ -1,0 +1,20 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-03T18:15:19-03:00",
+  "fim": "2026-12-03T18:27:00-03:00",
+  "branch": "claude/pd-checagem-20261203-1815",
+  "publicou": [
+    "trump-nao-assinou-ordem-invadir-brasil-reportagem-jn-2025",
+    "atacadao-caixas-autoatendimento-comecaram-em-2018",
+    "penhora-1-5-milhao-leilao-triplex-divida-de-outro-apartamento"
+  ],
+  "descartou": [
+    { "tema": "Vídeo diz que Lula chamou mulheres e negros de incompetentes", "motivo": "fonte-unica", "pauta": "video-lula-mulheres-negros-incompetentes-entrevista-2024" }
+  ],
+  "bloqueios": [
+    { "host": "www.justicaeleitoral.jus.br", "erro": "http-403" },
+    { "host": "www.federalregister.gov", "erro": "outro", "detalhe": "redireciona para página de desbloqueio" },
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "ferramenta de leitura recusa o site" }
+  ],
+  "pr": null
+}
