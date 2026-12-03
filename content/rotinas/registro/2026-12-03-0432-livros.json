@@ -1,0 +1,39 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-03T04:32:41-03:00",
+  "fim": "2026-12-03T04:47:22-03:00",
+  "branch": "claude/pd-livros-20261203-0432",
+  "publicou": [
+    "representantes-de-quem-jairo-nicolau",
+    "maldita-guerra-doratioto",
+    "ponde-guia-da-filosofia-leya"
+  ],
+  "descartou": [
+    {
+      "tema": "Resenha de O Castelo de Papel, de Mary Del Priore (Rocco, 2013, 317 páginas, ISBN 9788532528247)",
+      "motivo": "fonte-bloqueada",
+      "pauta": "livro-o-castelo-de-papel-del-priore"
+    },
+    {
+      "tema": "Resenha de General Osorio, de Francisco Doratioto (Companhia das Letras, 2008, 262 páginas, ISBN 9788535912005)",
+      "motivo": "sem-angulo",
+      "pauta": "livro-general-osorio-doratioto"
+    }
+  ],
+  "bloqueios": [
+    {
+      "host": "www.amazon.com.br",
+      "erro": "captcha",
+      "detalhe": "página de verificação; capas vieram da Open Library"
+    },
+    {
+      "host": "www.scielo.br",
+      "erro": "http-403"
+    },
+    {
+      "host": "escrevereler.com.br",
+      "erro": "dns"
+    }
+  ],
+  "pr": null
+}
