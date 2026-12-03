@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-03T12:20:06-03:00",
+  "fim": "2026-12-03T12:28:00-03:00",
+  "branch": "claude/pd-noticias-20261203-1220",
+  "publicou": ["congresso-promulga-emenda-142-seguranca-publica", "emendafest-dino-prisoes-emendas-hospitais-rs"],
+  "descartou": [],
+  "bloqueios": [{ "host": "www.camara.leg.br", "erro": "http-429" }],
+  "pr": null
+}
