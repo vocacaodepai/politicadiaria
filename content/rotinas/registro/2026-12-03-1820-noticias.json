@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-03T18:20:16-03:00",
+  "fim": "2026-12-03T18:23:00-03:00",
+  "branch": "claude/pd-noticias-20261203-1820",
+  "publicou": ["camara-aprova-pl-big-techs-311-votos-senado", "fachin-pf-10-dias-complementar-relatorios-ministros"],
+  "descartou": [{ "tema": "Moraes autoriza portos a contratar fora dos Ogmos para adaptação ao fim da escala 6x1", "motivo": "aguardando-fato", "pauta": "stf-moraes-portos-contratacao-fora-ogmo-escala-5x2" }],
+  "bloqueios": [],
+  "pr": null
+}

@@ -2488,6 +2488,19 @@
       "status": "aberta"
     },
     {
+      "id": "stf-moraes-portos-contratacao-fora-ogmo-escala-5x2",
+      "rotina": "noticias",
+      "tema": "Moraes autoriza terminais portuários a contratar fora dos Ogmos para adaptação ao fim da escala 6x1",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://www.otempo.com.br/economia/2026/12/3/stf-libera-contratacao-fora-de-cadastro-para-portos-se-adaptarem-a-fim-da-6x1"
+      ],
+      "falta": "ficou fora pelo limite de 2 por rodada; abrir nota do STF ou segunda fonte",
+      "primeiraVezVisto": "2026-12-03T18:20:16-03:00",
+      "ultimaRevisao": "2026-12-03T18:20:16-03:00",
+      "status": "aberta"
+    },
+    {
       "id": "video-lula-mulheres-negros-incompetentes-entrevista-2024",
       "rotina": "checagem",
       "tema": "Vídeo com letreiro diz que Lula chamou mulheres e negros de incompetentes; trecho é de entrevista de junho de 2024 (Lupa: falso)",
