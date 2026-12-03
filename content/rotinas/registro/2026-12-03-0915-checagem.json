@@ -1,0 +1,16 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-03T09:15:17-03:00",
+  "fim": "2026-12-03T09:21:40-03:00",
+  "branch": "claude/pd-checagem-20261203-0915",
+  "publicou": [
+    "lula-nao-entregou-rio-sao-francisco-china-edital-ppp-transposicao",
+    "plano-clima-insetos-no-lugar-da-carne-nao-ha-obrigacao",
+    "haarp-antenas-nao-causaram-chuvas-no-sul-2026"
+  ],
+  "descartou": [
+    { "tema": "Planalto iluminado de vermelho em alusão ao PT", "motivo": "sem-angulo", "pauta": "planalto-iluminado-vermelho-consciencia-negra" }
+  ],
+  "bloqueios": [{ "host": "sintse.tse.jus.br", "erro": "http-403" }],
+  "pr": null
+}
