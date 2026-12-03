@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T12:28:00-03:00",
+  "atualizadoEm": "2026-12-03T15:32:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2472,6 +2472,19 @@
       "falta": "votação na comissão mista; ficou fora pelo limite de 2 por rodada",
       "primeiraVezVisto": "2026-12-03T09:25:14-03:00",
       "ultimaRevisao": "2026-12-03T09:25:14-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "cmo-16-relatorios-setoriais-orcamento-2027",
+      "rotina": "noticias",
+      "tema": "Comissão Mista de Orçamento aprova os 16 relatórios setoriais do Orçamento de 2027",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://www.camara.leg.br/noticias/1325385-comissao-mista-aprova-os-16-relatorios-setoriais-do-orcamento-de-2027"
+      ],
+      "falta": "ficou fora pelo limite de 2 por rodada; próximo passo é o relatório geral",
+      "primeiraVezVisto": "2026-12-03T15:20:19-03:00",
+      "ultimaRevisao": "2026-12-03T15:20:19-03:00",
       "status": "aberta"
     }
   ]

@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-03T15:20:19-03:00",
+  "fim": "2026-12-03T15:32:00-03:00",
+  "branch": "claude/pd-noticias-20261203-1520",
+  "publicou": ["mp-assinada-pf-prf-nova-pasta-alckmin", "fachin-arquiva-inquerito-bolsonaro-vacina-aids-live"],
+  "descartou": [{ "tema": "CMO aprova os 16 relatórios setoriais do Orçamento de 2027", "motivo": "aguardando-fato", "pauta": "cmo-16-relatorios-setoriais-orcamento-2027" }],
+  "bloqueios": [
+    { "host": "www.agazeta.com.br", "erro": "http-403" },
+    { "host": "www.planalto.gov.br", "erro": "timeout" }
+  ],
+  "pr": null
+}
