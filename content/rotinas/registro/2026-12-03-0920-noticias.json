@@ -1,0 +1,24 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-03T09:20:06-03:00",
+  "fim": "2026-12-03T09:25:14-03:00",
+  "branch": "claude/pd-noticias-20261203-0921",
+  "publicou": [
+    "senado-aprova-mps-el-nino-desastres-exportadores",
+    "pl-big-techs-novo-parecer-seis-criterios-cade"
+  ],
+  "descartou": [
+    {
+      "tema": "Votação da MP 1.393/2026 (Desenrola 3.0) adiada para 8/12",
+      "motivo": "aguardando-fato",
+      "pauta": "mp-1393-desenrola-3-votacao-adiada-8-dezembro"
+    }
+  ],
+  "bloqueios": [
+    {
+      "host": "www.planalto.gov.br",
+      "erro": "timeout"
+    }
+  ],
+  "pr": null
+}
