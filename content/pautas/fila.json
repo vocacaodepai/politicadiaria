@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T06:28:00-03:00",
+  "atualizadoEm": "2026-12-03T09:23:24-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2376,8 +2376,9 @@
       "falta": "resultado da votação ou adiamento, conferido em fonte da Câmara",
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-12-01T12:20:23-03:00",
-      "ultimaRevisao": "2026-12-01T15:20:21-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-03T09:23:24-03:00",
+      "status": "publicada",
+      "slug": "pl-big-techs-novo-parecer-seis-criterios-cade"
     },
     {
       "id": "orcamento-2027-relatorio-setorial-poderes-pessoal",
@@ -2445,6 +2446,19 @@
       ],
       "primeiraVezVisto": "2026-12-03T04:47:22-03:00",
       "ultimaRevisao": "2026-12-03T04:47:22-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "mp-1393-desenrola-3-votacao-adiada-8-dezembro",
+      "rotina": "noticias",
+      "tema": "Comissão mista adia para 8/12 a votação da MP 1.393/2026 (Desenrola 3.0) por divergência sobre multas no mercado de combustíveis",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://www.camara.leg.br/noticias/1325269-impasse-adia-votacao-de-medida-provisoria-do-desenrola-3-0-em-comissao-mista"
+      ],
+      "falta": "votação na comissão mista; ficou fora pelo limite de 2 por rodada",
+      "primeiraVezVisto": "2026-12-03T09:23:24-03:00",
+      "ultimaRevisao": "2026-12-03T09:23:24-03:00",
       "status": "aberta"
     }
   ]
