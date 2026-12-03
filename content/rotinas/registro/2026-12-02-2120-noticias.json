@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-02T21:20:21-03:00",
+  "fim": "2026-12-02T21:22:00-03:00",
+  "branch": "claude/pd-noticias-20261202-2120",
+  "publicou": ["alcolumbre-senado-nao-votara-indicacao-stf-2026"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
