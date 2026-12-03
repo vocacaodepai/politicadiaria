@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-03T06:20:17-03:00",
+  "fim": "2026-12-03T06:30:00-03:00",
+  "branch": "claude/pd-noticias-20261203-0620",
+  "publicou": ["pib-cai-04-ibge-servicos-comercio", "pec-maioridade-parecer-vista-voto-dia-8"],
+  "descartou": [],
+  "bloqueios": [{ "host": "agenciadenoticias.ibge.gov.br", "erro": "http-403" }],
+  "pr": null
+}

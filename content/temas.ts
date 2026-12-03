@@ -97,6 +97,7 @@ export const temas: Tema[] = [
       "relator-mendonca-filho-maioridade-penal-16-anos-instituicoes-separadas",
       "maioridade-penal-relatorio-1-dezembro-comissao-especial",
       "quaest-92-apoiam-reducao-maioridade-penal",
+      "pec-maioridade-parecer-vista-voto-dia-8",
     ],
   },
 ];
