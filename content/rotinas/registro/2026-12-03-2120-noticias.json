@@ -8,6 +8,6 @@
     "stf-emendas-impositivas-estados-votos-fachin-fux"
   ],
   "descartou": [],
-  "bloqueios": [],
+  "bloqueios": [{ "host": "fonts.googleapis.com", "erro": "outro", "detalhe": "build falhou ao resolver a fonte Newsreader" }],
   "pr": null
 }
