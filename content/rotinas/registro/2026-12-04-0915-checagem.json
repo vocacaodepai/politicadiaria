@@ -1,0 +1,48 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-04T09:15:18-03:00",
+  "fim": "2026-12-04T09:26:00-03:00",
+  "branch": "claude/pd-checagem-20261204-0915",
+  "publicou": [
+    "lula-nao-chamou-mulheres-negros-incompetentes-entrevista-2024",
+    "idh-brasil-79-para-84-posicao-nao-indica-piora-do-indice"
+  ],
+  "descartou": [
+    {
+      "tema": "Governo Lula estaria fechando poços artesianos",
+      "motivo": "fonte-unica",
+      "pauta": "post-governo-lula-fecha-pocos-artesianos"
+    },
+    {
+      "tema": "Partidos de esquerda teriam protestado contra PEC de Nikolas Ferreira",
+      "motivo": "fonte-unica",
+      "pauta": "post-partidos-esquerda-protesto-pec-nikolas"
+    }
+  ],
+  "bloqueios": [
+    {
+      "host": "www.justicaeleitoral.jus.br",
+      "erro": "http-403"
+    },
+    {
+      "host": "checamos.afp.com",
+      "erro": "outro",
+      "detalhe": "ferramenta de leitura recusa o site"
+    },
+    {
+      "host": "noticias.uol.com.br",
+      "erro": "outro",
+      "detalhe": "ferramenta de leitura recusa o site"
+    },
+    {
+      "host": "www.estadao.com.br",
+      "erro": "outro",
+      "detalhe": "ferramenta de leitura recusa o site"
+    },
+    {
+      "host": "www.undp.org",
+      "erro": "http-403"
+    }
+  ],
+  "pr": null
+}

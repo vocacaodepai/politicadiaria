@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T06:26:30-03:00",
+  "atualizadoEm": "2026-12-04T09:26:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2511,8 +2511,9 @@
       ],
       "falta": "segunda fonte independente aberta com a fala original; ficou fora do limite de 3 por rodada",
       "primeiraVezVisto": "2026-12-03T18:15:19-03:00",
-      "ultimaRevisao": "2026-12-03T18:26:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-04T09:26:00-03:00",
+      "status": "publicada",
+      "slug": "lula-nao-chamou-mulheres-negros-incompetentes-entrevista-2024"
     },
     {
       "id": "livro-a-fronda-dos-mazombos-cabral-de-mello",
@@ -2560,6 +2561,45 @@
       "falta": "voto do relator, publicado a partir das 11h, em fonte aberta e conferida",
       "primeiraVezVisto": "2026-12-04T09:20:18-03:00",
       "ultimaRevisao": "2026-12-04T09:20:18-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "idh-brasil-79-84-posicao-post-instagram",
+      "tema": "Post diz que o Brasil piorou no IDH ao ir da 79ª posição, em 2013, para a 84ª",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.terra.com.br/noticias/brasil/politica/brasil-teve-melhora-e-nao-piora-no-indice-de-desenvolvimento-humano-da-onu,f56f3e11c7cd0c521373ee9da9c315bd5n64wh4v.html"
+      ],
+      "rotina": "checagem",
+      "primeiraVezVisto": "2026-12-04T09:26:00-03:00",
+      "ultimaRevisao": "2026-12-04T09:26:00-03:00",
+      "status": "publicada",
+      "slug": "idh-brasil-79-para-84-posicao-nao-indica-piora-do-indice"
+    },
+    {
+      "id": "post-governo-lula-fecha-pocos-artesianos",
+      "tema": "Post diz que o governo Lula fecha poços artesianos construídos na gestão anterior (Estadão Verifica: falso)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.terra.com.br/noticias/brasil/politica/post-alega-falsamente-que-governo-lula-fecha-pocos-artesianos-construidos-na-gestao-anterior,6625ee519d9263269dc7d2fee8f521f6ndom80ly.html"
+      ],
+      "falta": "nota oficial sobre fechamento de poços ou segunda checagem aberta",
+      "rotina": "checagem",
+      "primeiraVezVisto": "2026-12-04T09:26:00-03:00",
+      "ultimaRevisao": "2026-12-04T09:26:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "post-partidos-esquerda-protesto-pec-nikolas",
+      "tema": "Post diz que partidos de esquerda protestaram contra PEC anunciada por Nikolas Ferreira (Estadão Verifica: sem registro)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.terra.com.br/noticias/brasil/politica/nao-ha-registro-de-manifestacao-de-partidos-de-esquerda-contra-pec-anunciada-por-nikolas-ferreira,e0fed08605db0399a4e6d15064d317beapm91sv7.html"
+      ],
+      "falta": "segunda fonte independente sobre reação dos partidos",
+      "rotina": "checagem",
+      "primeiraVezVisto": "2026-12-04T09:26:00-03:00",
+      "ultimaRevisao": "2026-12-04T09:26:00-03:00",
       "status": "aberta"
     }
   ]
