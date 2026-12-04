@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T18:26:00-03:00",
+  "atualizadoEm": "2026-12-04T05:23:24-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -1990,7 +1990,7 @@
         "https://exame.com/colunistas/sergio-praca/dinheiro-eleicoes-e-poder-o-melhor-livro-de-2018/"
       ],
       "primeiraVezVisto": "2026-11-28T05:16:10-03:00",
-      "ultimaRevisao": "2026-11-30T04:44:08-03:00",
+      "ultimaRevisao": "2026-12-04T05:23:24-03:00",
       "status": "aberta"
     },
     {
@@ -2026,7 +2026,7 @@
       "falta": "resenha crítica publicada que possa ser aberta e número de páginas da edição brasileira; capa conferida na Open Library",
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-11-29T04:47:30-03:00",
-      "ultimaRevisao": "2026-11-30T04:44:08-03:00",
+      "ultimaRevisao": "2026-12-04T05:23:24-03:00",
       "status": "aberta"
     },
     {
@@ -2439,13 +2439,13 @@
       "id": "livro-general-osorio-doratioto",
       "rotina": "livros",
       "tema": "Resenha de General Osorio, de Francisco Doratioto (Companhia das Letras, 2008, 262 páginas, ISBN 9788535912005)",
-      "motivo": "sem-angulo",
-      "falta": "publicar em rodada sem outro livro do mesmo autor; capa conferida na Open Library",
+      "motivo": "fonte-unica",
+      "falta": "resenha com análise crítica da obra que possa ser aberta (a da revista Pesquisa FAPESP não traz objeções); capa conferida na Open Library",
       "fontesAbertas": [
         "https://revistapesquisa.fapesp.br/osorio-nunca-precisou-ser-um-caxias/"
       ],
       "primeiraVezVisto": "2026-12-03T04:47:22-03:00",
-      "ultimaRevisao": "2026-12-03T04:47:22-03:00",
+      "ultimaRevisao": "2026-12-04T05:23:24-03:00",
       "status": "aberta"
     },
     {
@@ -2511,6 +2511,17 @@
       "falta": "segunda fonte independente aberta com a fala original; ficou fora do limite de 3 por rodada",
       "primeiraVezVisto": "2026-12-03T18:15:19-03:00",
       "ultimaRevisao": "2026-12-03T18:26:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "livro-a-fronda-dos-mazombos-cabral-de-mello",
+      "rotina": "livros",
+      "tema": "Resenha de A Fronda dos Mazombos, de Evaldo Cabral de Mello (Editora 34, 2003, 495 páginas, ISBN 9788573262742)",
+      "motivo": "fonte-unica",
+      "falta": "resenha crítica publicada sobre este livro que possa ser aberta; capa conferida na Open Library",
+      "fontesAbertas": [],
+      "primeiraVezVisto": "2026-12-04T05:23:24-03:00",
+      "ultimaRevisao": "2026-12-04T05:23:24-03:00",
       "status": "aberta"
     }
   ]

@@ -1,0 +1,75 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-04T04:30:23-03:00",
+  "fim": "2026-12-04T05:23:24-03:00",
+  "branch": "claude/pd-livros-20261204-0430",
+  "publicou": [
+    "as-grandes-estrategias-gaddis-critica",
+    "os-anjos-bons-da-nossa-natureza-pinker-companhia-das-letras",
+    "a-revolta-de-atlas-ayn-rand-arqueiro"
+  ],
+  "descartou": [
+    {
+      "tema": "Resenha de General Osorio, de Francisco Doratioto",
+      "motivo": "fonte-unica",
+      "pauta": "livro-general-osorio-doratioto"
+    },
+    {
+      "tema": "Resenha de A Fronda dos Mazombos, de Evaldo Cabral de Mello",
+      "motivo": "fonte-unica",
+      "pauta": "livro-a-fronda-dos-mazombos-cabral-de-mello"
+    },
+    {
+      "tema": "Resenha de Dinheiro, Eleições e Poder, de Bruno Carazza",
+      "motivo": "fonte-unica",
+      "pauta": "livro-dinheiro-eleicoes-e-poder-carazza"
+    },
+    {
+      "tema": "Resenha de Declínio e Queda do Império Otomano, de Alan Palmer",
+      "motivo": "fonte-unica",
+      "pauta": "livro-declinio-e-queda-do-imperio-otomano-palmer"
+    }
+  ],
+  "bloqueios": [
+    {
+      "host": "www.amazon.com.br",
+      "erro": "captcha",
+      "detalhe": "capas dos três livros vieram da Open Library"
+    },
+    {
+      "host": "www.estantevirtual.com.br",
+      "erro": "http-403"
+    },
+    {
+      "host": "erevistas.uca.edu.ar",
+      "erro": "http-404"
+    },
+    {
+      "host": "e-revistas.uca.edu.ar",
+      "erro": "outro",
+      "detalhe": "sem conexão"
+    },
+    {
+      "host": "ndupress.ndu.edu",
+      "erro": "http-403"
+    },
+    {
+      "host": "www.airuniversity.af.edu",
+      "erro": "http-403"
+    },
+    {
+      "host": "m.washingtontimes.com",
+      "erro": "http-403"
+    },
+    {
+      "host": "www.googleapis.com",
+      "erro": "http-429"
+    },
+    {
+      "host": "lista.mercadolivre.com.br",
+      "erro": "outro",
+      "detalhe": "pede login"
+    }
+  ],
+  "pr": null
+}
