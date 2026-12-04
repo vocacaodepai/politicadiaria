@@ -2482,10 +2482,11 @@
       "fontesAbertas": [
         "https://www.camara.leg.br/noticias/1325385-comissao-mista-aprova-os-16-relatorios-setoriais-do-orcamento-de-2027"
       ],
-      "falta": "ficou fora pelo limite de 2 por rodada; próximo passo é o relatório geral",
+      "falta": "próximo passo é o relatório geral",
       "primeiraVezVisto": "2026-12-03T15:20:19-03:00",
-      "ultimaRevisao": "2026-12-03T15:20:19-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-04T09:20:18-03:00",
+      "status": "publicada",
+      "slug": "cmo-aprova-16-relatorios-setoriais-orcamento-2027"
     },
     {
       "id": "stf-moraes-portos-contratacao-fora-ogmo-escala-5x2",
@@ -2547,7 +2548,18 @@
       ],
       "falta": "resultado da cúpula de chefes de Estado",
       "primeiraVezVisto": "2026-12-04T06:26:30-03:00",
-      "ultimaRevisao": "2026-12-04T06:26:30-03:00",
+      "ultimaRevisao": "2026-12-04T09:20:18-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "stf-lei-dosimetria-voto-moraes-plenario-virtual-4-dezembro",
+      "rotina": "noticias",
+      "tema": "STF abre em 4/12 o julgamento virtual da Lei da Dosimetria, com voto do relator Alexandre de Moraes previsto para as 11h",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [],
+      "falta": "voto do relator, publicado a partir das 11h, em fonte aberta e conferida",
+      "primeiraVezVisto": "2026-12-04T09:20:18-03:00",
+      "ultimaRevisao": "2026-12-04T09:20:18-03:00",
       "status": "aberta"
     }
   ]

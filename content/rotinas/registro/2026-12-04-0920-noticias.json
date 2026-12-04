@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-04T09:20:18-03:00",
+  "fim": "2026-12-04T09:27:00-03:00",
+  "branch": "claude/pd-noticias-20261204-0922",
+  "publicou": ["producao-industrial-outubro-queda-02-ibge", "cmo-aprova-16-relatorios-setoriais-orcamento-2027"],
+  "descartou": [
+    { "tema": "STF abre julgamento virtual da Lei da Dosimetria, voto do relator ainda não publicado", "motivo": "aguardando-fato", "pauta": "stf-lei-dosimetria-voto-moraes-plenario-virtual-4-dezembro" }
+  ],
+  "bloqueios": [
+    { "host": "agenciadenoticias.ibge.gov.br", "erro": "http-403" },
+    { "host": "www.camara.leg.br", "erro": "outro", "detalhe": "HTTP 405 em notícias relacionadas e 429 na ficha de tramitação" },
+    { "host": "conexaomt.com", "erro": "http-403" }
+  ],
+  "pr": null
+}
