@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-04T12:20:19-03:00",
+  "fim": "2026-12-04T12:32:00-03:00",
+  "branch": "claude/pd-noticias-20261204-1220",
+  "publicou": ["moraes-vota-validar-lei-dosimetria-stf-2-a-0", "lula-mercosul-brasil-negociar-sozinho-milei"],
+  "descartou": [],
+  "bloqueios": [{ "host": "www.mdzol.com", "erro": "http-403" }],
+  "pr": null
+}
