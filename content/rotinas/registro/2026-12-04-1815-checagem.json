@@ -1,0 +1,26 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-04T18:15:20-03:00",
+  "fim": "2026-12-04T18:28:00-03:00",
+  "branch": "claude/pd-checagem-20261204-1815",
+  "publicou": [
+    "portaria-corte-30-piso-enfermagem-foi-revogada",
+    "nao-ha-segundo-turno-governador-6-de-dezembro"
+  ],
+  "descartou": [
+    {
+      "tema": "Vídeo da antiga Cracolândia apresentado como imigrantes em São Paulo",
+      "motivo": "fonte-unica",
+      "pauta": "video-cracolandia-apresentado-como-imigrantes-sao-paulo"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.justicaeleitoral.jus.br", "erro": "http-403" },
+    { "host": "www.tse.jus.br", "erro": "http-403" },
+    { "host": "cnm.org.br", "erro": "http-403" },
+    { "host": "pesquisa.in.gov.br", "erro": "outro", "detalhe": "conexão encerrada" },
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "ferramenta de leitura recusa o site" },
+    { "host": "api.firecrawl.dev", "erro": "outro", "detalhe": "ferramenta sem permissão nesta rotina" }
+  ],
+  "pr": null
+}

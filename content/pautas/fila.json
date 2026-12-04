@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T18:25:14-03:00",
+  "atualizadoEm": "2026-12-04T18:26:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2607,6 +2607,19 @@
       "rotina": "checagem",
       "primeiraVezVisto": "2026-12-04T09:26:00-03:00",
       "ultimaRevisao": "2026-12-04T09:26:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-cracolandia-apresentado-como-imigrantes-sao-paulo",
+      "rotina": "checagem",
+      "tema": "Vídeo gravado na antiga Cracolândia é apresentado como imagem de imigrantes em São Paulo (Estadão Verifica: enganoso)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.terra.com.br/noticias/brasil/politica/video-que-circula-como-se-mostrasse-imigrantes-em-sao-paulo-foi-gravado-na-cracolandia,583611c72b52e11f3636102c2e90466fxno5dfi7.html"
+      ],
+      "falta": "segunda fonte independente sobre local e data do vídeo",
+      "primeiraVezVisto": "2026-12-04T18:26:00-03:00",
+      "ultimaRevisao": "2026-12-04T18:26:00-03:00",
       "status": "aberta"
     },
     {
