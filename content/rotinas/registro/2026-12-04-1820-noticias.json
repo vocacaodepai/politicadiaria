@@ -1,0 +1,22 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-04T18:20:22-03:00",
+  "fim": "2026-12-04T18:26:00-03:00",
+  "branch": "claude/pd-noticias-20261204-1820",
+  "publicou": [
+    "portaria-2141-folgas-acumuladas-telemarketing",
+    "pec-34-primeira-infancia-constituicao-aprovada"
+  ],
+  "descartou": [
+    {
+      "tema": "Resolução define etapas para criar o Plano Nacional de Minerais Críticos",
+      "motivo": "aguardando-fato",
+      "pauta": "resolucao-plano-nacional-minerais-criticos-4-dezembro"
+    }
+  ],
+  "bloqueios": [
+    { "host": "atlaspublico.com.br", "erro": "http-403" },
+    { "host": "www.planalto.gov.br", "erro": "timeout" }
+  ],
+  "pr": null
+}
