@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T05:23:24-03:00",
+  "atualizadoEm": "2026-12-04T06:26:30-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2522,6 +2522,32 @@
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-12-04T05:23:24-03:00",
       "ultimaRevisao": "2026-12-04T05:23:24-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "lula-ministros-vai-demorar-mulheres-stf-3-dezembro",
+      "rotina": "noticias",
+      "tema": "Lula diz que vai demorar para indicar novos ministros e que haverá muitas mulheres no STF",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://www.dgabc.com.br/Noticia/4372214/lula-diz-vai-demorar-para-anunciar-novos-ministros-e-que-havera-muitas-mulheres-no-stf"
+      ],
+      "falta": "anúncio de ministros ou fala em fonte oficial; ficou fora pelo limite de 2 por rodada",
+      "primeiraVezVisto": "2026-12-04T06:26:30-03:00",
+      "ultimaRevisao": "2026-12-04T06:26:30-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "cupula-mercosul-montevideu-4-dezembro",
+      "rotina": "noticias",
+      "tema": "69ª Cúpula do Mercosul em Montevidéu reúne chefes de Estado em 4/12, com presidência passando à Argentina",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul"
+      ],
+      "falta": "resultado da cúpula de chefes de Estado",
+      "primeiraVezVisto": "2026-12-04T06:26:30-03:00",
+      "ultimaRevisao": "2026-12-04T06:26:30-03:00",
       "status": "aberta"
     }
   ]

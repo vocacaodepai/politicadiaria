@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-04T06:20:06-03:00",
+  "fim": "2026-12-04T06:27:00-03:00",
+  "branch": "claude/pd-noticias-20261204-0620",
+  "publicou": ["mp-setor-aereo-credito-3-bilhoes-leasing", "stf-julga-psd-segundo-turno-rio-virtual"],
+  "descartou": [
+    { "tema": "Lula diz que vai demorar para indicar novos ministros e que haverá muitas mulheres no STF", "motivo": "aguardando-fato", "pauta": "lula-ministros-vai-demorar-mulheres-stf-3-dezembro" },
+    { "tema": "69ª Cúpula do Mercosul em Montevidéu, reunião de chefes de Estado em 4/12", "motivo": "aguardando-fato", "pauta": "cupula-mercosul-montevideu-4-dezembro" }
+  ],
+  "bloqueios": [],
+  "pr": null
+}
