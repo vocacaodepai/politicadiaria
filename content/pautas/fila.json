@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T09:26:00-03:00",
+  "atualizadoEm": "2026-12-04T12:32:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2549,19 +2549,24 @@
       ],
       "falta": "resultado da cúpula de chefes de Estado",
       "primeiraVezVisto": "2026-12-04T06:26:30-03:00",
-      "ultimaRevisao": "2026-12-04T09:20:18-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-04T12:20:19-03:00",
+      "status": "publicada",
+      "slug": "lula-mercosul-brasil-negociar-sozinho-milei"
     },
     {
       "id": "stf-lei-dosimetria-voto-moraes-plenario-virtual-4-dezembro",
       "rotina": "noticias",
       "tema": "STF abre em 4/12 o julgamento virtual da Lei da Dosimetria, com voto do relator Alexandre de Moraes previsto para as 11h",
       "motivo": "aguardando-fato",
-      "fontesAbertas": [],
+      "fontesAbertas": [
+        "https://www.otempo.com.br/politica/judiciario/2026/12/4/moraes-vota-para-validar-lei-da-dosimetria-mas-diz-que-anistia-a-golpistas-seria-inconstitucional",
+        "https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-julgar-acoes-contra-lei-da-dosimetria/"
+      ],
       "falta": "voto do relator, publicado a partir das 11h, em fonte aberta e conferida",
       "primeiraVezVisto": "2026-12-04T09:20:18-03:00",
-      "ultimaRevisao": "2026-12-04T09:20:18-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-04T12:20:19-03:00",
+      "status": "publicada",
+      "slug": "moraes-vota-validar-lei-dosimetria-stf-2-a-0"
     },
     {
       "id": "idh-brasil-79-84-posicao-post-instagram",
