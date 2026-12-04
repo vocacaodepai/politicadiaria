@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-03T21:20:19-03:00",
+  "fim": "2026-12-03T21:30:00-03:00",
+  "branch": "claude/pd-noticias-20261203-2120",
+  "publicou": [
+    "cmo-aprova-relatorios-setoriais-braga-parecer-final",
+    "stf-emendas-impositivas-estados-votos-fachin-fux"
+  ],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
