@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T12:32:00-03:00",
+  "atualizadoEm": "2026-12-04T15:27:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2494,11 +2494,13 @@
       "tema": "Moraes autoriza terminais portuários a contratar fora dos Ogmos para adaptação ao fim da escala 6x1",
       "motivo": "aguardando-fato",
       "fontesAbertas": [
-        "https://www.otempo.com.br/economia/2026/12/3/stf-libera-contratacao-fora-de-cadastro-para-portos-se-adaptarem-a-fim-da-6x1"
+        "https://www.otempo.com.br/economia/2026/12/3/stf-libera-contratacao-fora-de-cadastro-para-portos-se-adaptarem-a-fim-da-6x1",
+        "https://timesbrasil.com.br/brasil/moraes-autoriza-portos-a-contratar-trabalhadores-fora-do-cadastro-para-adotar-escala-5x2",
+        "https://reconectanews.com.br/stf-flexibiliza-contratacao-de-trabalhadores-portuarios-fora-do-ogmo-em-situacoes-especificas/"
       ],
-      "falta": "ficou fora pelo limite de 2 por rodada; abrir nota do STF ou segunda fonte",
+      "falta": "nota do STF ou numero do processo; segunda fonte achada, liminar de 30/11 ou 1/12 ja fora da janela de 48 horas",
       "primeiraVezVisto": "2026-12-03T18:20:16-03:00",
-      "ultimaRevisao": "2026-12-03T18:20:16-03:00",
+      "ultimaRevisao": "2026-12-04T15:27:00-03:00",
       "status": "aberta"
     },
     {

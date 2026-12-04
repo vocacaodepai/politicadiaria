@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-04T15:20:21-03:00",
+  "fim": "2026-12-04T15:28:00-03:00",
+  "branch": "claude/pd-noticias-20261204-1520",
+  "publicou": ["ibge-pobreza-24-8-2025-menor-serie", "edmundo-gonzalez-volta-venezuela-exilio"],
+  "descartou": [],
+  "bloqueios": [{ "host": "agenciadenoticias.ibge.gov.br", "erro": "http-403" }],
+  "pr": null
+}
