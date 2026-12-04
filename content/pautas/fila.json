@@ -2621,6 +2621,19 @@
       "primeiraVezVisto": "2026-12-04T18:26:00-03:00",
       "ultimaRevisao": "2026-12-04T18:26:00-03:00",
       "status": "aberta"
+    },
+    {
+      "id": "resolucao-plano-nacional-minerais-criticos-4-dezembro",
+      "rotina": "noticias",
+      "tema": "Resolução define etapas para criar o Plano Nacional de Minerais Críticos",
+      "motivo": "aguardando-fato",
+      "falta": "fato novo ou texto da resolução; ficou fora pelo limite de 2 por rodada",
+      "fontesAbertas": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/resolucao-preve-etapas-para-criar-plano-nacional-de-minerais-criticos"
+      ],
+      "primeiraVezVisto": "2026-12-04T18:25:14-03:00",
+      "ultimaRevisao": "2026-12-04T18:25:14-03:00",
+      "status": "aberta"
     }
   ]
 }
