@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-05T15:20:17-03:00",
+  "fim": "2026-12-05T15:30:00-03:00",
+  "branch": "claude/pd-noticias-20261205-1520",
+  "publicou": ["eleicao-suplementar-prefeito-7-cidades-6-dezembro", "stf-vista-moraes-escolas-civico-militares-sp"],
+  "descartou": [],
+  "bloqueios": [{ "host": "www.tse.jus.br", "erro": "http-403" }],
+  "pr": null
+}
