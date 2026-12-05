@@ -1,0 +1,15 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-04T21:20:06-03:00",
+  "fim": "2026-12-04T21:27:00-03:00",
+  "branch": "claude/pd-noticias-20261204-2120",
+  "publicou": [
+    "tse-aprova-sem-ressalvas-prestacao-chapa-reeleita",
+    "agu-propoe-codigo-unico-rastrear-verbas-parlamentares"
+  ],
+  "descartou": [
+    { "tema": "STF chega a 4 a 0 pela validade da Lei da Dosimetria", "motivo": "aguardando-fato", "pauta": "stf-lei-dosimetria-placar-4-a-0-4-dezembro" }
+  ],
+  "bloqueios": [{ "host": "www.tse.jus.br", "erro": "http-403" }],
+  "pr": null
+}
