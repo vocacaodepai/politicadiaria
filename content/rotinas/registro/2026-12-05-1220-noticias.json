@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-05T12:20:19-03:00",
+  "fim": "2026-12-05T12:28:00-03:00",
+  "branch": "claude/pd-noticias-20261205-1220",
+  "publicou": ["pgr-denuncia-stefanutto-inss-operacao-sem-desconto", "tre-ce-mantem-condenacao-ciro-gomes-violencia-genero"],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "www.mpf.mp.br", "erro": "http-404" },
+    { "host": "www.tre-ce.jus.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
