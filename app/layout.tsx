@@ -1,3 +1,4 @@
+import Script from 'next/script';
 import type { Metadata, Viewport } from "next";
 import { Inter, Newsreader } from "next/font/google";
 import "./globals.css";
@@ -174,6 +175,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: safeJsonLd([organizationJsonLd, websiteJsonLd]) }}
         />
+        <Script src="/amz/preco.js" strategy="lazyOnload" />
       </body>
     </html>
   );
