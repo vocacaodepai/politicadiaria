@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T06:27:00-03:00",
+  "atualizadoEm": "2026-12-05T09:19:30-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2459,7 +2459,7 @@
       ],
       "falta": "vaga na rodada (limite de 3); abrir segunda fonte",
       "primeiraVezVisto": "2026-12-03T09:21:30-03:00",
-      "ultimaRevisao": "2026-12-03T09:21:30-03:00",
+      "ultimaRevisao": "2026-12-05T09:19:30-03:00",
       "status": "aberta"
     },
     {
@@ -2594,7 +2594,7 @@
       "falta": "nota oficial sobre fechamento de poços ou segunda checagem aberta",
       "rotina": "checagem",
       "primeiraVezVisto": "2026-12-04T09:26:00-03:00",
-      "ultimaRevisao": "2026-12-04T09:26:00-03:00",
+      "ultimaRevisao": "2026-12-05T09:19:30-03:00",
       "status": "aberta"
     },
     {
@@ -2620,7 +2620,7 @@
       ],
       "falta": "segunda fonte independente sobre local e data do vídeo",
       "primeiraVezVisto": "2026-12-04T18:26:00-03:00",
-      "ultimaRevisao": "2026-12-04T18:26:00-03:00",
+      "ultimaRevisao": "2026-12-05T09:19:30-03:00",
       "status": "aberta"
     },
     {
