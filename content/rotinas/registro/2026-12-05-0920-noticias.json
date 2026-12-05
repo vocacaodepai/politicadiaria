@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-05T09:20:23-03:00",
+  "fim": "2026-12-05T09:28:00-03:00",
+  "branch": "claude/pd-noticias-20261205-0920",
+  "publicou": ["dosimetria-cinco-votos-falta-um-maioria", "lula-orsi-nova-ponte-rio-jaguarao"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}

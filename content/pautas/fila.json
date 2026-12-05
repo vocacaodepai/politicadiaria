@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T09:19:30-03:00",
+  "atualizadoEm": "2026-12-05T09:28:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2642,10 +2642,14 @@
       "tema": "STF chega a 4 a 0 no plenário virtual pela validade da Lei da Dosimetria, com votos de Gilmar Mendes e Zanin",
       "motivo": "aguardando-fato",
       "falta": "maioria ou fim do julgamento (até 15/12); ficou fora pelo limite de 2 por rodada",
-      "fontesAbertas": [],
+      "fontesAbertas": [
+        "https://www.cnnbrasil.com.br/politica/lei-da-dosimetria-voto-de-moraes-sinaliza-limites-a-reducao-de-penas/",
+        "https://sbtnews.sbt.com.br/noticia/politica/stf-tem-5x0-a-favor-da-dosimetria-que-pode-beneficiar-bolsonaro"
+      ],
       "primeiraVezVisto": "2026-12-04T21:26:00-03:00",
-      "ultimaRevisao": "2026-12-04T21:26:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-05T09:28:00-03:00",
+      "status": "publicada",
+      "slug": "dosimetria-cinco-votos-falta-um-maioria"
     }
   ]
 }
