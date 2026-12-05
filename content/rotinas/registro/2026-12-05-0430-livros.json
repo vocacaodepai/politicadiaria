@@ -1,0 +1,20 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-05T04:30:38-03:00",
+  "fim": "2026-12-05T04:40:00-03:00",
+  "branch": "claude/pd-livros-20261205-0430",
+  "publicou": [
+    "presidencialismo-de-coalizao-abranches-companhia-das-letras",
+    "o-grande-debate-burke-paine-yuval-levin-record",
+    "a-era-dos-muros-tim-marshall-zahar"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "fff.org", "erro": "http-403" },
+    { "host": "spectator.org", "erro": "http-403" },
+    { "host": "www.aei.org", "erro": "http-403" },
+    { "host": "www.washingtonexaminer.com", "erro": "http-403" },
+    { "host": "margallapapers.ndu.edu.pk", "erro": "http-5xx" }
+  ],
+  "pr": null
+}
