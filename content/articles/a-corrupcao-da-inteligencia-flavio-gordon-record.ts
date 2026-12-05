@@ -20,7 +20,7 @@ export const article: Article = {
   ],
   sources: [
     { label: "Record: página de A Corrupção da Inteligência (sinopse, 364 páginas, ISBN 978-85-01-11082-4)", url: "https://www.record.com.br/en/products/a-corrupcao-da-inteligencia" },
-    { label: "Amazon Brasil: ficha da edição da Record (ISBN 8501110825), consultada em 29/10/2026", url: "https://www.amazon.com.br/dp/8501110825" },
+    { label: "Amazon Brasil: ficha da edição da Record (ISBN 8501110825), consultada em 29/10/2026", url: "https://www.amazon.com.br/dp/8501110825?tag=politicadiaria-20" },
     { label: "Gazeta do Povo: resenha de Rodrigo Constantino sobre o livro", url: "https://www.gazetadopovo.com.br/rodrigo-constantino/artigos/corrupcao-da-inteligencia-brilhante-documento-de-uma-epoca-sombria/" },
   ],
   review: {

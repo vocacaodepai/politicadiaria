@@ -19,7 +19,7 @@ export const article: Article = {
     "A nota 7,9 premia a narrativa e a síntese histórica e desconta o rigor: historiadores como Andrew Porter e Immanuel Wallerstein criticam o balanço favorável, a seleção de evidências e o pouco peso dado aos custos e às vozes locais.",
   ],
   sources: [
-    { label: "Amazon Brasil: ficha da edição da Planeta (ISBN 978-8576655305, 448 páginas)", url: "https://www.amazon.com.br/dp/8576655306" },
+    { label: "Amazon Brasil: ficha da edição da Planeta (ISBN 978-8576655305, 448 páginas)", url: "https://www.amazon.com.br/dp/8576655306?tag=politicadiaria-20" },
     { label: "Reviews in History: resenha de Andrew Porter sobre Empire (2003)", url: "https://reviews.history.ac.uk/review/325/" },
     { label: "YaleGlobal: resenha de Immanuel Wallerstein sobre Empire (2003)", url: "https://archive-yaleglobal.yale.edu/empire" },
     { label: "Wikipedia: Niall Ferguson (biografia e obras)", url: "https://en.wikipedia.org/wiki/Niall_Ferguson" },
@@ -104,7 +104,7 @@ export const article: Article = {
     <p>Não serve a quem procura um estudo acadêmico especializado, uma história feita a partir das fontes dos povos colonizados ou uma abordagem neutra entre as interpretações. Quem quiser ver os dois lados deve ler as resenhas críticas citadas aqui junto com o livro.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição indicada é a da Planeta, 1ª edição, publicada em 1º de julho de 2010, em português, com 448 páginas e ISBN-13 978-8576655305, conforme a <a href="https://www.amazon.com.br/dp/8576655306" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 01/11/2026. A página não exibiu preço na consulta, então confira o valor atual antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição indicada é a da Planeta, 1ª edição, publicada em 1º de julho de 2010, em português, com 448 páginas e ISBN-13 978-8576655305, conforme a <a href="https://www.amazon.com.br/dp/8576655306?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 01/11/2026. A página não exibiu preço na consulta, então confira o valor atual antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Para comparar visões de ordem internacional, há <a href="/artigos/sobre-a-china-kissinger-objetiva">Sobre a China</a>, de Kissinger, e <a href="/artigos/a-vinganca-da-geografia-kaplan-campus">A Vingança da Geografia</a>, de Kaplan. Todas as análises estão na <a href="/reviews">lista de resenhas</a>, e o noticiário internacional está em <a href="/noticias">Notícias</a>.</p>

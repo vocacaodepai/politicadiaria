@@ -19,7 +19,7 @@ export const article: Article = {
     "A nota 7,8 premia a profundidade de um clássico e a clareza da seleção e desconta o fato de a edição ser condensada e o foco em uma economia do século 18.",
   ],
   sources: [
-    { label: "Amazon Brasil: ficha da edição da Nova Fronteira, versão condensada (ISBN 978-6556407074, 672 páginas)", url: "https://www.amazon.com.br/dp/6556407070" },
+    { label: "Amazon Brasil: ficha da edição da Nova Fronteira, versão condensada (ISBN 978-6556407074, 672 páginas)", url: "https://www.amazon.com.br/dp/6556407070?tag=politicadiaria-20" },
     { label: "Wikipedia: The Wealth of Nations (estrutura, teses, recepção e críticas)", url: "https://en.wikipedia.org/wiki/The_Wealth_of_Nations" },
     { label: "Wikipedia: Adam Smith (biografia e obras)", url: "https://en.wikipedia.org/wiki/Adam_Smith" },
   ],
@@ -100,7 +100,7 @@ export const article: Article = {
     <p>Não serve a quem busca análise econômica quantitativa, previsões ou um guia de política econômica para o Brasil. Também não substitui a obra completa para pesquisa acadêmica. Para o cenário atual, as <a href="/noticias">notícias de economia</a> e as pautas do Congresso são mais úteis.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição analisada é a versão condensada da Nova Fronteira, 5ª edição, publicada em 23 de maio de 2023, em português, com 672 páginas, ISBN-10 6556407070 e ISBN-13 978-6556407074, conforme a <a href="https://www.amazon.com.br/dp/6556407070" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 26/10/2026. O preço não foi verificado como valor único, porque a loja exibe valores que variam por formato e vendedor; confira o preço antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição analisada é a versão condensada da Nova Fronteira, 5ª edição, publicada em 23 de maio de 2023, em português, com 672 páginas, ISBN-10 6556407070 e ISBN-13 978-6556407074, conforme a <a href="https://www.amazon.com.br/dp/6556407070?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 26/10/2026. O preço não foi verificado como valor único, porque a loja exibe valores que variam por formato e vendedor; confira o preço antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Quem gostar de Smith pode seguir para <em>Capitalismo e Liberdade</em> e <em>Livre para Escolher</em>, de Friedman, e para <a href="/artigos/mises-as-seis-licoes-lvm">As Seis Lições</a>, de Mises, mais curtas e diretas. Todas as análises estão na <a href="/reviews">lista de resenhas</a>.</p>

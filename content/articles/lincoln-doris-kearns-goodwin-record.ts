@@ -21,7 +21,7 @@ export const article: Article = {
   sources: [
     { label: "Wikipedia: Team of Rivals", url: "https://en.wikipedia.org/wiki/Team_of_Rivals" },
     { label: "Editora Record: Lincoln, de Doris Kearns Goodwin", url: "https://www.record.com.br/en/products/lincoln" },
-    { label: "Amazon Brasil: Lincoln, de Doris Kearns Goodwin, Record (ISBN 8501401358)", url: "https://www.amazon.com.br/dp/8501401358" },
+    { label: "Amazon Brasil: Lincoln, de Doris Kearns Goodwin, Record (ISBN 8501401358)", url: "https://www.amazon.com.br/dp/8501401358?tag=politicadiaria-20" },
   ],
   review: {
     tool: "Lincoln",
@@ -103,7 +103,7 @@ export const article: Article = {
     <p>Também vale separar o que o livro afirma do que o público projeta sobre ele. A Wikipedia registra que, depois de 2008, a expressão "time de rivais" passou a ser usada em comparações com a formação do governo de Barack Obama, quando ele nomeou Hillary Clinton secretária de Estado. O debate público tende a aplicar a ideia a qualquer ministério de coalizão. Essas analogias são interpretações de quem as faz, e não conclusões da obra, que trata de um país, de uma guerra e de uma época específicos.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição consultada é a da Record, 16ª edição, de 15 de janeiro de 2013, tradução de Waldéa Barcellos, em português, com 322 páginas, ISBN-10 8501401358 e ISBN-13 978-8501401359, conforme a <a href="https://www.amazon.com.br/dp/8501401358" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 02/11/2026. O preço de capa listado é R$ 84,90, e a oferta na consulta era de R$ 67,92. A página da própria <a href="https://www.record.com.br/en/products/lincoln" rel="noopener noreferrer nofollow" target="_blank">Record</a> indicava a obra como esgotada, de modo que a disponibilidade varia. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição consultada é a da Record, 16ª edição, de 15 de janeiro de 2013, tradução de Waldéa Barcellos, em português, com 322 páginas, ISBN-10 8501401358 e ISBN-13 978-8501401359, conforme a <a href="https://www.amazon.com.br/dp/8501401358?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 02/11/2026. O preço de capa listado é R$ 84,90, e a oferta na consulta era de R$ 67,92. A página da própria <a href="https://www.record.com.br/en/products/lincoln" rel="noopener noreferrer nofollow" target="_blank">Record</a> indicava a obra como esgotada, de modo que a disponibilidade varia. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Para outras biografias de estadistas, há <a href="/artigos/reagan-e-thatcher-richard-aldous-record">Reagan e Thatcher</a>, de Richard Aldous, e <a href="/artigos/d-pedro-ii-jose-murilo-de-carvalho-companhia-das-letras">D. Pedro II</a>, de José Murilo de Carvalho. Todas as análises estão na <a href="/reviews">lista de resenhas</a>.</p>

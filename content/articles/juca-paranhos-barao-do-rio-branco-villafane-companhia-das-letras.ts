@@ -28,7 +28,7 @@ export const article: Article = {
   sources: [
     { label: "Companhia das Letras: Juca Paranhos, o Barão do Rio Branco", url: "https://www.companhiadasletras.com.br/livro/9788535931525/juca-paranhos-o-barao-do-rio-branco" },
     { label: "IstoÉ: Rio Branco foi um realista, diz seu biógrafo (28/09/2018)", url: "https://istoe.com.br/rio-branco-foi-um-realista-diz-seu-biografo/" },
-    { label: "Amazon Brasil: Juca Paranhos, o Barão do Rio Branco (ASIN 853593152X)", url: "https://www.amazon.com.br/dp/853593152X" },
+    { label: "Amazon Brasil: Juca Paranhos, o Barão do Rio Branco (ASIN 853593152X)", url: "https://www.amazon.com.br/dp/853593152X?tag=politicadiaria-20" },
   ],
   review: {
     tool: "Juca Paranhos, o Barão do Rio Branco",
@@ -107,7 +107,7 @@ export const article: Article = {
     <p>Não serve a quem quer uma leitura rápida ou um resumo dos fatos para prova. Para esse uso, há obras mais curtas. Também não é a melhor escolha para quem busca análise do presente: o livro é de história, e as lições de hoje ficam por conta do leitor.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição da Companhia das Letras foi lançada em 28 de setembro de 2018, em brochura de 23 x 16 cm, com 560 páginas e ISBN-13 978-85-359-3152-5, segundo a página da editora. A <a href="https://www.amazon.com.br/dp/853593152X" rel="noopener noreferrer nofollow" target="_blank">Amazon Brasil</a> lista a obra com o ISBN-10 853593152X. A página da editora não mostra preço, e não o verificamos em outra fonte: confira o valor atual antes de comprar.</p>
+    <p>A edição da Companhia das Letras foi lançada em 28 de setembro de 2018, em brochura de 23 x 16 cm, com 560 páginas e ISBN-13 978-85-359-3152-5, segundo a página da editora. A <a href="https://www.amazon.com.br/dp/853593152X?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">Amazon Brasil</a> lista a obra com o ISBN-10 853593152X. A página da editora não mostra preço, e não o verificamos em outra fonte: confira o valor atual antes de comprar.</p>
     <p>Como a biografia é extensa, a edição em papel facilita as anotações e o retorno a trechos. A versão digital, se disponível, serve a quem lê em deslocamento.</p>
 
     <h2>Livros para ler depois</h2>

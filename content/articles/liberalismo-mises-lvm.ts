@@ -19,7 +19,7 @@ export const article: Article = {
     "A nota 7,3 premia a clareza e o alcance das ideias e desconta o rigor empírico e a atualidade: o texto é um ensaio de 1927, com poucos dados e pouco diálogo com escolas rivais.",
   ],
   sources: [
-    { label: "Amazon Brasil: ficha da edição da LVM (ISBN 978-8562816154, 210 páginas)", url: "https://www.amazon.com.br/dp/8562816159" },
+    { label: "Amazon Brasil: ficha da edição da LVM (ISBN 978-8562816154, 210 páginas)", url: "https://www.amazon.com.br/dp/8562816159?tag=politicadiaria-20" },
     { label: "Wikipedia: Liberalism: The Classical Tradition (publicação, tradução e teses)", url: "https://en.wikipedia.org/wiki/Liberalism:_The_Classical_Tradition" },
     { label: "Mises Institute: Liberalism: The Classical Tradition (temas do livro)", url: "https://mises.org/library/book/liberalism-classical-tradition" },
     { label: "Wikipedia: Ludwig von Mises (biografia)", url: "https://en.wikipedia.org/wiki/Ludwig_von_Mises" },
@@ -104,7 +104,7 @@ export const article: Article = {
     <p>Não serve a quem procura evidência quantitativa, análise de política pública brasileira ou uma visão equilibrada entre escolas econômicas. Para o contexto nacional, vale ler <a href="/artigos/a-lanterna-na-popa-roberto-campos-topbooks">A Lanterna na Popa</a>, de Roberto Campos, e acompanhar o noticiário em <a href="/noticias">Notícias</a>.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição indicada é a da LVM Editora, 2ª edição, em português, brochura, com 210 páginas, ISBN-10 8562816159 e ISBN-13 978-8562816154, conforme a <a href="https://www.amazon.com.br/dp/8562816159" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 01/11/2026. A página exibia a data de publicação de 1º de janeiro de 2010 e o preço de R$ 69,90 na brochura, com ofertas a partir de R$ 60,77. Os valores variam, então confira o preço atual antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição indicada é a da LVM Editora, 2ª edição, em português, brochura, com 210 páginas, ISBN-10 8562816159 e ISBN-13 978-8562816154, conforme a <a href="https://www.amazon.com.br/dp/8562816159?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 01/11/2026. A página exibia a data de publicação de 1º de janeiro de 2010 e o preço de R$ 69,90 na brochura, com ofertas a partir de R$ 60,77. Os valores variam, então confira o preço atual antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Para aprofundar a escola austríaca, o caminho é <a href="/artigos/acao-humana-mises-lvm">Ação Humana</a>. Para comparar liberalismo e conservadorismo, há <a href="/artigos/reflexoes-revolucao-franca-burke-vide">Reflexões sobre a Revolução na França</a>, de Burke. Todas as análises estão na <a href="/reviews">lista de resenhas</a>.</p>

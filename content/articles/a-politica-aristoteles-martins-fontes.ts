@@ -20,7 +20,7 @@ export const article: Article = {
   ],
   sources: [
     { label: "Wikipedia: Politics (Aristotle)", url: "https://en.wikipedia.org/wiki/Politics_(Aristotle)" },
-    { label: "Amazon Brasil: A Política, de Aristóteles, Martins Fontes (ISBN 8533623232)", url: "https://www.amazon.com.br/dp/8533623232" },
+    { label: "Amazon Brasil: A Política, de Aristóteles, Martins Fontes (ISBN 8533623232)", url: "https://www.amazon.com.br/dp/8533623232?tag=politicadiaria-20" },
   ],
   review: {
     tool: "A Política",
@@ -99,7 +99,7 @@ export const article: Article = {
     <p>Não serve a quem busca uma exposição curta e fácil, um guia de ação política ou um tratado sobre democracia representativa moderna. Para essa última, o leitor deve ir a <a href="/artigos/o-federalista-hamilton-madison-jay-lider">O Federalista</a> e a <a href="/artigos/a-democracia-na-america-tocqueville-edipro">A Democracia na América</a>.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição consultada é a da Martins Fontes, na série Vozes de Bolso, publicada em 10 de maio de 2019, em português, com 352 páginas, ISBN-10 8533623232 e ISBN-13 978-8533623231, conforme a <a href="https://www.amazon.com.br/dp/8533623232" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 02/11/2026. A página exibia o preço de R$ 59,90 na consulta, e o valor muda com ofertas. Ela não informa tradutor nem presença de notas, dado que o leitor deve confirmar na loja antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição consultada é a da Martins Fontes, na série Vozes de Bolso, publicada em 10 de maio de 2019, em português, com 352 páginas, ISBN-10 8533623232 e ISBN-13 978-8533623231, conforme a <a href="https://www.amazon.com.br/dp/8533623232?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 02/11/2026. A página exibia o preço de R$ 59,90 na consulta, e o valor muda com ofertas. Ela não informa tradutor nem presença de notas, dado que o leitor deve confirmar na loja antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Para a continuação direta do tema, vale ler <a href="/artigos/leviata-hobbes-martin-claret">Leviatã</a>, de Hobbes, e <a href="/artigos/do-espirito-das-leis-montesquieu-martin-claret">Do Espírito das Leis</a>, de Montesquieu, que retomam a pergunta sobre a melhor forma de governo. Todas as análises estão na <a href="/reviews">lista de resenhas</a>.</p>

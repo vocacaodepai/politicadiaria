@@ -19,7 +19,7 @@ export const article: Article = {
     "A nota 7,5 premia a profundidade e a atualidade da separação dos poderes e desconta a leitura, pelo tamanho e pela estrutura, e as teses sobre clima, que carecem de rigor para o leitor de hoje.",
   ],
   sources: [
-    { label: "Amazon Brasil: ficha da edição da Martin Claret (ISBN 978-8544000359, 883 páginas)", url: "https://www.amazon.com.br/dp/8544000355" },
+    { label: "Amazon Brasil: ficha da edição da Martin Claret (ISBN 978-8544000359, 883 páginas)", url: "https://www.amazon.com.br/dp/8544000355?tag=politicadiaria-20" },
     { label: "Wikipedia: The Spirit of Law (estrutura, tese, recepção e críticas)", url: "https://en.wikipedia.org/wiki/The_Spirit_of_Laws" },
     { label: "Wikipedia: Montesquieu (biografia e obras)", url: "https://en.wikipedia.org/wiki/Montesquieu" },
     { label: "Planalto: Constituição Federal de 1988, art. 2º", url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" },
@@ -101,7 +101,7 @@ export const article: Article = {
     <p>Não serve a quem busca um guia rápido sobre o sistema político brasileiro, nem a quem quer uma leitura curta e linear. Para acompanhar como os Poderes funcionam hoje, o painel do <a href="/congresso">Congresso por dentro</a> mostra deputados e senadores com dados oficiais.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição indicada é a da Martin Claret, 1ª edição, publicada em 1º de maio de 2015, em português, com 883 páginas, ISBN-10 8544000355 e ISBN-13 978-8544000359, e tradução de Roberto Leal Ferreira, conforme a <a href="https://www.amazon.com.br/dp/8544000355" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 26/10/2026. O preço não foi verificado como valor único, porque a loja exibe valores que variam por formato e vendedor; confira o preço antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição indicada é a da Martin Claret, 1ª edição, publicada em 1º de maio de 2015, em português, com 883 páginas, ISBN-10 8544000355 e ISBN-13 978-8544000359, e tradução de Roberto Leal Ferreira, conforme a <a href="https://www.amazon.com.br/dp/8544000355?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 26/10/2026. O preço não foi verificado como valor único, porque a loja exibe valores que variam por formato e vendedor; confira o preço antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Quem quiser seguir a linha de Montesquieu pode ler <em>O Federalista</em> e <em>A Democracia na América</em>, citados acima, e <a href="/artigos/a-constituicao-da-liberdade-hayek-avis-rara">A Constituição da Liberdade</a>, de Hayek, que discute o império da lei. Todas as análises estão na <a href="/reviews">lista de resenhas</a>.</p>

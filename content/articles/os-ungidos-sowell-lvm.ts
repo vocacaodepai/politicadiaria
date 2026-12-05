@@ -19,7 +19,7 @@ export const article: Article = {
     "A nota 7,5 premia a clareza e a leitura envolvente e desconta a atualidade e o tom polêmico: resenhistas apontam o desprezo pelos adversários e o foco em debates americanos das décadas de 1960 a 1990.",
   ],
   sources: [
-    { label: "Amazon Brasil: ficha da edição da LVM (ISBN 978-6550520540, 344 páginas)", url: "https://www.amazon.com.br/dp/6550520541" },
+    { label: "Amazon Brasil: ficha da edição da LVM (ISBN 978-6550520540, 344 páginas)", url: "https://www.amazon.com.br/dp/6550520541?tag=politicadiaria-20" },
     { label: "Wikipedia: The Vision of the Anointed (publicação e tese)", url: "https://en.wikipedia.org/wiki/The_Vision_of_the_Anointed" },
     { label: "Reason: Blurred Vision (resenha crítica de 1995)", url: "https://reason.com/1995/11/01/blurred-vision-2/" },
     { label: "Wikipedia: Thomas Sowell (biografia)", url: "https://en.wikipedia.org/wiki/Thomas_Sowell" },
@@ -103,7 +103,7 @@ export const article: Article = {
     <p>Não serve a quem busca um estudo de política pública brasileira, uma análise estatística rigorosa ou uma exposição neutra entre campos. É um livro com tese e se lê melhor ao lado de autores que pensem diferente.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição indicada é a da LVM Editora, 2ª edição, de 30 de dezembro de 2022, em português, com 344 páginas, ISBN-10 6550520541 e ISBN-13 978-6550520540, conforme a <a href="https://www.amazon.com.br/dp/6550520541" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 01/11/2026. A página não exibiu preço na consulta, então confira o valor atual antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição indicada é a da LVM Editora, 2ª edição, de 30 de dezembro de 2022, em português, com 344 páginas, ISBN-10 6550520541 e ISBN-13 978-6550520540, conforme a <a href="https://www.amazon.com.br/dp/6550520541?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 01/11/2026. A página não exibiu preço na consulta, então confira o valor atual antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Para o contexto das ideias, há <a href="/artigos/o-caminho-da-servidao-hayek-lvm">O Caminho da Servidão</a>, de Hayek. Para uma introdução curta à economia, <a href="/artigos/economia-numa-unica-licao-hazlitt-lvm">Economia numa Única Lição</a>. Todas as análises estão na <a href="/reviews">lista de resenhas</a>.</p>
