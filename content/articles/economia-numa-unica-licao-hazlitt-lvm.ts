@@ -19,7 +19,7 @@ export const article: Article = {
     "A nota 7,6 premia a clareza e a leitura fluida e desconta o rigor: o livro quase não usa estatísticas e deixa de fora as objeções de escolas rivais.",
   ],
   sources: [
-    { label: "Amazon Brasil: ficha da edição da LVM (ISBN 978-8562816178, 208 páginas)", url: "https://www.amazon.com.br/dp/8562816175" },
+    { label: "Amazon Brasil: ficha da edição da LVM (ISBN 978-8562816178, 208 páginas)", url: "https://www.amazon.com.br/dp/8562816175?tag=politicadiaria-20" },
     { label: "Wikipedia: Economics in One Lesson (tese, capítulos e contexto)", url: "https://en.wikipedia.org/wiki/Economics_in_One_Lesson" },
     { label: "Wikipedia: Henry Hazlitt (biografia)", url: "https://en.wikipedia.org/wiki/Henry_Hazlitt" },
   ],
@@ -99,7 +99,7 @@ export const article: Article = {
     <p>Não serve a quem procura evidência empírica, modelos formais ou um estudo de política pública. Também não é o melhor ponto de partida para quem quer comparar escolas econômicas: para isso, é preciso ler os autores rivais. O livro oferece um método e uma convicção, e é assim que deve ser lido.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição indicada é a da LVM Editora, 4ª edição, publicada em 1º de janeiro de 2010, em português, com 208 páginas, ISBN-10 8562816175 e ISBN-13 978-8562816178, conforme a <a href="https://www.amazon.com.br/dp/8562816175" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 19/10/2026. A loja pode ter reimpressões ou edições mais novas com outra paginação; o preço não foi verificado como valor único, então confira o valor na página da edição antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição indicada é a da LVM Editora, 4ª edição, publicada em 1º de janeiro de 2010, em português, com 208 páginas, ISBN-10 8562816175 e ISBN-13 978-8562816178, conforme a <a href="https://www.amazon.com.br/dp/8562816175?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 19/10/2026. A loja pode ter reimpressões ou edições mais novas com outra paginação; o preço não foi verificado como valor único, então confira o valor na página da edição antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Para aprofundar a escola austríaca, o caminho é <a href="/artigos/o-caminho-da-servidao-hayek-lvm">O Caminho da Servidão</a>, de Hayek, e <a href="/artigos/mises-as-seis-licoes-lvm">As Seis Lições</a>, de Mises. Para a crítica às ideias que dominam a conversa pública, há <a href="/artigos/os-intelectuais-e-a-sociedade-sowell-e-realizacoes">Os Intelectuais e a Sociedade</a>, de Thomas Sowell. Todas as análises estão na <a href="/reviews">lista de resenhas</a>, e o noticiário econômico está em <a href="/noticias">Notícias</a>.</p>

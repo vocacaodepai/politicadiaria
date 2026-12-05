@@ -22,7 +22,7 @@ export const article: Article = {
     { label: "Wikipedia em português: Carlos Lacerda", url: "https://pt.wikipedia.org/wiki/Carlos_Lacerda" },
     { label: "História da Ditadura: A ascensão e queda de um Ícaro, obituário de Carlos Lacerda", url: "https://www.historiadaditadura.com.br/post/aascensaoequedadeumicaroumobituariodecarloslacerda" },
     { label: "Travessa: ficha de Depoimento, de Carlos Lacerda (Nova Fronteira)", url: "https://www.travessa.com.br/depoimento/artigo/77bf8b88-ff99-4423-83c5-2d21d2d3d5d1" },
-    { label: "Amazon Brasil: ficha da edição da Nova Fronteira (ISBN 852090016X), consultada em 29/10/2026", url: "https://www.amazon.com.br/dp/852090016X" },
+    { label: "Amazon Brasil: ficha da edição da Nova Fronteira (ISBN 852090016X), consultada em 29/10/2026", url: "https://www.amazon.com.br/dp/852090016X?tag=politicadiaria-20" },
   ],
   review: {
     tool: "Depoimento",

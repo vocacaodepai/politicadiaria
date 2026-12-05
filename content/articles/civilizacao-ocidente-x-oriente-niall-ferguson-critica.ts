@@ -19,7 +19,7 @@ export const article: Article = {
     "A nota 7,5 premia a narrativa envolvente e a ambição do tema e desconta o rigor: historiadores como Noel Malcolm criticam o método e há quem veja viés a favor do Ocidente.",
   ],
   sources: [
-    { label: "Amazon Brasil: ficha da edição da Crítica (ISBN 978-8542208702, 456 páginas)", url: "https://www.amazon.com.br/dp/8542208706" },
+    { label: "Amazon Brasil: ficha da edição da Crítica (ISBN 978-8542208702, 456 páginas)", url: "https://www.amazon.com.br/dp/8542208706?tag=politicadiaria-20" },
     { label: "Wikipedia: Niall Ferguson (obra, recepção e críticas)", url: "https://en.wikipedia.org/wiki/Niall_Ferguson" },
     { label: "Hoover Institution: perfil de Niall Ferguson", url: "https://www.hoover.org/profiles/niall-ferguson" },
   ],
@@ -99,7 +99,7 @@ export const article: Article = {
     <p>Não serve a quem procura uma história neutra e sem tese, um manual de relações internacionais ou um livro sobre o Brasil: o país aparece pouco. Para a formação política local, são mais indicados <a href="/artigos/raizes-do-brasil-sergio-buarque">Raízes do Brasil</a> e <a href="/artigos/os-donos-do-poder-faoro-resenha">Os Donos do Poder</a>.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição indicada é a da Crítica, 2ª edição, publicada em 20 de janeiro de 2017, em português, com 456 páginas, ISBN-10 8542208706 e ISBN-13 978-8542208702, conforme a <a href="https://www.amazon.com.br/dp/8542208706" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 19/10/2026. Outras edições circulam no mercado, de modo que o ISBN pode variar conforme o formato; o preço não foi verificado como valor único, então confira o valor na página da edição antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição indicada é a da Crítica, 2ª edição, publicada em 20 de janeiro de 2017, em português, com 456 páginas, ISBN-10 8542208706 e ISBN-13 978-8542208702, conforme a <a href="https://www.amazon.com.br/dp/8542208706?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 19/10/2026. Outras edições circulam no mercado, de modo que o ISBN pode variar conforme o formato; o preço não foi verificado como valor único, então confira o valor na página da edição antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Para a leitura de poder e geopolítica, há <a href="/artigos/ordem-mundial-kissinger-objetiva">Ordem Mundial</a>, de Kissinger, e <a href="/artigos/prisioneiros-da-geografia-tim-marshall">Prisioneiros da Geografia</a>. Para o papel das instituições, <a href="/artigos/por-que-as-nacoes-fracassam-acemoglu">Por que as Nações Fracassam</a>. Para a tradição que Ferguson reivindica, <a href="/artigos/a-mentalidade-conservadora-russell-kirk-e-realizacoes">A Mentalidade Conservadora</a>, de Kirk. Todas as análises estão na <a href="/reviews">lista de resenhas</a>.</p>

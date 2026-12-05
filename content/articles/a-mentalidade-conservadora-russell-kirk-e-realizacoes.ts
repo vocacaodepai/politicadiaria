@@ -19,7 +19,7 @@ export const article: Article = {
     "A nota 7,7 premia a profundidade e o rigor de um clássico de história das ideias e desconta a leitura, que é longa e densa, e a atualidade, pelo foco anglo-americano.",
   ],
   sources: [
-    { label: "Amazon Brasil: ficha da edição da É Realizações (ISBN 978-6586217230, 832 páginas)", url: "https://www.amazon.com.br/dp/6586217237" },
+    { label: "Amazon Brasil: ficha da edição da É Realizações (ISBN 978-6586217230, 832 páginas)", url: "https://www.amazon.com.br/dp/6586217237?tag=politicadiaria-20" },
     { label: "Wikipedia: The Conservative Mind (conteúdo, recepção e edições)", url: "https://en.wikipedia.org/wiki/The_Conservative_Mind" },
     { label: "Wikipedia: Russell Kirk (biografia)", url: "https://en.wikipedia.org/wiki/Russell_Kirk" },
   ],
@@ -99,7 +99,7 @@ export const article: Article = {
     <p>Não serve a quem procura um manual de políticas públicas, um guia sobre o conservadorismo brasileiro atual ou uma leitura rápida. Também não é o melhor ponto de partida para o leitor que só quer entender o noticiário: para isso, as <a href="/noticias">notícias</a> e o painel de <a href="/congresso">Congresso por dentro</a> são mais úteis.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição indicada é a da É Realizações, 1ª edição, publicada em 23 de dezembro de 2020, em português, com 832 páginas, ISBN-10 6586217237 e ISBN-13 978-6586217230, conforme a <a href="https://www.amazon.com.br/dp/6586217237" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 19/10/2026. A página exibiu valores diferentes para formatos e vendedores, por isso o preço não foi verificado como valor único; confira na loja o preço da edição antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição indicada é a da É Realizações, 1ª edição, publicada em 23 de dezembro de 2020, em português, com 832 páginas, ISBN-10 6586217237 e ISBN-13 978-6586217230, conforme a <a href="https://www.amazon.com.br/dp/6586217237?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 19/10/2026. A página exibiu valores diferentes para formatos e vendedores, por isso o preço não foi verificado como valor único; confira na loja o preço da edição antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Quem quiser ir à origem da tradição pode ler as <a href="/artigos/reflexoes-revolucao-franca-burke-vide">Reflexões sobre a Revolução na França</a>, de Burke. Para o lado econômico do debate, há <a href="/artigos/mises-as-seis-licoes-lvm">As Seis Lições</a>, de Mises. Para a crítica às elites intelectuais, <a href="/artigos/os-intelectuais-e-a-sociedade-sowell-e-realizacoes">Os Intelectuais e a Sociedade</a>, de Thomas Sowell. Todas as análises estão na <a href="/reviews">lista de resenhas</a>.</p>

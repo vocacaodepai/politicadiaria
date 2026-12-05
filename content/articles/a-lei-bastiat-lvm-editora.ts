@@ -20,7 +20,7 @@ export const article: Article = {
   ],
   sources: [
     { label: "Wikipedia em português: Frédéric Bastiat", url: "https://pt.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Bastiat" },
-    { label: "Amazon Brasil: ficha da edição da LVM Editora (ISBN 8593751555), consultada em 29/10/2026", url: "https://www.amazon.com.br/dp/8593751555" },
+    { label: "Amazon Brasil: ficha da edição da LVM Editora (ISBN 8593751555), consultada em 29/10/2026", url: "https://www.amazon.com.br/dp/8593751555?tag=politicadiaria-20" },
     { label: "InfoMoney: coluna do IFL sobre A Lei, de Bastiat (15/04/2019)", url: "https://www.infomoney.com.br/?p=238196" },
   ],
   review: {

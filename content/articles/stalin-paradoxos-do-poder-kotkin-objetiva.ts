@@ -21,7 +21,7 @@ export const article: Article = {
   sources: [
     { label: "Wikipedia: Stalin: Paradoxes of Power, 1878-1928", url: "https://en.wikipedia.org/wiki/Stalin:_Paradoxes_of_Power,_1878%E2%80%931928" },
     { label: "Wikipedia: Stephen Kotkin", url: "https://en.wikipedia.org/wiki/Stephen_Kotkin" },
-    { label: "Amazon Brasil: ficha da edição da Objetiva (ISBN 8547000291), consultada em 28/10/2026", url: "https://www.amazon.com.br/dp/8547000291" },
+    { label: "Amazon Brasil: ficha da edição da Objetiva (ISBN 8547000291), consultada em 28/10/2026", url: "https://www.amazon.com.br/dp/8547000291?tag=politicadiaria-20" },
   ],
   review: {
     tool: "Stálin, Volume 1: Paradoxos do poder, 1878-1928",

@@ -19,7 +19,7 @@ export const article: Article = {
     "A nota 7,6 premia a atualidade e a coerência de uma tese central clara e desconta o rigor, por se tratar de palestras e não de um tratado, e o foco na realidade americana.",
   ],
   sources: [
-    { label: "Amazon Brasil: ficha da edição da É Realizações (ISBN 978-8580331448, 496 páginas)", url: "https://www.amazon.com.br/dp/8580331447" },
+    { label: "Amazon Brasil: ficha da edição da É Realizações (ISBN 978-8580331448, 496 páginas)", url: "https://www.amazon.com.br/dp/8580331447?tag=politicadiaria-20" },
     { label: "Russell Kirk Center: resenha da edição de 30 anos de The Politics of Prudence", url: "https://kirkcenter.org/reviews/kirk-101-the-politics-of-prudence/" },
     { label: "Wikipedia: Russell Kirk (biografia e obras)", url: "https://en.wikipedia.org/wiki/Russell_Kirk" },
   ],
@@ -100,7 +100,7 @@ export const article: Article = {
     <p>Não serve a quem procura um estudo histórico detalhado, um manual de políticas públicas ou uma análise do conservadorismo brasileiro. Também não é leitura para quem prefere argumentos econômicos quantitativos. Para acompanhar a política brasileira do dia a dia, as <a href="/noticias">notícias</a> do site e o painel das <a href="/eleicoes">eleições</a> cumprem melhor esse papel.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição indicada é a da É Realizações, 1ª edição, publicada em fevereiro de 2014, em português, com 496 páginas, ISBN-10 8580331447 e ISBN-13 978-8580331448, e tradução de Gustavo Santos e Márcia Xavier de Brito, conforme a <a href="https://www.amazon.com.br/dp/8580331447" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 26/10/2026. O preço não foi verificado como valor único, porque a loja exibe valores que variam por formato e vendedor; confira o preço antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição indicada é a da É Realizações, 1ª edição, publicada em fevereiro de 2014, em português, com 496 páginas, ISBN-10 8580331447 e ISBN-13 978-8580331448, e tradução de Gustavo Santos e Márcia Xavier de Brito, conforme a <a href="https://www.amazon.com.br/dp/8580331447?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 26/10/2026. O preço não foi verificado como valor único, porque a loja exibe valores que variam por formato e vendedor; confira o preço antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Quem gostar de Kirk pode seguir para <em>A Mentalidade Conservadora</em>, citada acima, e para <a href="/artigos/pare-de-acreditar-no-governo-garschagen-record">Pare de Acreditar no Governo</a>, de Bruno Garschagen, que discute o Estado a partir da realidade brasileira. Para a crítica às elites intelectuais, vale <a href="/artigos/os-intelectuais-e-a-sociedade-sowell-e-realizacoes">Os Intelectuais e a Sociedade</a>, de Thomas Sowell. Todas as análises estão na <a href="/reviews">lista de resenhas</a>.</p>

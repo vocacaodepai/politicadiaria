@@ -21,7 +21,7 @@ export const article: Article = {
   sources: [
     { label: "Wikipedia: Oração aos Moços", url: "https://pt.wikipedia.org/wiki/Ora%C3%A7%C3%A3o_aos_Mo%C3%A7os" },
     { label: "Wikipedia: Rui Barbosa", url: "https://pt.wikipedia.org/wiki/Rui_Barbosa" },
-    { label: "Amazon Brasil: Oração aos Moços, de Rui Barbosa, Martin Claret (ISBN 8572325867)", url: "https://www.amazon.com.br/dp/8572325867" },
+    { label: "Amazon Brasil: Oração aos Moços, de Rui Barbosa, Martin Claret (ISBN 8572325867)", url: "https://www.amazon.com.br/dp/8572325867?tag=politicadiaria-20" },
   ],
   review: {
     tool: "Oração aos Moços",
@@ -103,7 +103,7 @@ export const article: Article = {
     <p>Vale ainda ler o discurso como um ato de seu tempo. Era a fala de um homem de 70 anos, doente, que olhava para a própria carreira e a oferecia a estudantes. O leitor pode tomar o texto como testemunho e como conselho, sem confundi-lo com análise empírica, e perguntar o que, nas prescrições do autor, continua valendo para a Justiça de hoje e o que pertence à Primeira República.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição consultada é a da Martin Claret, coleção A Obra-Prima de Cada Autor, 1ª edição, publicada em 14 de agosto de 2015, em português, com 136 páginas, ISBN-10 8572325867 e ISBN-13 978-8572325868, conforme a <a href="https://www.amazon.com.br/dp/8572325867" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 02/11/2026. A capa da edição traz a indicação de texto integral. O preço de capa listado é R$ 39,90, e a oferta na consulta era de R$ 35,51. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição consultada é a da Martin Claret, coleção A Obra-Prima de Cada Autor, 1ª edição, publicada em 14 de agosto de 2015, em português, com 136 páginas, ISBN-10 8572325867 e ISBN-13 978-8572325868, conforme a <a href="https://www.amazon.com.br/dp/8572325867?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">ficha na Amazon Brasil</a>, aberta e conferida em 02/11/2026. A capa da edição traz a indicação de texto integral. O preço de capa listado é R$ 39,90, e a oferta na consulta era de R$ 35,51. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Para ampliar a leitura sobre a política brasileira, há <a href="/artigos/getulio-lira-neto-biografia-vargas">Getúlio</a>, de Lira Neto, que cobre o período seguinte, e <a href="/artigos/a-lanterna-na-popa-roberto-campos-topbooks">A Lanterna na Popa</a>, de Roberto Campos. Todas as análises estão na <a href="/reviews">lista de resenhas</a>.</p>

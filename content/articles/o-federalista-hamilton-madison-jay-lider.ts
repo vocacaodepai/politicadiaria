@@ -28,7 +28,7 @@ export const article: Article = {
   sources: [
     { label: "Library of Congress: Federalist Papers, introdução", url: "https://guides.loc.gov/federalist-papers/introduction" },
     { label: "Wikipedia: The Federalist Papers", url: "https://en.wikipedia.org/wiki/The_Federalist_Papers" },
-    { label: "Amazon Brasil: O Federalista (ASIN 8588466325)", url: "https://www.amazon.com.br/dp/8588466325" },
+    { label: "Amazon Brasil: O Federalista (ASIN 8588466325)", url: "https://www.amazon.com.br/dp/8588466325?tag=politicadiaria-20" },
   ],
   review: {
     tool: "O Federalista",
@@ -107,7 +107,7 @@ export const article: Article = {
     <p>Não serve a quem procura um livro leve ou um manual de política americana atual. Também não é boa escolha para quem quer um relato neutro do debate de 1787: para isso, é preciso ler também os antifederalistas, em coletâneas próprias.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>O registro da obra indica a edição da Livraria Líder, de Belo Horizonte, de 2003, com tradução de Hiltomar Martins Oliveira, 512 páginas e ISBN 85-88466-32-5. A página da <a href="https://www.amazon.com.br/dp/8588466325" rel="noopener noreferrer nofollow" target="_blank">Amazon Brasil</a> para esse código, o ISBN-10 8588466325, existe com o título da obra e lista a brochura e uma versão de capa dura, com vendedores terceiros. O preço varia por vendedor e muda com frequência, por isso não o publicamos: confira o valor atual antes de comprar.</p>
+    <p>O registro da obra indica a edição da Livraria Líder, de Belo Horizonte, de 2003, com tradução de Hiltomar Martins Oliveira, 512 páginas e ISBN 85-88466-32-5. A página da <a href="https://www.amazon.com.br/dp/8588466325?tag=politicadiaria-20" rel="noopener noreferrer nofollow" target="_blank">Amazon Brasil</a> para esse código, o ISBN-10 8588466325, existe com o título da obra e lista a brochura e uma versão de capa dura, com vendedores terceiros. O preço varia por vendedor e muda com frequência, por isso não o publicamos: confira o valor atual antes de comprar.</p>
     <p>O Open Library lista ainda edições brasileiras antigas, de 1896 e de 1959, que podem ser achadas em sebos. Para quem lê inglês, a obra também está disponível na íntegra, em domínio público, no site da Biblioteca do Congresso.</p>
 
     <h2>Livros para ler depois</h2>
