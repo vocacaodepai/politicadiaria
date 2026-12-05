@@ -1,0 +1,17 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-05T09:15:22-03:00",
+  "fim": "2026-12-05T09:19:40-03:00",
+  "branch": "claude/pd-checagem-20261205-0915",
+  "publicou": [
+    "video-urna-liberada-dorso-do-dedo-nao-e-voto-por-ausente",
+    "granizo-tupancireta-quimicos-de-avioes-sem-laudo"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "www.justicaeleitoral.jus.br", "erro": "http-403" },
+    { "host": "www.tre-sp.jus.br", "erro": "http-403" },
+    { "host": "estado.rs.gov.br", "erro": "outro", "detalhe": "requisição rejeitada pelo site" }
+  ],
+  "pr": null
+}
