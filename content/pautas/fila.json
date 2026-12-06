@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T15:22:00-03:00",
+  "atualizadoEm": "2026-12-06T18:17:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2459,8 +2459,9 @@
       ],
       "falta": "vaga na rodada (limite de 3); abrir segunda fonte",
       "primeiraVezVisto": "2026-12-03T09:21:30-03:00",
-      "ultimaRevisao": "2026-12-05T09:19:30-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-06T18:17:00-03:00",
+      "status": "publicada",
+      "slug": "planalto-iluminado-vermelho-amarelo-verde-semana-consciencia-negra-enganoso"
     },
     {
       "id": "mp-1393-desenrola-3-votacao-adiada-8-dezembro",
