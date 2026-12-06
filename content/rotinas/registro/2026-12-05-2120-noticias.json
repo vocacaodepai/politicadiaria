@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-05T21:20:23-03:00",
+  "fim": "2026-12-05T21:33:00-03:00",
+  "branch": "claude/pd-noticias-20261205-2120",
+  "publicou": ["bolsonaro-recebe-alta-volta-domiciliar", "lula-retira-lesao-braco-cirurgia-palpebras-sirio"],
+  "descartou": [
+    {
+      "tema": "PSD indica Kassab para o Ministério das Cidades e MDB resiste",
+      "motivo": "aguardando-fato",
+      "pauta": "kassab-cidades-psd-mdb-dezembro"
+    }
+  ],
+  "bloqueios": [],
+  "pr": null
+}
