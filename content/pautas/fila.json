@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T21:33:00-03:00",
+  "atualizadoEm": "2026-12-06T15:22:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2660,6 +2660,35 @@
       "falta": "anúncio oficial do Planalto",
       "primeiraVezVisto": "2026-12-05T21:20:23-03:00",
       "ultimaRevisao": "2026-12-05T21:20:23-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "gilmar-emenda-regimento-stf-turma-impedidos-plenario",
+      "rotina": "noticias",
+      "tema": "Gilmar Mendes propõe emenda ao regimento do STF para levar ao plenário processos com dois ou mais impedidos ou suspeitos na Turma",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://www.metropoles.com/brasil/stf-gilmar-mendes-propoe-mudanca-que-pode-levar-caso-master-ao-plenario",
+        "https://www.gazetadopovo.com.br/republica/gilmar-mendes-mudanca-regimento-stf-caso-master-plenario/"
+      ],
+      "falta": "texto da emenda e decisão de Fachin sobre a tramitação",
+      "primeiraVezVisto": "2026-12-06T15:20:27-03:00",
+      "ultimaRevisao": "2026-12-06T15:22:00-03:00",
+      "status": "publicada",
+      "slug": "gilmar-propoe-regimento-stf-plenario-turma-impedidos"
+    },
+    {
+      "id": "lula-live-janones-regulacao-plataformas-novos-nomes-6-dezembro",
+      "rotina": "noticias",
+      "tema": "Em live com André Janones em 6/12, Lula defende regular plataformas digitais e diz que anunciará mais nomes do governo na semana seguinte",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://timesbrasil.com.br/brasil/politica/lula-nomes-governo-regulacao-plataformas-digitais/",
+        "https://www.brasil247.com/brasil/lula-defende-regulacao-das-big-techs-e-cobra-punicao-por-crimes-nas-redes/"
+      ],
+      "falta": "transmissão ou nota oficial do Planalto, ou veículo de editoria de outro grupo; as duas páginas divergem sobre os nomes citados",
+      "primeiraVezVisto": "2026-12-06T15:20:27-03:00",
+      "ultimaRevisao": "2026-12-06T15:22:00-03:00",
       "status": "aberta"
     }
   ]
