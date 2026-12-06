@@ -1,0 +1,10 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-06T18:16:00-03:00",
+  "fim": "2026-12-06T18:17:30-03:00",
+  "branch": "claude/pd-checagem-20261206-1816",
+  "publicou": ["planalto-iluminado-vermelho-amarelo-verde-semana-consciencia-negra-enganoso"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
