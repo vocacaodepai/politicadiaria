@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-06T15:20:27-03:00",
+  "fim": "2026-12-06T15:22:30-03:00",
+  "branch": "claude/pd-noticias-20261206-1520",
+  "publicou": ["gilmar-propoe-regimento-stf-plenario-turma-impedidos"],
+  "descartou": [
+    {
+      "tema": "Live de Lula com Janones: regulação de plataformas e novos nomes do governo",
+      "motivo": "fonte-unica",
+      "pauta": "lula-live-janones-regulacao-plataformas-novos-nomes-6-dezembro"
+    }
+  ],
+  "bloqueios": [],
+  "pr": null
+}
