@@ -1,0 +1,14 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-07T15:00:00-03:00",
+  "fim": "2026-12-07T15:40:00-03:00",
+  "branch": "claude/pd-checagem-20261207-1500",
+  "publicou": ["lula-nao-assinou-decreto-vender-terras-pequenos-agricultores-china"],
+  "descartou": [
+    { "tema": "Lula preso nos EUA em janeiro de 2027 após dossiê (vídeo sintético e capa falsa)", "motivo": "fonte-unica", "pauta": "lula-preso-eua-janeiro-2027-dossie" }
+  ],
+  "bloqueios": [
+    { "host": "www.planalto.gov.br", "erro": "timeout" }
+  ],
+  "pr": null
+}

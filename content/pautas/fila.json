@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T12:22:00-03:00",
+  "atualizadoEm": "2026-12-07T15:35:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2715,6 +2715,33 @@
       "primeiraVezVisto": "2026-12-07T12:20:23-03:00",
       "ultimaRevisao": "2026-12-07T12:22:00-03:00",
       "status": "aberta"
+    },
+    {
+      "id": "lula-preso-eua-janeiro-2027-dossie",
+      "rotina": "checagem",
+      "tema": "Posts dizem que Lula pode ser preso em janeiro de 2027 após dossiê do Congresso americano entregue a Trump (Aos Fatos: falso, vídeo sintético e capa falsa)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/lula-preso-eua-janeiro-2027/"
+      ],
+      "falta": "segunda fonte independente aberta (Lupa, Comprova ou Estadão Verifica) ou fonte oficial aberta sobre a jurisdição",
+      "primeiraVezVisto": "2026-12-07T15:00:00-03:00",
+      "ultimaRevisao": "2026-12-07T15:30:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "lula-decreto-terras-pequenos-agricultores-china",
+      "rotina": "checagem",
+      "tema": "Vídeo diz que Lula assinou decreto para vender terras de pequenos agricultores à China (Lupa: falso, Incra nega)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.agencialupa.org/verificacao/2026/12/07/e-falso-que-lula-assinou-decreto-para-vender-terras-de-pequenos-agricultores-a-china/",
+        "https://www.aosfatos.org/noticias/lei-nao-permite-governo-entregue-terras-china/"
+      ],
+      "primeiraVezVisto": "2026-12-07T15:00:00-03:00",
+      "ultimaRevisao": "2026-12-07T15:30:00-03:00",
+      "status": "publicada",
+      "slug": "lula-nao-assinou-decreto-vender-terras-pequenos-agricultores-china"
     }
   ]
 }
