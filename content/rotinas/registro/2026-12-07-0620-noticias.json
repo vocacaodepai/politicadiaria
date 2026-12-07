@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-07T06:20:26-03:00",
+  "fim": "2026-12-07T06:23:40-03:00",
+  "branch": "claude/pd-noticias-20261207-0620",
+  "publicou": ["lula-monta-governo-semana-que-vem-live-janones"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
