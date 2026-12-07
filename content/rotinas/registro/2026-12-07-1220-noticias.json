@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-07T12:20:23-03:00",
+  "fim": "2026-12-07T12:22:30-03:00",
+  "branch": "claude/pd-noticias-20261207-1200",
+  "publicou": [],
+  "descartou": [
+    {
+      "tema": "Juíza rejeita pedido de R$ 40 mil do PT contra Flávio Bolsonaro por post sobre a sigla",
+      "motivo": "fonte-unica",
+      "pauta": "juiza-rejeita-acao-pt-flavio-partido-dos-traficantes"
+    }
+  ],
+  "bloqueios": [],
+  "pr": null
+}
