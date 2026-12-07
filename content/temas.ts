@@ -33,6 +33,7 @@ export const temas: Tema[] = [
       "senado-conclui-plp-299-rejeita-emenda-40-47-a-30",
       "motta-sessao-extraordinaria-pacote-fiscal-dia-23",
       "lula-sanciona-lc-239-ajuste-fiscal-sem-vetos",
+      "pacote-fiscal-pec-limite-1-8-corte-emendas-30-csll-bancos",
     ],
   },
   {

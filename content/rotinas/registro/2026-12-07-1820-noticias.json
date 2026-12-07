@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-07T18:20:27-03:00",
+  "fim": "2026-12-07T18:23:00-03:00",
+  "branch": "claude/pd-noticias-20261207-1840",
+  "publicou": ["pacote-fiscal-pec-limite-1-8-corte-emendas-30-csll-bancos"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
