@@ -1,0 +1,19 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-07T04:30:00-03:00",
+  "fim": "2026-12-07T04:37:00-03:00",
+  "branch": "claude/pd-livros-20261207-0430",
+  "publicou": [
+    "general-osorio-doratioto-companhia-das-letras",
+    "declinio-e-queda-do-imperio-otomano-palmer-globo"
+  ],
+  "descartou": [
+    { "tema": "O Século do Nada, de Gustavo Corção", "motivo": "fonte-unica", "pauta": "livro-o-seculo-do-nada-corcao" }
+  ],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "captcha", "detalhe": "página de verificação; foto do livro veio da Open Library" },
+    { "host": "www.scielo.br", "erro": "captcha" },
+    { "host": "skoob.com.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
