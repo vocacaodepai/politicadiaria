@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-07T09:20:22-03:00",
+  "fim": "2026-12-07T09:25:00-03:00",
+  "branch": "claude/pd-noticias-20261207-0920",
+  "publicou": ["governo-forca-nacional-sus-86-aldeias-santarem-fogo"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
