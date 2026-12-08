@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T18:24:00-03:00",
+  "atualizadoEm": "2026-12-08T18:25:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2816,6 +2816,20 @@
       "ultimaRevisao": "2026-12-08T15:24:00-03:00",
       "status": "publicada",
       "slug": "lula-sanciona-lei-15577-dividas-rurais-tres-vetos"
+    },
+    {
+      "id": "video-ceuta-expulsao-imigrantes-espanha-eleicao",
+      "rotina": "checagem",
+      "tema": "Vídeo de retirada de acampamento de imigrantes em Ceuta apresentado como expulsão após a vitória da direita na Espanha (Lupa: gravado em setembro)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.agencialupa.org/verificacao/2026/12/07/e-de-setembro-video-que-mostra-expulsao-de-imigrantes-em-praia-da-espanha/",
+        "https://www.cnnbrasil.com.br/internacional/centenas-de-imigrantes-acampam-em-ceuta-apos-travessia-em-massa/"
+      ],
+      "falta": "Estadão Verifica e Reuters (checagens citadas pela Lupa) não abriram; achar segunda checagem aberta sobre data do vídeo",
+      "primeiraVezVisto": "2026-12-08T18:20:00-03:00",
+      "ultimaRevisao": "2026-12-08T18:20:00-03:00",
+      "status": "aberta"
     }
   ]
 }
