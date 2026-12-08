@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T12:23:00-03:00",
+  "atualizadoEm": "2026-12-08T15:24:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2801,6 +2801,21 @@
       "ultimaRevisao": "2026-12-08T12:23:00-03:00",
       "status": "publicada",
       "slug": "stf-sobras-eleitorais-36-cadeiras-gilmar-mendes"
+    },
+    {
+      "id": "lei-15577-dividas-rurais-sancao-tres-vetos",
+      "rotina": "noticias",
+      "tema": "Lula sanciona a Lei 15.577 (MP 1.376/2026) de renegociação de dívidas rurais, com três vetos",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/08/lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos",
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda"
+      ],
+      "falta": "texto da lei no Diário Oficial (Planalto deu 403) e custo fiscal",
+      "primeiraVezVisto": "2026-12-08T15:20:23-03:00",
+      "ultimaRevisao": "2026-12-08T15:24:00-03:00",
+      "status": "publicada",
+      "slug": "lula-sanciona-lei-15577-dividas-rurais-tres-vetos"
     }
   ]
 }

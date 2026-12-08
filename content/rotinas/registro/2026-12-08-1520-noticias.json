@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-08T15:20:23-03:00",
+  "fim": "2026-12-08T15:25:00-03:00",
+  "branch": "claude/pd-noticias-20261208-1530",
+  "publicou": ["lula-sanciona-lei-15577-dividas-rurais-tres-vetos"],
+  "descartou": [],
+  "bloqueios": [{ "host": "www.planalto.gov.br", "erro": "http-403" }],
+  "pr": null
+}
