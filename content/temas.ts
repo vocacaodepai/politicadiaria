@@ -35,6 +35,7 @@ export const temas: Tema[] = [
       "lula-sanciona-lc-239-ajuste-fiscal-sem-vetos",
       "pacote-fiscal-pec-limite-1-8-corte-emendas-30-csll-bancos",
       "pacote-fiscal-fundo-investimento-metade-economia-35-bilhoes",
+      "iof-lci-lca-decreto-novas-aplicacoes-durigan-moretti",
     ],
   },
   {
