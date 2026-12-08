@@ -1,0 +1,27 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-08T18:14:00-03:00",
+  "fim": "2026-12-08T18:24:00-03:00",
+  "branch": "claude/pd-checagem-20261208-1630",
+  "publicou": [
+    "video-bastidores-23-outubro-nao-prova-volta-de-flavio",
+    "alerta-policias-saidinha-50-mil-presos-dezembro-falso"
+  ],
+  "descartou": [
+    {
+      "tema": "Vídeo de Ceuta apresentado como expulsão de imigrantes após eleição na Espanha",
+      "motivo": "fonte-unica",
+      "pauta": "video-ceuta-expulsao-imigrantes-espanha-eleicao"
+    },
+    {
+      "tema": "Boatos já checados pela casa (Lula preso pelos EUA, terras à China, plano de insetos, confisco)",
+      "motivo": "ja-publicado"
+    }
+  ],
+  "bloqueios": [
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "fetch recusado" },
+    { "host": "www.tse.jus.br", "erro": "http-403" },
+    { "host": "www.poder360.com.br", "erro": "outro", "detalhe": "fetch recusado" }
+  ],
+  "pr": null
+}
