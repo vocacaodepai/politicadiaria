@@ -102,6 +102,7 @@ export const temas: Tema[] = [
       "maioridade-penal-relatorio-1-dezembro-comissao-especial",
       "quaest-92-apoiam-reducao-maioridade-penal",
       "pec-maioridade-parecer-vista-voto-dia-8",
+      "comissao-aprova-maioridade-penal-16-anos-22-a-7",
     ],
   },
 ];
