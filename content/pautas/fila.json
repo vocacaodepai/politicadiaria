@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T09:22:40-03:00",
+  "atualizadoEm": "2026-12-08T12:23:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2784,6 +2784,23 @@
       "ultimaRevisao": "2026-12-08T09:22:40-03:00",
       "status": "publicada",
       "slug": "iof-lci-lca-decreto-novas-aplicacoes-durigan-moretti"
+    },
+    {
+      "id": "stf-sobras-eleitorais-36-cadeiras-adi-8036-8048",
+      "rotina": "noticias",
+      "tema": "Ações de PDT e Solidariedade no STF sobre sobras eleitorais (ADI 8036 e 8048, relator Gilmar Mendes); simulação do PSDB aponta até 36 das 513 cadeiras",
+      "motivo": "numeros-divergentes",
+      "fontesAbertas": [
+        "https://www.em.com.br/politica/2026/12/7550791-sobras-eleitorais-acoes-no-stf-podem-mudar-ate-36-vagas-na-camara.html",
+        "https://transmissaopolitica.com.br/politica-nacional/2026/12/08/stf-sobras-eleitorais-36-cadeiras-camara-deputados/",
+        "https://painelpolitico.com/sobras-eleitorais-no-stf-nova-conta-tira-11-deputados-do-uniaopp",
+        "https://correiodoestado.com.br/politica/2026/12/04/stf-pode-alterar-resultado-das-eleicoes-e-mudar-dois-deputados-eleitos-em-ms.html"
+      ],
+      "falta": "portal do STF (403): papel do PSDB, total de sobras (127 ou 128) e fim da diplomação (17 ou 18/12)",
+      "primeiraVezVisto": "2026-12-08T12:22:00-03:00",
+      "ultimaRevisao": "2026-12-08T12:23:00-03:00",
+      "status": "publicada",
+      "slug": "stf-sobras-eleitorais-36-cadeiras-gilmar-mendes"
     }
   ]
 }

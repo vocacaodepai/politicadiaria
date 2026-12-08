@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-08T12:20:24-03:00",
+  "fim": "2026-12-08T12:23:00-03:00",
+  "branch": "claude/pd-noticias-20261208-1220",
+  "publicou": ["stf-sobras-eleitorais-36-cadeiras-gilmar-mendes"],
+  "descartou": [],
+  "bloqueios": [{ "host": "noticias.stf.jus.br", "erro": "http-403" }],
+  "pr": null
+}
