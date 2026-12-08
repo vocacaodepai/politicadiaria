@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T09:18:30-03:00",
+  "atualizadoEm": "2026-12-08T09:22:40-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2769,6 +2769,21 @@
       "primeiraVezVisto": "2026-12-08T06:21:00-03:00",
       "ultimaRevisao": "2026-12-08T06:21:00-03:00",
       "status": "aberta"
+    },
+    {
+      "id": "iof-lci-lca-decreto-novas-aplicacoes",
+      "rotina": "noticias",
+      "tema": "Governo anuncia decreto de IOF sobre LCI e LCA para novas aplicações; alíquota equivalente a 5% do IR, ainda sem decreto publicado",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+        "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/"
+      ],
+      "falta": "decreto publicado, com alíquota, lista de títulos e data de início",
+      "primeiraVezVisto": "2026-12-08T09:21:00-03:00",
+      "ultimaRevisao": "2026-12-08T09:22:40-03:00",
+      "status": "publicada",
+      "slug": "iof-lci-lca-decreto-novas-aplicacoes-durigan-moretti"
     }
   ]
 }

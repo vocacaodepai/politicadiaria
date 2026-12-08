@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-08T09:20:23-03:00",
+  "fim": "2026-12-08T09:22:40-03:00",
+  "branch": "claude/pd-noticias-20261208-0920",
+  "publicou": ["iof-lci-lca-decreto-novas-aplicacoes-durigan-moretti"],
+  "descartou": [],
+  "bloqueios": [{ "host": "www.seudinheiro.com", "erro": "http-403" }],
+  "pr": null
+}
