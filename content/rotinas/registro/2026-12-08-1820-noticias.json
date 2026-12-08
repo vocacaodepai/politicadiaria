@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-08T18:20:29-03:00",
+  "fim": "2026-12-08T18:24:00-03:00",
+  "branch": "claude/pd-noticias-20261208-1840",
+  "publicou": ["comissao-aprova-maioridade-penal-16-anos-22-a-7"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
