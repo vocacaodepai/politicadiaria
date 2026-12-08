@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T06:23:00-03:00",
+  "atualizadoEm": "2026-12-08T09:18:30-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2726,7 +2726,21 @@
       ],
       "falta": "segunda fonte independente aberta (Lupa, Comprova ou Estadão Verifica) ou fonte oficial aberta sobre a jurisdição",
       "primeiraVezVisto": "2026-12-07T15:00:00-03:00",
-      "ultimaRevisao": "2026-12-07T15:30:00-03:00",
+      "ultimaRevisao": "2026-12-08T09:18:30-03:00",
+      "status": "publicada",
+      "slug": "lula-nao-sera-preso-pelos-eua-em-janeiro-2027-dossie-sem-registro"
+    },
+    {
+      "id": "video-flavio-brasil-gravado-debate-globo",
+      "rotina": "checagem",
+      "tema": "Vídeo de 13 segundos diz que Flávio Bolsonaro voltou ao Brasil; Aos Fatos: gravado nos bastidores do debate da Globo, em 23/10",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/video-flavio-brasil-debate-globo/"
+      ],
+      "falta": "segunda fonte independente aberta (Poder360, g1 e O Globo recusaram acesso em 08/12) sobre a data da gravação e a localização de Flávio",
+      "primeiraVezVisto": "2026-12-08T09:17:00-03:00",
+      "ultimaRevisao": "2026-12-08T09:18:30-03:00",
       "status": "aberta"
     },
     {
