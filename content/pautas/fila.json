@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T15:35:00-03:00",
+  "atualizadoEm": "2026-12-08T06:23:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2742,6 +2742,19 @@
       "ultimaRevisao": "2026-12-07T15:30:00-03:00",
       "status": "publicada",
       "slug": "lula-nao-assinou-decreto-vender-terras-pequenos-agricultores-china"
+    },
+    {
+      "id": "pesquisa-mulheres-bets-2-ideia-67-apoiam-proibicao",
+      "rotina": "noticias",
+      "tema": "Pesquisa Mulheres & Bets 2 (Instituto Ideia, Clarice Estúdio): 67% dos brasileiros apoiam a proibição das bets",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa"
+      ],
+      "falta": "relatório da Clarice ou do Ideia, ou segundo veículo de editoria com a metodologia da nova rodada",
+      "primeiraVezVisto": "2026-12-08T06:21:00-03:00",
+      "ultimaRevisao": "2026-12-08T06:21:00-03:00",
+      "status": "aberta"
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-08T06:20:21-03:00",
+  "fim": "2026-12-08T06:23:00-03:00",
+  "branch": "claude/pd-noticias-20261208-0650",
+  "publicou": ["pacote-fiscal-fundo-investimento-metade-economia-35-bilhoes"],
+  "descartou": [
+    { "tema": "Pesquisa Mulheres & Bets 2 (Instituto Ideia): 67% apoiam a proibição das bets", "motivo": "fonte-unica", "pauta": "pesquisa-mulheres-bets-2-ideia-67-apoiam-proibicao" }
+  ],
+  "bloqueios": [],
+  "pr": null
+}
