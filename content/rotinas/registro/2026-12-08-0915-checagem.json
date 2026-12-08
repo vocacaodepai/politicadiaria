@@ -1,0 +1,16 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-08T09:15:00-03:00",
+  "fim": "2026-12-08T09:18:30-03:00",
+  "branch": "claude/pd-checagem-20261208-0915",
+  "publicou": ["lula-nao-sera-preso-pelos-eua-em-janeiro-2027-dossie-sem-registro"],
+  "descartou": [
+    { "tema": "Vídeo diz que Flávio Bolsonaro voltou ao Brasil (gravado no debate da Globo)", "motivo": "fonte-unica", "pauta": "video-flavio-brasil-gravado-debate-globo" }
+  ],
+  "bloqueios": [
+    { "host": "www.poder360.com.br", "erro": "outro", "detalhe": "acesso recusado pela ferramenta" },
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "acesso recusado pela ferramenta" },
+    { "host": "oglobo.globo.com", "erro": "outro", "detalhe": "acesso recusado pela ferramenta" }
+  ],
+  "pr": null
+}
