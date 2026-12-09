@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-09T15:20:28-03:00",
+  "fim": "2026-12-09T15:22:30-03:00",
+  "branch": "claude/pd-noticias-20261209-1520",
+  "publicou": ["agu-acao-dez-influenciadores-bets-29-milhoes"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}

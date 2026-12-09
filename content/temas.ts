@@ -88,6 +88,7 @@ export const temas: Tema[] = [
       "alcolumbre-prorroga-mp-bets-60-dias-mp-1394",
       "cinco-mps-perdem-eficacia-desenrola-3-prorrogada",
       "operacao-cash-out-bets-11-bilhoes-receita-mpf",
+      "agu-acao-dez-influenciadores-bets-29-milhoes",
     ],
   },
   {
