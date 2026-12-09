@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-09T18:20:22-03:00",
+  "fim": "2026-12-09T18:26:00-03:00",
+  "branch": "claude/pd-noticias-20261209-1820",
+  "publicou": ["cbs-10-5-por-cento-cae-senado-2027"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
