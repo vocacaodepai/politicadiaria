@@ -36,6 +36,7 @@ export const temas: Tema[] = [
       "pacote-fiscal-pec-limite-1-8-corte-emendas-30-csll-bancos",
       "pacote-fiscal-fundo-investimento-metade-economia-35-bilhoes",
       "iof-lci-lca-decreto-novas-aplicacoes-durigan-moretti",
+      "camara-urgencia-pl-6155-cide-digital-bancos-csll",
     ],
   },
   {
