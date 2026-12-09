@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-08T21:20:24-03:00",
+  "fim": "2026-12-08T21:22:30-03:00",
+  "branch": "claude/pd-noticias-20261208-2130",
+  "publicou": ["gdf-projetos-federalizacao-privatizacao-brb-cldf"],
+  "descartou": [],
+  "bloqueios": [{ "host": "www.metropoles.com", "erro": "outro", "detalhe": "texto não extraído (página dinâmica ou paywall)" }],
+  "pr": null
+}
