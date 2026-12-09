@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T06:24:00-03:00",
+  "atualizadoEm": "2026-12-09T09:19:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2828,7 +2828,21 @@
       ],
       "falta": "Estadão Verifica e Reuters (checagens citadas pela Lupa) não abriram; achar segunda checagem aberta sobre data do vídeo",
       "primeiraVezVisto": "2026-12-08T18:20:00-03:00",
-      "ultimaRevisao": "2026-12-08T18:20:00-03:00",
+      "ultimaRevisao": "2026-12-09T09:19:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-flavio-bastidores-debate-globo-volta-brasil",
+      "rotina": "checagem",
+      "tema": "Vídeo de Flávio Bolsonaro abraçando um homem, apresentado como volta ao Brasil (Aos Fatos: gravado nos bastidores do debate da Globo, em outubro)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/video-flavio-brasil-debate-globo/",
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/posse-de-lula-sera-em-5-de-janeiro"
+      ],
+      "falta": "segunda checagem independente aberta sobre a data do vídeo; Poder360, O Globo, g1 e TSE não abriram",
+      "primeiraVezVisto": "2026-12-09T09:19:00-03:00",
+      "ultimaRevisao": "2026-12-09T09:19:00-03:00",
       "status": "aberta"
     }
   ]

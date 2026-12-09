@@ -1,0 +1,21 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-09T09:15:21-03:00",
+  "fim": "2026-12-09T09:19:45-03:00",
+  "branch": "claude/pd-checagem-20261209-0915",
+  "publicou": [],
+  "descartou": [
+    { "tema": "Vídeo de Flávio Bolsonaro nos bastidores do debate da Globo apresentado como volta ao Brasil", "motivo": "fonte-unica", "pauta": "video-flavio-bastidores-debate-globo-volta-brasil" },
+    { "tema": "Split Payment e confisco de dinheiro", "motivo": "ja-publicado" },
+    { "tema": "Alerta de polícias sobre saidinha de fim de ano", "motivo": "ja-publicado" },
+    { "tema": "Lula preso pelos EUA em janeiro de 2027", "motivo": "ja-publicado" },
+    { "tema": "Decreto de venda de terras de pequenos agricultores à China", "motivo": "ja-publicado" }
+  ],
+  "bloqueios": [
+    { "host": "g1.globo.com", "erro": "http-403" },
+    { "host": "www.tse.jus.br", "erro": "http-403" },
+    { "host": "www.poder360.com.br", "erro": "outro", "detalhe": "fetch bloqueado pela ferramenta" },
+    { "host": "oglobo.globo.com", "erro": "outro", "detalhe": "fetch bloqueado pela ferramenta" }
+  ],
+  "pr": null
+}
