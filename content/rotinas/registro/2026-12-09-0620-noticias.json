@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-09T06:20:38-03:00",
+  "fim": "2026-12-09T06:24:00-03:00",
+  "branch": "claude/pd-noticias-20261209-0620",
+  "publicou": [
+    "senado-aprova-pl-2905-celulares-presidios-sancao",
+    "camara-urgencia-pl-6155-cide-digital-bancos-csll"
+  ],
+  "descartou": [],
+  "bloqueios": [{ "host": "noticias.stf.jus.br", "erro": "http-403" }],
+  "pr": null
+}
