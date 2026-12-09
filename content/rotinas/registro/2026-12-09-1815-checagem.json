@@ -1,0 +1,20 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-09T18:15:24-03:00",
+  "fim": "2026-12-09T18:23:00-03:00",
+  "branch": "claude/pd-checagem-20261209-1815",
+  "publicou": [
+    "escala-5x2-folga-na-quarta-e-fim-de-horas-extras-enganoso",
+    "video-lula-estados-quebrados-live-de-2016-nao-e-vazado",
+    "video-bolsonaro-ovacionado-hospital-gravado-natal-2025"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "portal.stf.jus.br", "erro": "http-403" },
+    { "host": "www.correio24horas.com.br", "erro": "http-403" },
+    { "host": "www.reuters.com", "erro": "outro", "detalhe": "fetch recusado pela ferramenta" },
+    { "host": "www.estadao.com.br", "erro": "outro", "detalhe": "fetch recusado pela ferramenta" },
+    { "host": "www.poder360.com.br", "erro": "outro", "detalhe": "fetch recusado pela ferramenta" }
+  ],
+  "pr": null
+}
