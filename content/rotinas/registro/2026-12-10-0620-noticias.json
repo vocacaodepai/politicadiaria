@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-10T06:20:19-03:00",
+  "fim": "2026-12-10T06:26:00-03:00",
+  "branch": "claude/pd-noticias-20261210-0620",
+  "publicou": ["cide-digital-aprovada-deputados-361-votos", "streaming-regulacao-senado-sancao-condecine"],
+  "descartou": [
+    {
+      "tema": "PEC 26/2026 do ajuste fiscal com votação suspensa no Senado até as 10h de 10/12",
+      "motivo": "aguardando-fato",
+      "pauta": "pec-26-2026-ajuste-fiscal-senado-dois-turnos"
+    }
+  ],
+  "bloqueios": [{ "host": "diariodopoder.com.br", "erro": "http-403" }],
+  "pr": null
+}

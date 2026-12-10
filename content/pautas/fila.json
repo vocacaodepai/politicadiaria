@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T04:29:09-03:00",
+  "atualizadoEm": "2026-12-10T06:25:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2855,7 +2855,22 @@
         "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal"
       ],
       "primeiraVezVisto": "2026-12-09T21:32:00-03:00",
-      "ultimaRevisao": "2026-12-09T21:32:00-03:00",
+      "ultimaRevisao": "2026-12-10T06:25:00-03:00",
+      "status": "publicada",
+      "slug": "cide-digital-aprovada-deputados-361-votos"
+    },
+    {
+      "id": "pec-26-2026-ajuste-fiscal-senado-dois-turnos",
+      "rotina": "noticias",
+      "tema": "PEC 26/2026 do ajuste fiscal: votação no Senado suspensa na madrugada de 10/12 e remarcada para as 10h",
+      "motivo": "aguardando-fato",
+      "falta": "placar dos dois turnos, destaques e texto aprovado",
+      "fontesAbertas": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira",
+        "https://www.otempo.com.br/politica/congresso/2026/12/10/acordo-de-camilo-desanda-aliados-se-rebelam-e-senado-adia-votacao-da-pec-do-ajuste-fiscal"
+      ],
+      "primeiraVezVisto": "2026-12-10T06:22:00-03:00",
+      "ultimaRevisao": "2026-12-10T06:22:00-03:00",
       "status": "aberta"
     },
     {
