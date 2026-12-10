@@ -1,0 +1,33 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-09T21:20:06-03:00",
+  "fim": "2026-12-09T21:32:00-03:00",
+  "branch": "claude/pd-noticias-20261209-2120",
+  "publicou": [
+    "selic-dezembro-projecao-inflacao-2027-sobe",
+    "cmo-aprova-diretrizes-2027-meta-73-bilhoes"
+  ],
+  "descartou": [
+    {
+      "tema": "PL 6155/2026 no plenário da Câmara",
+      "motivo": "aguardando-fato",
+      "pauta": "pl-6155-votacao-plenario-camara-relatorio-cajado"
+    },
+    {
+      "tema": "CBS de 10,5% no plenário do Senado",
+      "motivo": "aguardando-fato",
+      "pauta": "senado-plenario-cbs-10-5-aprovada"
+    }
+  ],
+  "bloqueios": [
+    {
+      "host": "www.planalto.gov.br",
+      "erro": "timeout"
+    },
+    {
+      "host": "www.canalrural.com.br",
+      "erro": "http-403"
+    }
+  ],
+  "pr": null
+}
