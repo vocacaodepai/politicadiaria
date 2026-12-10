@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T15:22:00-03:00",
+  "atualizadoEm": "2026-12-09T21:32:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2843,6 +2843,30 @@
       "falta": "segunda checagem independente aberta sobre a data do vídeo; Poder360, O Globo, g1 e TSE não abriram",
       "primeiraVezVisto": "2026-12-09T09:19:00-03:00",
       "ultimaRevisao": "2026-12-09T09:19:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "pl-6155-votacao-plenario-camara-relatorio-cajado",
+      "rotina": "noticias",
+      "tema": "PL 6155/2026: relator tira IR mínimo do agro, mantém Cide-Digital e CSLL de bancos; votação no plenário da Câmara prevista para 9/12",
+      "motivo": "aguardando-fato",
+      "falta": "resultado da votação no plenário",
+      "fontesAbertas": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal"
+      ],
+      "primeiraVezVisto": "2026-12-09T21:32:00-03:00",
+      "ultimaRevisao": "2026-12-09T21:32:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "senado-plenario-cbs-10-5-aprovada",
+      "rotina": "noticias",
+      "tema": "Plenário do Senado aprova alíquota de referência de 10,5% da CBS para 2027",
+      "motivo": "aguardando-fato",
+      "falta": "confirmação na Agência Senado; atualizar a notícia da CAE ou cobrir a promulgação; ficou fora pelo limite de 2 por rodada",
+      "fontesAbertas": [],
+      "primeiraVezVisto": "2026-12-09T21:32:00-03:00",
+      "ultimaRevisao": "2026-12-09T21:32:00-03:00",
       "status": "aberta"
     }
   ]
