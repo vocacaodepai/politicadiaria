@@ -1,0 +1,15 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-10T12:20:18-03:00",
+  "fim": "2026-12-10T12:27:30-03:00",
+  "branch": "claude/pd-noticias-20261210-1220",
+  "publicou": [
+    "escala-5x2-fux-volta-votacao-virtual-4-a-0",
+    "ccj-estupro-feminicidio-imprescritiveis-camara"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "noticias.stf.jus.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
