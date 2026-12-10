@@ -1,0 +1,21 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-10T09:15:19-03:00",
+  "fim": "2026-12-10T09:22:00-03:00",
+  "branch": "claude/pd-checagem-20261210-0915",
+  "publicou": [
+    "video-tralli-salario-minimo-2200-feito-com-ia",
+    "ameacas-embaixada-eua-aliados-moraes-sao-de-2025"
+  ],
+  "descartou": [
+    { "tema": "Vídeo de Lula em live de 2016 apresentado como confissão de que quebrou o país", "motivo": "ja-publicado" },
+    { "tema": "Vídeo adulterado da CNN sobre a crise no Paraguai", "motivo": "fonte-unica", "pauta": "video-cnn-crise-paraguai-manipulado-ia" }
+  ],
+  "bloqueios": [
+    { "host": "checamos.afp.com", "erro": "outro", "detalhe": "fetch recusado pela ferramenta" },
+    { "host": "noticias.uol.com.br", "erro": "outro", "detalhe": "fetch recusado pela ferramenta" },
+    { "host": "projetocomprova.com.br", "erro": "http-404" },
+    { "host": "www.ibge.gov.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
