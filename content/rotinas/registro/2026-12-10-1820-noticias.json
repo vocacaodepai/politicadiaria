@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-10T18:20:21-03:00",
+  "fim": "2026-12-10T18:26:00-03:00",
+  "branch": "claude/pd-noticias-20261210-1820",
+  "publicou": [
+    "stf-consulta-previa-indigenas-quilombolas-sem-veto",
+    "copa-feminina-2027-camara-isencoes-pl-5742"
+  ],
+  "descartou": [],
+  "bloqueios": [{ "host": "noticias.stf.jus.br", "erro": "http-403" }],
+  "pr": null
+}
