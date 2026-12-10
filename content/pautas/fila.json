@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T04:29:09-03:00",
+  "atualizadoEm": "2026-12-10T09:22:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2740,8 +2740,9 @@
       ],
       "falta": "segunda fonte independente aberta (Poder360, g1 e O Globo recusaram acesso em 08/12) sobre a data da gravação e a localização de Flávio",
       "primeiraVezVisto": "2026-12-08T09:17:00-03:00",
-      "ultimaRevisao": "2026-12-08T09:18:30-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-10T09:20:00-03:00",
+      "status": "publicada",
+      "slug": "video-bastidores-23-outubro-nao-prova-volta-de-flavio"
     },
     {
       "id": "lula-decreto-terras-pequenos-agricultores-china",
@@ -2842,8 +2843,9 @@
       ],
       "falta": "segunda checagem independente aberta sobre a data do vídeo; Poder360, O Globo, g1 e TSE não abriram",
       "primeiraVezVisto": "2026-12-09T09:19:00-03:00",
-      "ultimaRevisao": "2026-12-09T09:19:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-10T09:20:00-03:00",
+      "status": "publicada",
+      "slug": "video-bastidores-23-outubro-nao-prova-volta-de-flavio"
     },
     {
       "id": "pl-6155-votacao-plenario-camara-relatorio-cajado",
@@ -2880,6 +2882,17 @@
       ],
       "primeiraVezVisto": "2026-12-10T04:29:09-03:00",
       "ultimaRevisao": "2026-12-10T04:29:09-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-cnn-crise-paraguai-manipulado-ia",
+      "rotina": "checagem",
+      "tema": "Vídeo adulterado da CNN sobre a crise no Paraguai (Lupa)",
+      "motivo": "fonte-unica",
+      "falta": "segunda fonte independente aberta sobre o vídeo",
+      "fontesAbertas": [],
+      "primeiraVezVisto": "2026-12-10T09:20:00-03:00",
+      "ultimaRevisao": "2026-12-10T09:20:00-03:00",
       "status": "aberta"
     }
   ]
