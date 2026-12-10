@@ -68,6 +68,7 @@ export const temas: Tema[] = [
       "cni-aciona-supremo-contra-portaria-2041-jornada",
       "esocial-novas-jornadas-prazo-15-janeiro-2027",
       "portaria-2141-folgas-acumuladas-telemarketing",
+      "escala-5x2-fux-volta-votacao-virtual-4-a-0",
     ],
   },
   {
