@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-10T15:20:22-03:00",
+  "fim": "2026-12-10T15:31:00-03:00",
+  "branch": "claude/pd-noticias-20261210-1520",
+  "publicou": ["pec-26-aprovada-senado-emendas-10-por-cento", "lei-15579-sancao-20-anos-indenizacao-abuso"],
+  "descartou": [],
+  "bloqueios": [{ "host": "agenciadenoticias.ibge.gov.br", "erro": "http-403" }],
+  "pr": null
+}
