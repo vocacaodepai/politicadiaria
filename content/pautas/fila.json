@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T09:25:30-03:00",
+  "atualizadoEm": "2026-12-10T18:24:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2894,6 +2894,19 @@
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-12-10T09:20:00-03:00",
       "ultimaRevisao": "2026-12-10T09:20:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "foto-milei-rindo-lula-mercosul-ia",
+      "rotina": "checagem",
+      "tema": "Foto de Milei rindo de Lula na cúpula do Mercosul é imagem sintética (Estadão Verifica: falsa)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.terra.com.br/noticias/brasil/politica/foto-que-mostra-milei-rindo-de-lula-em-cupula-do-mercosul-foi-criada-com-inteligencia-artificial,39bf2cfd3713ca15782c174f4ad966c6lpkbs0ke.html"
+      ],
+      "falta": "segunda checagem independente aberta sobre a mesma foto",
+      "primeiraVezVisto": "2026-12-10T18:24:00-03:00",
+      "ultimaRevisao": "2026-12-10T18:24:00-03:00",
       "status": "aberta"
     }
   ]
