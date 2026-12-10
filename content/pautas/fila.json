@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T09:22:00-03:00",
+  "atualizadoEm": "2026-12-10T09:25:30-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2857,8 +2857,9 @@
         "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal"
       ],
       "primeiraVezVisto": "2026-12-09T21:32:00-03:00",
-      "ultimaRevisao": "2026-12-09T21:32:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-10T09:25:00-03:00",
+      "status": "publicada",
+      "slug": "camara-aprova-pl-6155-big-techs-bancos-senado"
     },
     {
       "id": "senado-plenario-cbs-10-5-aprovada",

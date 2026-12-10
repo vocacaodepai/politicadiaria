@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-10T09:20:20-03:00",
+  "fim": "2026-12-10T09:26:00-03:00",
+  "branch": "claude/pd-noticias-20261210-0920",
+  "publicou": [
+    "camara-aprova-pl-6155-big-techs-bancos-senado",
+    "senado-aprova-regulacao-streaming-pl-2331-sancao"
+  ],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
