@@ -1,0 +1,23 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-10T18:15:19-03:00",
+  "fim": "2026-12-10T18:24:00-03:00",
+  "branch": "claude/pd-checagem-20261210-1815",
+  "publicou": [
+    "moraes-nao-assinou-liberdade-bolsonaro-presos-8-janeiro",
+    "fala-lula-foto-homem-negro-sem-dentes-fora-de-contexto"
+  ],
+  "descartou": [
+    { "tema": "Foto de Milei rindo de Lula na cúpula do Mercosul é imagem sintética", "motivo": "fonte-unica", "pauta": "foto-milei-rindo-lula-mercosul-ia" },
+    { "tema": "Vídeo diz que o governo vai confiscar dinheiro pelo split payment", "motivo": "ja-publicado" }
+  ],
+  "bloqueios": [
+    { "host": "noticias.stf.jus.br", "erro": "http-403" },
+    { "host": "www.stf.jus.br", "erro": "http-403" },
+    { "host": "www.justicaeleitoral.jus.br", "erro": "http-403" },
+    { "host": "www.mercosur.int", "erro": "http-403" },
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "fetch recusado pela ferramenta" },
+    { "host": "www.estadao.com.br", "erro": "outro", "detalhe": "fetch recusado pela ferramenta" }
+  ],
+  "pr": null
+}
