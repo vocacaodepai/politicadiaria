@@ -1,0 +1,20 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-10T04:30:00-03:00",
+  "fim": "2026-12-10T04:46:00-03:00",
+  "branch": "claude/pd-livros-20261210-0430",
+  "publicou": [
+    "a-ditadura-derrotada-gaspari-intrinseca",
+    "dinheiro-eleicoes-e-poder-carazza-companhia-das-letras",
+    "a-fronda-dos-mazombos-cabral-de-mello-editora-34"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "captcha", "detalhe": "página de verificação; foto dos livros veio da Open Library" },
+    { "host": "core.ac.uk", "erro": "http-403" },
+    { "host": "www.skoob.com.br", "erro": "http-403" },
+    { "host": "www.estantevirtual.com.br", "erro": "http-403" },
+    { "host": "fila-de-builds", "erro": "timeout", "detalhe": "build não terminou em 3 tentativas; PR aberto sem merge" }
+  ],
+  "pr": null
+}
