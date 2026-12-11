@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T18:24:00-03:00",
+  "atualizadoEm": "2026-12-11T04:01:32-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2877,12 +2877,13 @@
       "rotina": "congresso",
       "tema": "Arquivos anuais da cota da Câmara regerados em 10/12 sem as passagens SIGEPA; dados do Congresso não atualizados",
       "motivo": "numeros-divergentes",
-      "falta": "Ano-AAAA.csv.zip voltar a trazer as passagens aéreas SIGEPA, como a API de despesas",
+      "falta": "Ano-2026.csv.zip voltar a trazer as passagens SIGEPA (2023 a 2025 já voltaram em 11/12)",
       "fontesAbertas": [
-        "https://dadosabertos.camara.leg.br/api/v2/deputados/104552/despesas?ano=2025&mes=3"
+        "https://dadosabertos.camara.leg.br/api/v2/deputados/104552/despesas?ano=2025&mes=3",
+        "https://dadosabertos.camara.leg.br/api/v2/deputados/104552/despesas?ano=2026&mes=3"
       ],
       "primeiraVezVisto": "2026-12-10T04:29:09-03:00",
-      "ultimaRevisao": "2026-12-10T04:29:09-03:00",
+      "ultimaRevisao": "2026-12-11T04:01:32-03:00",
       "status": "aberta"
     },
     {
