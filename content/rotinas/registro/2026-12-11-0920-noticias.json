@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-11T09:20:18-03:00",
+  "fim": "2026-12-11T09:26:00-03:00",
+  "branch": "claude/pd-noticias-20261211-0920",
+  "publicou": ["ipca-novembro-036-doze-meses-482-salario-minimo", "lula-alckmin-diplomados-tse-posse-5-janeiro"],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "agenciadenoticias.ibge.gov.br", "erro": "http-403" },
+    { "host": "www.moneytimes.com.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
