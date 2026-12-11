@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-10T21:20:18-03:00",
+  "fim": "2026-12-10T21:24:30-03:00",
+  "branch": "claude/pd-noticias-20261210-2120",
+  "publicou": [
+    "senado-aprova-pec-ajuste-fiscal-emendas-10-camara",
+    "senado-muda-pl-6155-cide-digital-volta-camara"
+  ],
+  "descartou": [],
+  "bloqueios": [{ "host": "portalmatogrosso.com.br", "erro": "http-403" }],
+  "pr": null
+}
