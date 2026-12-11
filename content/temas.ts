@@ -38,6 +38,8 @@ export const temas: Tema[] = [
       "iof-lci-lca-decreto-novas-aplicacoes-durigan-moretti",
       "camara-urgencia-pl-6155-cide-digital-bancos-csll",
       "camara-aprova-pl-6155-big-techs-bancos-senado",
+      "senado-aprova-pec-ajuste-fiscal-emendas-10-camara",
+      "senado-muda-pl-6155-cide-digital-volta-camara",
     ],
   },
   {
