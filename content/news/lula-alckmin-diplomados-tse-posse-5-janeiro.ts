@@ -10,7 +10,7 @@ export const item: NewsItem = {
   sourceUrl:
     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial",
   date: "2026-12-10",
-  publishedAt: "2026-12-11T09:25:00-03:00",
+  publishedAt: "2026-12-11T12:24:40-03:00",
   topic: "eleicoes",
   imageQuery: "Tribunal Superior Eleitoral building Brasília",
   content: `

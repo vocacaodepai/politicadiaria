@@ -6,14 +6,15 @@ export const item: NewsItem = {
   summary:
     "Alimentos subiram 1,70% e levaram o IPCA de novembro a 0,36%. Em 12 meses, a inflação chega a 4,82%. Veja o que pesou e o efeito no salário mínimo de 2027.",
   author: "Equipe Política Diária",
-  sourceName: "BPMoney, com dados do IBGE",
-  sourceUrl: "https://bpmoney.com.br/economia/ipca-inflacao-novembro-2026-sobe-ibge/",
+  sourceName: "Agência Brasil",
+  sourceUrl:
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
   date: "2026-12-11",
-  publishedAt: "2026-12-11T09:25:30-03:00",
+  publishedAt: "2026-12-11T12:24:50-03:00",
   topic: "economia",
   imageQuery: "street market vegetables Brazil",
   content: `
-    <p>O IPCA, índice oficial de inflação do país, subiu 0,36% em novembro, informou o IBGE nesta sexta-feira (11). Em outubro, a alta tinha sido de 0,14%, e em novembro de 2025, de 0,18%. Os números foram publicados pelo <a href="https://bpmoney.com.br/economia/ipca-inflacao-novembro-2026-sobe-ibge/" target="_blank" rel="noopener noreferrer nofollow">BPMoney</a> e pelo <a href="https://www.brasil247.com/economia/inflacao-acelera-para-036-em-novembro-puxada-por-alimentos/" target="_blank" rel="noopener noreferrer nofollow">Brasil 247</a>.</p>
+    <p>O IPCA, índice oficial de inflação do país, subiu 0,36% em novembro, informou o IBGE nesta sexta-feira (11). Em outubro, a alta tinha sido de 0,14%, e em novembro de 2025, de 0,18%. Os números foram publicados pela <a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos" target="_blank" rel="noopener noreferrer nofollow">Agência Brasil</a>, pelo <a href="https://bpmoney.com.br/economia/ipca-inflacao-novembro-2026-sobe-ibge/" target="_blank" rel="noopener noreferrer nofollow">BPMoney</a> e pelo <a href="https://www.brasil247.com/economia/inflacao-acelera-para-036-em-novembro-puxada-por-alimentos/" target="_blank" rel="noopener noreferrer nofollow">Brasil 247</a>.</p>
     <p>Com o resultado, a inflação em 12 meses vai a 4,82%, contra 4,63% até outubro, e continua acima de 4,5%, o teto da meta. No ano, o índice acumula 4,47%. Segundo o BPMoney, a pesquisa da Reuters com analistas esperava 0,35% no mês.</p>
 
     <figure>
@@ -23,12 +24,12 @@ export const item: NewsItem = {
 
     <h2>Comida responde por todo o índice do mês</h2>
     <p>O grupo Alimentação e bebidas subiu 1,70%, a maior alta desde abril de 2022, quando havia avançado 2,06%. O impacto foi de 0,36 ponto percentual, o mesmo tamanho do IPCA do mês: as altas e quedas dos demais grupos, somadas, praticamente se anularam.</p>
-    <p>A alimentação em casa passou de 1,31% para 2,01%. O tomate subiu 43,36% no mês e acumula 172,04% no ano. A cebola aumentou 18,40% e as carnes, 3,54%. O leite longa vida caiu 2,81% e o café moído, 1,82%.</p>
+    <p>A alimentação em casa passou de 1,31% para 2,01%. O tomate subiu 43,36% no mês e acumula 172,04% no ano. A cebola aumentou 18,40% e as carnes, 3,54%. Na outra direção, o café moído caiu 1,82%.</p>
     <p>Comer fora também ficou mais caro, com alta de 0,91% depois de 0,36% em outubro. A refeição subiu 0,83% e o lanche, 1,15%.</p>
     <p>Fernando Gonçalves, gerente do IPCA no IBGE, disse que "o clima atrasou a maturação do tomate, reduzindo a oferta". Para as refeições fora de casa, ele apontou uma combinação de feriados e preços dos alimentos.</p>
 
     <h2>Passagens aéreas, higiene e gasolina seguraram o índice</h2>
-    <p>A tabela reúne os seis grupos detalhados nas reportagens consultadas.</p>
+    <p>Veja quanto cada um destes seis grupos subiu ou caiu e o peso no índice.</p>
     <table>
       <thead>
         <tr><th>Grupo</th><th>Variação em novembro</th><th>Impacto (ponto percentual)</th></tr>
@@ -54,7 +55,7 @@ export const item: NewsItem = {
 
     <h2>Por que isso importa</h2>
     <p>A meta de inflação é de 3%, com tolerância de 1,5 ponto para cima ou para baixo, e é medida pelo IPCA em 12 meses. O índice já estava acima do teto em outubro, quando marcou <a href="/noticias/ipca-outubro-014-doze-meses-463-teto">4,63% em 12 meses</a>, e agora se afastou mais.</p>
-    <p>Para o ano fechado de 2026 terminar dentro do teto, dezembro precisaria ficar em torno de 0,03%, pela conta da redação a partir dos 4,47% acumulados até novembro. É uma conta aritmética, sem projeção sobre o que vai acontecer com os preços.</p>
+    <p>Para o ano fechado de 2026 terminar dentro do teto, o IPCA de dezembro pode ser de no máximo 0,03%, segundo Fernando Gonçalves, do IBGE, em declaração à Agência Brasil.</p>
     <p>O dado sai dois dias depois de o Copom manter a Selic em 13,75% ao ano. No comunicado, o Banco Central registrou expectativas de mercado de 5,2% para a inflação de 2026 e de 5,3% para 2027, e elevou a própria projeção para o ano que vem a 5,1%, como mostrou a reportagem sobre a <a href="/noticias/selic-dezembro-projecao-inflacao-2027-sobe">decisão do Copom de 9 de dezembro</a>. Juros altos encarecem empréstimos e financiamentos.</p>
     <p>Para o orçamento das famílias, a alta está concentrada na comida, que pesa mais para quem ganha menos. No mês, o INPC (0,41%) ficou acima do IPCA (0,36%). No índice voltado à baixa renda, a alimentação subiu 1,73% e os demais itens, juntos, recuaram 0,02%.</p>
     <p>O mínimo mais alto tem efeito também nas contas públicas, porque serve de piso para aposentadorias do INSS e para benefícios como o BPC. O tema chega ao Congresso junto com o Orçamento de 2027, cujas <a href="/noticias/cmo-aprova-diretrizes-2027-meta-73-bilhoes">diretrizes já passaram pela Comissão Mista</a>.</p>
@@ -77,7 +78,7 @@ export const item: NewsItem = {
     {
       question: "O que mais subiu no mês?",
       answer:
-        "O tomate, com alta de 43,36% em novembro e 172,04% no ano. A cebola subiu 18,40% e as carnes, 3,54%. Do lado das quedas, as passagens aéreas recuaram 9,57%, o leite longa vida, 2,81%, o café moído, 1,82%, e a gasolina, 0,65%.",
+        "O tomate, com alta de 43,36% em novembro e 172,04% no ano. A cebola subiu 18,40% e as carnes, 3,54%. Do lado das quedas, as passagens aéreas recuaram 9,57%, o café moído, 1,82%, e a gasolina, 0,65%.",
     },
   ],
 };
