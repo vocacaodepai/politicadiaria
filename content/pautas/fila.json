@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T04:01:32-03:00",
+  "atualizadoEm": "2026-12-11T09:22:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2908,6 +2908,19 @@
       "falta": "segunda checagem independente aberta sobre a mesma foto",
       "primeiraVezVisto": "2026-12-10T18:24:00-03:00",
       "ultimaRevisao": "2026-12-10T18:24:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-waack-trump-vira-buscar-bolsonaro",
+      "rotina": "checagem",
+      "tema": "Vídeo atribui a William Waack anúncio de que Trump virá ao Brasil buscar Bolsonaro (Boatos.org: falso, montagem digital)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.boatos.org/politica/william-waack-afirmou-que-trump-vira-ao-brasil-buscar-bolsonaro-e-intervir-no-stf.html"
+      ],
+      "falta": "segunda checagem independente aberta ou nota da CNN Brasil",
+      "primeiraVezVisto": "2026-12-11T09:22:00-03:00",
+      "ultimaRevisao": "2026-12-11T09:22:00-03:00",
       "status": "aberta"
     }
   ]

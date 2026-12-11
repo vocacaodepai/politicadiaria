@@ -1,0 +1,20 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-11T09:15:20-03:00",
+  "fim": "2026-12-11T09:22:00-03:00",
+  "branch": "claude/pd-checagem-20261211-0915",
+  "publicou": ["bahiagas-acoes-japonesa-mitsui-nao-foi-vendida-para-china"],
+  "descartou": [
+    { "tema": "Vídeo atribui a William Waack anúncio de que Trump virá ao Brasil buscar Bolsonaro", "motivo": "fonte-unica", "pauta": "video-waack-trump-vira-buscar-bolsonaro" },
+    { "tema": "Vídeo apresentado como retorno de Flávio Bolsonaro ao Brasil é dos bastidores do debate da Globo", "motivo": "ja-publicado" }
+  ],
+  "bloqueios": [
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "fetch recusado pela ferramenta" },
+    { "host": "valor.globo.com", "erro": "outro", "detalhe": "fetch recusado pela ferramenta" },
+    { "host": "noticias.uol.com.br", "erro": "outro", "detalhe": "fetch recusado pela ferramenta" },
+    { "host": "checamos.afp.com", "erro": "outro", "detalhe": "fetch recusado pela ferramenta" },
+    { "host": "www.correio24horas.com.br", "erro": "http-403" },
+    { "host": "www.legislabahia.ba.gov.br", "erro": "http-5xx" }
+  ],
+  "pr": null
+}
