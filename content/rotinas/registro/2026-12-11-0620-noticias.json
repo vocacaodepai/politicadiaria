@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-11T06:20:20-03:00",
+  "fim": "2026-12-11T06:26:00-03:00",
+  "branch": "claude/pd-noticias-20261211-0620",
+  "publicou": ["deputados-356-votos-pec-26-fpm-estados", "big-techs-sancao-essencialidade-fiagro-deputados"],
+  "descartou": [{ "tema": "Lula prepara anúncio de até dez ministros em transmissão no sábado (12)", "motivo": "aguardando-fato" }],
+  "bloqueios": [{ "host": "www.camara.leg.br", "erro": "http-429", "detalhe": "uma matéria recusada na primeira leitura; aberta depois" }],
+  "pr": null
+}
