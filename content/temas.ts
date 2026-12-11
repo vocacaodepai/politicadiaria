@@ -40,6 +40,8 @@ export const temas: Tema[] = [
       "camara-aprova-pl-6155-big-techs-bancos-senado",
       "senado-aprova-pec-ajuste-fiscal-emendas-10-camara",
       "senado-muda-pl-6155-cide-digital-volta-camara",
+      "deputados-356-votos-pec-26-fpm-estados",
+      "big-techs-sancao-essencialidade-fiagro-deputados",
     ],
   },
   {
