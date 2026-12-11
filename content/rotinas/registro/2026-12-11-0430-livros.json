@@ -1,0 +1,19 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-11T04:30:00-03:00",
+  "fim": "2026-12-11T04:45:00-03:00",
+  "branch": "claude/pd-livros-20261211-0530",
+  "publicou": [
+    "brasil-raizes-do-atraso-giambiagi-campus",
+    "12-regras-para-a-vida-jordan-peterson-alta-books",
+    "dez-licoes-para-o-mundo-pos-pandemia-zakaria-intrinseca"
+  ],
+  "descartou": [
+    { "tema": "SPQR, de Mary Beard", "motivo": "fonte-unica", "pauta": "livro-spqr-mary-beard" }
+  ],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "http-5xx", "detalhe": "503; fotos vieram da Open Library e links usam busca por ISBN-13" },
+    { "host": "dialnet.unirioja.es", "erro": "outro", "detalhe": "conexão encerrada" }
+  ],
+  "pr": null
+}

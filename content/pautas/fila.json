@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T18:24:00-03:00",
+  "atualizadoEm": "2026-12-11T04:43:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2358,8 +2358,9 @@
       "falta": "foto do livro: Open Library sem capa para o ISBN e Amazon Brasil bloqueada",
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-12-01T04:41:00-03:00",
-      "ultimaRevisao": "2026-12-03T04:47:22-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-11T04:43:00-03:00",
+      "status": "publicada",
+      "slug": "presidencialismo-de-coalizao-abranches-companhia-das-letras"
     },
     {
       "id": "esocial-jornada-5x2-prazo-15-janeiro-2027",
@@ -2907,6 +2908,20 @@
       "falta": "segunda checagem independente aberta sobre a mesma foto",
       "primeiraVezVisto": "2026-12-10T18:24:00-03:00",
       "ultimaRevisao": "2026-12-10T18:24:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "livro-spqr-mary-beard",
+      "rotina": "livros",
+      "tema": "Resenha de SPQR, de Mary Beard (Crítica, ISBN 9786555352160)",
+      "motivo": "fonte-unica",
+      "falta": "resenha crítica publicada que possa ser aberta e ficha da edição brasileira (páginas divergem); capa conferida na Open Library",
+      "fontesAbertas": [
+        "https://en.wikipedia.org/wiki/SPQR:_A_History_of_Ancient_Rome",
+        "https://kirkusreviews.com/book-reviews/mary-beard/spqr/print"
+      ],
+      "primeiraVezVisto": "2026-12-11T04:43:00-03:00",
+      "ultimaRevisao": "2026-12-11T04:43:00-03:00",
       "status": "aberta"
     }
   ]
