@@ -1,0 +1,12 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-11T21:20:23-03:00",
+  "fim": "2026-12-11T21:24:30-03:00",
+  "branch": "claude/pd-noticias-20261211-2120",
+  "publicou": ["camara-promulga-pec-ajuste-fiscal-ec-143-doacoes-empresas"],
+  "descartou": [
+    { "tema": "PGR pede ao STF mais prazo para a transição da escala 6x1 (ADIs da CNC e da CNI, relator Dino)", "motivo": "fonte-unica", "pauta": "pgr-prazo-escala-6x1-stf" }
+  ],
+  "bloqueios": [],
+  "pr": null
+}
