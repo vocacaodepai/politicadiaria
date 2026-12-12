@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T21:24:00-03:00",
+  "atualizadoEm": "2026-12-12T04:40:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2934,6 +2934,17 @@
       "falta": "parecer no site do STF ou da PGR, ou segunda fonte",
       "primeiraVezVisto": "2026-12-11T21:20:00-03:00",
       "ultimaRevisao": "2026-12-11T21:20:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "livro-uma-filosofia-politica-scruton",
+      "rotina": "livros",
+      "tema": "Resenha de Uma Filosofia Política: Argumentos para o Conservadorismo, de Roger Scruton (É Realizações, 2017, ISBN 9788580333015)",
+      "motivo": "fonte-bloqueada",
+      "falta": "foto do livro: Open Library sem capa para o ISBN e Amazon Brasil não lida nesta rodada; ficha da editora (páginas) a conferir",
+      "fontesAbertas": [],
+      "primeiraVezVisto": "2026-12-12T04:30:00-03:00",
+      "ultimaRevisao": "2026-12-12T04:30:00-03:00",
       "status": "aberta"
     }
   ]

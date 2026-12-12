@@ -1,0 +1,15 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-12T04:30:00-03:00",
+  "fim": "2026-12-12T04:40:00-03:00",
+  "branch": "claude/pd-livros-20261212-0430",
+  "publicou": [],
+  "descartou": [
+    { "tema": "Uma Filosofia Política, de Roger Scruton", "motivo": "fonte-bloqueada", "pauta": "livro-uma-filosofia-politica-scruton" }
+  ],
+  "bloqueios": [
+    { "host": "covers.openlibrary.org", "erro": "outro", "detalhe": "sem capa para os ISBNs testados; imagem de 1x1 pixel" },
+    { "host": "www.amazon.com.br", "erro": "outro", "detalhe": "Playwright indisponível no ambiente da rodada, foto da Amazon não lida" }
+  ],
+  "pr": null
+}
