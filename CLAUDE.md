@@ -136,6 +136,16 @@ Commons.** Nunca imagem gerada por IA, nunca captura de página da Amazon.
   `coverImage` só com imagem livre e atribuída, `scripts/wikimedia-cover.mjs search` e `get`).
 - Em notícia, "via Política Diária" é o crédito visível; o veículo/fonte original fica citado e
   linkado no texto e na caixa "Fontes desta notícia".
+- **Capas padronizadas (pedido do dono, 12/12/2026):** toda capa do site usa o **quadro 16:9**, em
+  qualquer lista ou abertura. Foto (notícia, História, resenha sem foto do livro) preenche o quadro
+  (`components/CoverImage.tsx`). **Produto** (livro) aparece **inteiro, sem corte**, de pé no "palco"
+  padrão (fundo claro com sombra, grafite no tema escuro) e dentro do link de afiliado, com o selo
+  "Amazon ↗" (`components/cover/ProductCover.tsx`; nos cards, `components/cover/ArticleCover.tsx`).
+  Sem foto, ou se ela não carregar, entra a **capa da marca** (`components/cover/BrandCover.tsx`) em
+  vez de bloco vazio ou imagem quebrada; na abertura de notícia, História e artigo, sem foto não há capa.
+  Fotos do Wikimedia saem sempre em miniatura de tamanho padrão com `srcSet` (`commonsSizes` em
+  `lib/wikimedia.ts`): o link do arquivo original é bloqueado fora do Commons (HTTP 429). Rotinas de
+  conteúdo não mudam nada por isso: basta `imageQuery` e `review.productImage` como sempre.
 - **Parlamentares**: foto oficial da API (`urlFoto` da Câmara; `UrlFotoParlamentar` do Senado),
   com crédito "Foto: Câmara dos Deputados" / "Foto: Senado Federal" e fallback no Wikimedia
   Commons (resolvido na coleta, nunca em tempo de requisição). Sem foto, avatar com iniciais.

@@ -13,10 +13,8 @@ function shortDate(iso: string) {
 }
 
 /**
- * Linha de notícia: data em mono à esquerda, título forte, fonte abaixo.
- * Quando a notícia tem `imageQuery`, mostra uma miniatura (mesma cascata de
- * capa real do CoverImage); sem ela, mantém a linha só com texto (padrão
- * antigo, preservado pras notícias sem imagem).
+ * Linha de notícia: miniatura 16:9 à esquerda (a foto real ou, sem ela, a capa da
+ * marca, para todas as linhas ficarem alinhadas), data, título forte e fonte.
  */
 export async function NewsRow({
   item,
@@ -38,27 +36,18 @@ export async function NewsRow({
       data-popularity={newsPopularity(item.slug)}
       className="group flex gap-4 border-b border-border py-3.5 last:border-b-0"
     >
-      {item.imageQuery && (
-        <Link href={`/noticias/${item.slug}`} className="block shrink-0 self-start">
-          <CoverImage
-            query={item.imageQuery}
-            seed={newsImageSeed(item.slug)}
-            alt=""
-            showCredit={false}
-            className="h-14 w-20 rounded-lg sm:h-16 sm:w-24"
-          />
-        </Link>
-      )}
-      {showDate && !item.imageQuery && (
-        <time
-          dateTime={item.publishedAt ?? item.date}
-          className="w-20 shrink-0 pt-0.5 font-mono text-[11px] uppercase tracking-wider text-muted"
-        >
-          {dateLabel}
-        </time>
-      )}
+      <Link href={`/noticias/${item.slug}`} tabIndex={-1} aria-hidden="true" className="block w-24 shrink-0 self-start sm:w-28">
+        <CoverImage
+          query={item.imageQuery}
+          seed={newsImageSeed(item.slug)}
+          alt=""
+          sizes="112px"
+          showCredit={false}
+          className="w-full"
+        />
+      </Link>
       <div className="min-w-0">
-        {showDate && item.imageQuery && (
+        {showDate && (
           <time
             dateTime={item.publishedAt ?? item.date}
             className="font-mono text-[11px] uppercase tracking-wider text-muted"

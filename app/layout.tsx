@@ -1,6 +1,6 @@
 import Script from 'next/script';
 import type { Metadata, Viewport } from "next";
-import { Inter, Newsreader } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -15,25 +15,28 @@ import { Analytics } from "@vercel/analytics/next";
 // Tipografia editorial: manchetes e texto corrido em Newsreader (serifa de
 // leitura, família livre OFL) e rótulos/navegação/números em Inter. Parecida
 // com a de portais de dados e jornalismo digital, sem copiar fonte de ninguém.
-const sans = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+// Fontes servidas pelo próprio site (variáveis, licença OFL): o build não depende mais de baixar do Google.
+const sans = localFont({
+  src: "./fonts/Inter.ttf",
+  weight: "100 900",
   variable: "--font-sans-news",
   display: "swap",
 });
 
-const display = Newsreader({
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
-  style: ["normal", "italic"],
+const display = localFont({
+  src: [
+    { path: "./fonts/Newsreader.ttf", weight: "200 800", style: "normal" },
+    { path: "./fonts/Newsreader-Italic.ttf", weight: "200 800", style: "italic" },
+  ],
   variable: "--font-display-news",
   display: "swap",
 });
 
-const serif = Newsreader({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
+const serif = localFont({
+  src: [
+    { path: "./fonts/Newsreader.ttf", weight: "200 800", style: "normal" },
+    { path: "./fonts/Newsreader-Italic.ttf", weight: "200 800", style: "italic" },
+  ],
   variable: "--font-serif-news",
   display: "swap",
 });

@@ -2,10 +2,12 @@ import type { ReactNode } from "react";
 import { productHref, reviewVerdict } from "@/lib/review";
 import type { ReviewData } from "@/lib/types";
 import { BuyButton } from "./BuyButton";
-import { ProductImage } from "./ProductImage";
+import { ProductCover } from "@/components/cover/ProductCover";
 
 /**
- * Abertura da resenha com a foto real do livro e a caixa "Onde comprar".
+ * Abertura da resenha: a capa padrão de produto (livro inteiro, link de afiliado) e a caixa
+ * "Onde comprar". O preço de referência do texto some quando o preço ao vivo da Amazon
+ * (`/amz/preco.js`) aparece na caixa, para não mostrar dois preços diferentes.
  * Só entra quando há `review.productImage`; sem ela, a página mostra a capa de sempre.
  * `fallback` é a capa por imageQuery/gradiente, exibida no lugar da foto se o CDN falhar.
  */
@@ -14,17 +16,17 @@ export function ReviewHero({ review, fallback }: { review: ReviewData; fallback:
   if (!image) return null;
   const href = productHref(review);
   return (
-    <div className="mt-8 grid max-w-3xl gap-6 sm:grid-cols-[220px_minmax(0,1fr)] sm:items-start">
-      <div className="mx-auto w-44 sm:mx-0 sm:w-full">
-        <ProductImage
-          image={image}
-          href={href}
-          priority
-          sizes="(max-width: 640px) 176px, 220px"
-          fallback={fallback}
-        />
-      </div>
-      <aside aria-labelledby="onde-comprar" className="rounded-xl border border-border bg-surface p-5 sm:p-6">
+    <div className="mt-8 grid max-w-4xl gap-6 md:grid-cols-2 md:items-start">
+      <ProductCover
+        image={image}
+        href={href}
+        ratio="4/3"
+        priority
+        sizes="(max-width: 768px) 100vw, 440px"
+        fallback={fallback}
+        className="border border-border"
+      />
+      <aside aria-labelledby="onde-comprar" data-preco className="rounded-xl border border-border bg-surface p-5 sm:p-6">
         <p className="label-mono text-accent">Onde comprar</p>
         <h2 id="onde-comprar" className="mt-1 font-display text-xl font-bold leading-snug tracking-tight">
           {review.tool}
@@ -38,7 +40,7 @@ export function ReviewHero({ review, fallback }: { review: ReviewData; fallback:
           <span className="text-3xl font-semibold leading-none">{review.score.toFixed(1).replace(".", ",")}</span>
           <span className="text-sm text-muted">/10 · {reviewVerdict(review.score).label}</span>
         </p>
-        <p className="mt-3 text-sm leading-snug">
+        <p className="preco-estimado mt-3 text-sm leading-snug">
           <span className="label-mono mr-2 text-muted">Preço</span>
           <span className="font-mono font-semibold">{review.price}</span>
         </p>
