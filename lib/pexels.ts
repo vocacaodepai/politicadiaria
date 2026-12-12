@@ -6,6 +6,8 @@ export type StockPhoto = {
   photographer: string;
   photographerUrl: string;
   source: "Pexels" | "Pixabay" | "Wikimedia Commons";
+  /** Versões em tamanhos padrão (`url 500w, url 960w`), quando a fonte oferece. */
+  srcSet?: string;
 };
 
 const PEXELS_API = "https://api.pexels.com/v1/search";

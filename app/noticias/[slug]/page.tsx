@@ -163,6 +163,8 @@ export default async function NewsPage({ params }: { params: Params }) {
                 priority
                 className="mt-6"
                 creditPlacement="below"
+                sizes="(max-width: 1024px) 100vw, 768px"
+                missing="hide"
               />
             )}
 

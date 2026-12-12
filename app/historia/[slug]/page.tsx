@@ -193,8 +193,10 @@ export default async function HistoriaPage({ params }: { params: Params }) {
               alt={a.title}
               priority
               label={String(a.year)}
-              className="mt-6 aspect-[16/9] w-full"
+              className="mt-6 w-full"
               creditPlacement="below"
+              sizes="(max-width: 1024px) 100vw, 768px"
+              missing="hide"
             />
 
             <section
