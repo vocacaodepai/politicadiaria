@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-12T12:20:20-03:00",
+  "fim": "2026-12-12T12:25:00-03:00",
+  "branch": "claude/pd-noticias-20261212-1220",
+  "publicou": [
+    "fachin-devolve-mendonca-relatoria-caso-master",
+    "ipca-novembro-036-alimentos-12-meses-482"
+  ],
+  "descartou": [],
+  "bloqueios": [{ "host": "agenciadenoticias.ibge.gov.br", "erro": "http-403" }],
+  "pr": null
+}
