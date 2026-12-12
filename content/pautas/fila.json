@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T09:22:00-03:00",
+  "atualizadoEm": "2026-12-11T21:24:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2921,6 +2921,19 @@
       "falta": "segunda checagem independente aberta ou nota da CNN Brasil",
       "primeiraVezVisto": "2026-12-11T09:22:00-03:00",
       "ultimaRevisao": "2026-12-11T09:22:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "pgr-prazo-escala-6x1-stf",
+      "rotina": "noticias",
+      "tema": "PGR pede ao STF mais prazo para a transição da escala 6x1 (ADIs da CNC e da CNI, relator Dino)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/11/pgr-pede-stf-prazo-fim-escala-6x1"
+      ],
+      "falta": "parecer no site do STF ou da PGR, ou segunda fonte",
+      "primeiraVezVisto": "2026-12-11T21:20:00-03:00",
+      "ultimaRevisao": "2026-12-11T21:20:00-03:00",
       "status": "aberta"
     }
   ]

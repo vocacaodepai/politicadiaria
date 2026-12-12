@@ -39,6 +39,7 @@ export const temas: Tema[] = [
       "camara-urgencia-pl-6155-cide-digital-bancos-csll",
       "camara-aprova-pl-6155-big-techs-bancos-senado",
       "senado-aprova-pec-ajuste-fiscal-emendas-10-camara",
+      "camara-promulga-pec-ajuste-fiscal-ec-143-doacoes-empresas",
       "senado-muda-pl-6155-cide-digital-volta-camara",
     ],
   },
