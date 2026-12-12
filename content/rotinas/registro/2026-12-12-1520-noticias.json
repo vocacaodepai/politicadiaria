@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-12T15:20:20-03:00",
+  "fim": "2026-12-12T15:24:00-03:00",
+  "branch": "claude/pd-noticias-20261212-1520",
+  "publicou": [
+    "agu-defende-decreto-5x2-gonet-pede-adiar",
+    "lula-deixa-ministros-para-depois-do-g20"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "noticias.stf.jus.br", "erro": "http-403" },
+    { "host": "www.bemparana.com.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
