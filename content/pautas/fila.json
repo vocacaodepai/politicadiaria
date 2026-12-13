@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T04:43:00-03:00",
+  "atualizadoEm": "2026-12-13T09:22:17-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2908,8 +2908,9 @@
       ],
       "falta": "segunda checagem independente aberta sobre a mesma foto",
       "primeiraVezVisto": "2026-12-10T18:24:00-03:00",
-      "ultimaRevisao": "2026-12-10T18:24:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-13T09:22:17-03:00",
+      "status": "publicada",
+      "slug": "imagem-milei-rindo-de-lula-no-mercosul-feita-com-ia"
     },
     {
       "id": "video-waack-trump-vira-buscar-bolsonaro",
