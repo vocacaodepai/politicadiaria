@@ -1,0 +1,22 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-13T09:20:18-03:00",
+  "fim": "2026-12-13T09:26:30-03:00",
+  "branch": "claude/pd-noticias-20261213-0920",
+  "publicou": [
+    "lula-embarca-g20-reuniao-xi-jinping-miami",
+    "moraes-vota-tagliaferro-11-anos-prisao"
+  ],
+  "descartou": [
+    {
+      "tema": "STF: resultado sobre 2º turno no Rio (placar parcial)",
+      "motivo": "aguardando-fato",
+      "pauta": "stf-segundo-turno-rio-resultado"
+    }
+  ],
+  "bloqueios": [
+    { "host": "noticias.stf.jus.br", "erro": "http-403" },
+    { "host": "g20.org", "erro": "http-403" }
+  ],
+  "pr": null
+}

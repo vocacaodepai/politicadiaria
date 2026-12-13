@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T04:43:00-03:00",
+  "atualizadoEm": "2026-12-13T09:26:30-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2957,6 +2957,19 @@
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-12-13T04:42:00-03:00",
       "ultimaRevisao": "2026-12-13T04:42:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "stf-segundo-turno-rio-resultado",
+      "rotina": "noticias",
+      "tema": "STF: resultado do plenário virtual sobre 2º turno no Rio entre Paes e Ruas (placar parcial 2 a 0 contra o PSD)",
+      "motivo": "aguardando-fato",
+      "falta": "resultado final, sessão prevista para terminar em 15/12",
+      "fontesAbertas": [
+        "https://tvsimbrasil.com.br/rj/rio-de-janeiro/eleicoes-2026/noticia/2026/12/12/stf-tem-2-votos-contra-segundo-turno-rio-paes-ruas"
+      ],
+      "primeiraVezVisto": "2026-12-13T09:20:00-03:00",
+      "ultimaRevisao": "2026-12-13T09:20:00-03:00",
       "status": "aberta"
     }
   ]
