@@ -42,6 +42,7 @@ export const temas: Tema[] = [
       "camara-promulga-pec-ajuste-fiscal-ec-143-doacoes-empresas",
       "senado-muda-pl-6155-cide-digital-volta-camara",
       "oab-adi-stf-ec-143-precatorios-inss",
+      "lula-projeto-supersalarios-reforma-politica",
     ],
   },
   {

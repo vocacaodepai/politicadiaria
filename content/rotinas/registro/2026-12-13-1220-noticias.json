@@ -1,0 +1,15 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-13T12:20:05-03:00",
+  "fim": "2026-12-13T12:27:00-03:00",
+  "branch": "claude/pd-noticias-20261213-1220",
+  "publicou": [
+    "lula-projeto-supersalarios-reforma-politica",
+    "putin-g20-miami-video-zelensky-fora"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "esbrasil.com.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
