@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-13T15:20:19-03:00",
+  "fim": "2026-12-13T15:25:00-03:00",
+  "branch": "claude/pd-noticias-20261213-1520",
+  "publicou": ["congresso-ldo-2027-vetos-sessao-terca"],
+  "descartou": [{ "tema": "Primeiro-ministro da Bélgica renuncia após impasse no orçamento", "motivo": "sem-angulo" }],
+  "bloqueios": [
+    { "host": "www.seattletimes.com", "erro": "http-403" },
+    { "host": "www.upi.com", "erro": "http-403" }
+  ],
+  "pr": null
+}
