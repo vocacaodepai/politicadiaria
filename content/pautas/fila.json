@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T15:25:00-03:00",
+  "atualizadoEm": "2026-12-13T18:20:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2972,6 +2972,32 @@
       "primeiraVezVisto": "2026-12-13T09:20:00-03:00",
       "ultimaRevisao": "2026-12-13T09:20:00-03:00",
       "status": "aberta"
+    },
+    {
+      "id": "video-fila-cras-jaboatao-2023-bloqueio-bolsa-familia",
+      "rotina": "checagem",
+      "tema": "Vídeo de fila no Cras de Jaboatão apresentado como bloqueio em massa do Bolsa Família (Lupa: reportagem de 2023)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.agencialupa.org/verificacao/2026/12/11/e-de-2023-video-que-mostra-fila-e-relatos-de-bloqueio-do-bolsa-familia/"
+      ],
+      "primeiraVezVisto": "2026-12-13T18:20:00-03:00",
+      "ultimaRevisao": "2026-12-13T18:20:00-03:00",
+      "status": "aberta",
+      "falta": "segunda fonte independente aberta sobre a data da reportagem da TV Jornal"
+    },
+    {
+      "id": "video-lula-ovos-espelhado-cinco-dedos",
+      "rotina": "checagem",
+      "tema": "Vídeo de Lula com cesta de ovos foi espelhado para simular cinco dedos na mão esquerda (Boatos.org: falso)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.boatos.org/politica/lula-apareceu-com-cinco-dedos-na-mao-esquerda-em-video-com-ovos.html"
+      ],
+      "primeiraVezVisto": "2026-12-13T18:20:00-03:00",
+      "ultimaRevisao": "2026-12-13T18:20:00-03:00",
+      "status": "aberta",
+      "falta": "vídeo original da live de 28/11 aberto ou segunda checagem independente"
     }
   ]
 }

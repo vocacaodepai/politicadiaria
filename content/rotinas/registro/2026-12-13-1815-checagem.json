@@ -1,0 +1,20 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-13T18:15:24-03:00",
+  "fim": "2026-12-13T18:20:00-03:00",
+  "branch": "claude/pd-checagem-20261213-1815",
+  "publicou": [
+    "vacina-covid-nao-e-experimento-em-cobaias-protege-contra-casos-graves",
+    "megafuracao-categoria-5-sudeste-nao-ha-alerta",
+    "sandy-junior-ingressos-esgotados-boicote-falso"
+  ],
+  "descartou": [
+    { "tema": "Vídeo de fila no Cras de Jaboatão apresentado como bloqueio do Bolsa Família", "motivo": "fonte-unica", "pauta": "video-fila-cras-jaboatao-2023-bloqueio-bolsa-familia" },
+    { "tema": "Vídeo espelhado de Lula com ovos para simular cinco dedos", "motivo": "fonte-unica", "pauta": "video-lula-ovos-espelhado-cinco-dedos" }
+  ],
+  "bloqueios": [
+    { "host": "gshow.globo.com", "erro": "outro", "detalhe": "acesso recusado a leitura automatizada" },
+    { "host": "www.uol.com.br", "erro": "outro", "detalhe": "acesso recusado a leitura automatizada" }
+  ],
+  "pr": null
+}
