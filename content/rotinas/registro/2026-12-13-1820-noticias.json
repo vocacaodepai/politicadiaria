@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-13T18:20:19-03:00",
+  "fim": "2026-12-13T18:23:40-03:00",
+  "branch": "claude/pd-noticias-20261213-1820",
+  "publicou": ["dino-voto-manter-5x2-16-dezembro"],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "leitura automática recusada" },
+    { "host": "noticias.stf.jus.br", "erro": "http-403" }
+  ],
+  "pr": null
+}

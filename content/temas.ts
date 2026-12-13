@@ -75,6 +75,7 @@ export const temas: Tema[] = [
       "portaria-2141-folgas-acumuladas-telemarketing",
       "escala-5x2-fux-volta-votacao-virtual-4-a-0",
       "agu-defende-decreto-5x2-gonet-pede-adiar",
+      "dino-voto-manter-5x2-16-dezembro",
     ],
   },
   {
