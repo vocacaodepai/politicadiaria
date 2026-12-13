@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-12T21:20:20-03:00",
+  "fim": "2026-12-12T21:35:00-03:00",
+  "branch": "claude/pd-noticias-20261212-2120",
+  "publicou": [
+    "alcolumbre-senado-instituicao-cientifica-limite-fiscal",
+    "brasil-critica-eua-g20-declaracao-miami"
+  ],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
