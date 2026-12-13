@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-13T06:20:22-03:00",
+  "fim": "2026-12-13T06:24:00-03:00",
+  "branch": "claude/pd-noticias-20261213-0620",
+  "publicou": ["oab-adi-stf-ec-143-precatorios-inss"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
