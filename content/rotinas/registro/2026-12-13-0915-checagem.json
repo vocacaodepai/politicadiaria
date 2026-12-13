@@ -1,0 +1,29 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-13T09:15:18-03:00",
+  "fim": "2026-12-13T09:22:17-03:00",
+  "branch": "claude/pd-checagem-20261213-0915",
+  "publicou": [
+    "cnpj-tecnico-autonomos-2027-nao-e-obrigatorio-para-todos",
+    "deepfake-lula-anuncia-piso-de-r-2500",
+    "imagem-milei-rindo-de-lula-no-mercosul-feita-com-ia"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    {
+      "host": "www.reuters.com",
+      "erro": "outro",
+      "detalhe": "acesso recusado a leitura automatizada"
+    },
+    {
+      "host": "www.estadao.com.br",
+      "erro": "outro",
+      "detalhe": "acesso recusado a leitura automatizada"
+    },
+    {
+      "host": "agenciadenoticias.ibge.gov.br",
+      "erro": "http-403"
+    }
+  ],
+  "pr": null
+}
