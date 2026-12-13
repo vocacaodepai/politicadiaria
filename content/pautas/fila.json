@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T04:01:38-03:00",
+  "atualizadoEm": "2026-12-13T04:43:00-03:00",
   "pautas": [
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
@@ -2180,13 +2180,14 @@
       "rotina": "livros",
       "tema": "Resenha de Insultos Impressos, de Isabel Lustosa (Companhia das Letras, 2000, 528 páginas, ISBN 9788535900156)",
       "motivo": "fonte-bloqueada",
-      "falta": "resenha crítica que possa ser aberta (SciELO deu 403 e Casa de Rui Barbosa não respondeu); capa conferida na Open Library",
       "fontesAbertas": [
-        "https://www.companhiadasletras.com.br/9788535900156-insultos-impressos-7948/p"
+        "https://www.companhiadasletras.com.br/livro/9788535900156/insultos-impressos",
+        "https://www.scielo.br/j/mana/a/8fSHC4TdJV84bNs7T8gmx5z/?lang=pt"
       ],
       "primeiraVezVisto": "2026-11-30T04:44:08-03:00",
-      "ultimaRevisao": "2026-11-30T04:44:08-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-13T04:42:00-03:00",
+      "status": "publicada",
+      "slug": "insultos-impressos-isabel-lustosa-companhia-das-letras"
     },
     {
       "id": "stf-estudo-reajuste-subsidio-ministros-2026",
@@ -2945,6 +2946,17 @@
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-12-12T04:30:00-03:00",
       "ultimaRevisao": "2026-12-12T04:30:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "livro-bases-do-autoritarismo-brasileiro-schwartzman",
+      "rotina": "livros",
+      "tema": "Resenha de Bases do Autoritarismo Brasileiro, de Simon Schwartzman (ISBN 9788570010811)",
+      "motivo": "fonte-bloqueada",
+      "falta": "foto do livro: a imagem da Open Library é a folha de rosto, não a capa",
+      "fontesAbertas": [],
+      "primeiraVezVisto": "2026-12-13T04:42:00-03:00",
+      "ultimaRevisao": "2026-12-13T04:42:00-03:00",
       "status": "aberta"
     }
   ]

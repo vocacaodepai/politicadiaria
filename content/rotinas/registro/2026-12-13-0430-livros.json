@@ -1,0 +1,18 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-13T04:30:00-03:00",
+  "fim": "2026-12-13T04:45:00-03:00",
+  "branch": "claude/pd-livros-20261213-0430",
+  "publicou": [
+    "a-grande-saida-angus-deaton-intrinseca",
+    "insultos-impressos-isabel-lustosa-companhia-das-letras",
+    "lembrancas-de-1848-tocqueville-penguin-companhia"
+  ],
+  "descartou": [
+    { "tema": "Bases do Autoritarismo Brasileiro, de Simon Schwartzman", "motivo": "fonte-bloqueada", "pauta": "livro-bases-do-autoritarismo-brasileiro-schwartzman" }
+  ],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "outro", "detalhe": "página do produto sem conteúdo e Playwright indisponível; capas vieram da Open Library" }
+  ],
+  "pr": null
+}
