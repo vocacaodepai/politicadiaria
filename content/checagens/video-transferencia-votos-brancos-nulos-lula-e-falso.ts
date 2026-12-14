@@ -16,7 +16,7 @@ export const checagem: FactCheck = {
     attribution: "Publicações em redes sociais",
   },
   date: "2026-12-14",
-  checkedAt: "2026-12-14T18:26:00-03:00",
+  checkedAt: "2026-12-14T18:20:00-03:00",
   updated: "2026-12-14",
   topic: "Eleições 2026",
   points: [
