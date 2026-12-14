@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-13T21:20:06-03:00",
+  "fim": "2026-12-13T21:30:00-03:00",
+  "branch": "claude/pd-noticias-20261213-2120",
+  "publicou": ["china-habilita-sete-frigorificos-carne"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
