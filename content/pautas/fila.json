@@ -3035,6 +3035,32 @@
       "primeiraVezVisto": "2026-12-14T15:23:00-03:00",
       "ultimaRevisao": "2026-12-14T15:23:00-03:00",
       "status": "aberta"
+    },
+    {
+      "id": "post-trump-presentao-brasil-apos-ano-novo",
+      "rotina": "checagem",
+      "tema": "Posts atribuem a Trump a promessa de um presentão ao Brasil depois do Ano Novo (só o Aos Fatos)",
+      "motivo": "fonte-unica",
+      "falta": "segunda checagem aberta ou registro oficial",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/trump-brasil-presentao-ano-novo/"
+      ],
+      "primeiraVezVisto": "2026-12-14T18:20:00-03:00",
+      "ultimaRevisao": "2026-12-14T18:20:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-nikolas-contra-cla-bolsonaro-manipulado",
+      "rotina": "checagem",
+      "tema": "Vídeo manipulado atribui a Nikolas Ferreira publicação contra a família Bolsonaro (só o Estadão Verifica)",
+      "motivo": "fonte-unica",
+      "falta": "segunda fonte independente aberta",
+      "fontesAbertas": [
+        "https://www.terra.com.br/noticias/brasil/politica/nikolas-ferreira-nao-fez-postagem-contra-cla-bolsonaro-video-antigo-foi-manipulado,d023aac418f0f1af1ec2c3b5f72142c0zpcsmjgd.html"
+      ],
+      "primeiraVezVisto": "2026-12-14T18:20:00-03:00",
+      "ultimaRevisao": "2026-12-14T18:20:00-03:00",
+      "status": "aberta"
     }
   ]
 }

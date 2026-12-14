@@ -1,0 +1,24 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-14T18:15:06-03:00",
+  "fim": "2026-12-14T18:22:00-03:00",
+  "branch": "claude/pd-checagem-20261214-1815",
+  "publicou": [
+    "lula-nao-foi-barrado-resort-trump-g20",
+    "video-transferencia-votos-brancos-nulos-lula-e-falso"
+  ],
+  "descartou": [
+    {
+      "tema": "Presentão de Trump ao Brasil depois do Ano Novo",
+      "motivo": "fonte-unica",
+      "pauta": "post-trump-presentao-brasil-apos-ano-novo"
+    },
+    {
+      "tema": "Vídeo de Nikolas Ferreira contra a família Bolsonaro",
+      "motivo": "fonte-unica",
+      "pauta": "video-nikolas-contra-cla-bolsonaro-manipulado"
+    }
+  ],
+  "bloqueios": [],
+  "pr": null
+}
