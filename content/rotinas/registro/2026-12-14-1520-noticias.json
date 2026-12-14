@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-14T15:20:00-03:00",
+  "fim": "2026-12-14T15:23:40-03:00",
+  "branch": "claude/pd-noticias-20261214-1520",
+  "publicou": ["durigan-descarta-caixa-comprar-brb"],
+  "descartou": [
+    {
+      "tema": "Convite a Marcos Pereira para o Ministério de Portos e Aeroportos",
+      "motivo": "aguardando-fato",
+      "pauta": "lula-convite-marcos-pereira-portos-aeroportos"
+    }
+  ],
+  "bloqueios": [{ "host": "www.tribunapr.com.br", "erro": "http-403" }],
+  "pr": null
+}
