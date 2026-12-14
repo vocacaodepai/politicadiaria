@@ -1,0 +1,18 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-14T04:41:00-03:00",
+  "fim": "2026-12-14T04:43:00-03:00",
+  "branch": "claude/pd-livros-20261214-0441",
+  "publicou": [
+    "ortodoxia-chesterton-mundo-cristao",
+    "a-ditadura-encurralada-elio-gaspari-intrinseca",
+    "a-quarta-revolucao-micklethwait-wooldridge"
+  ],
+  "descartou": [
+    { "tema": "A Formação das Almas, de José Murilo de Carvalho", "motivo": "fonte-bloqueada", "pauta": "livro-a-formacao-das-almas-jose-murilo" }
+  ],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "http-5xx", "detalhe": "página do produto bloqueada; capas vieram da Open Library" }
+  ],
+  "pr": null
+}
