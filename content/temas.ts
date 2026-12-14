@@ -43,6 +43,7 @@ export const temas: Tema[] = [
       "senado-muda-pl-6155-cide-digital-volta-camara",
       "oab-adi-stf-ec-143-precatorios-inss",
       "lula-projeto-supersalarios-reforma-politica",
+      "orcamento-2027-receita-52-bilhoes-cide-digital",
     ],
   },
   {

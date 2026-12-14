@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-14T12:20:00-03:00",
+  "fim": "2026-12-14T12:26:00-03:00",
+  "branch": "claude/pd-noticias-20261214-1220",
+  "publicou": [
+    "senado-contas-politicos-bancos-pl-2720",
+    "orcamento-2027-receita-52-bilhoes-cide-digital"
+  ],
+  "descartou": [],
+  "bloqueios": [{ "host": "redeondadigital.com.br", "erro": "http-403" }],
+  "pr": null
+}
