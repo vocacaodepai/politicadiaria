@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-14T18:20:00-03:00",
+  "fim": "2026-12-14T18:28:00-03:00",
+  "branch": "claude/pd-noticias-20261214-1820",
+  "publicou": ["raoni-morre-94-anos-luto-oficial", "lula-g20-miami-tarifaco-bolha-ia"],
+  "descartou": [
+    {
+      "tema": "Envio ao Congresso do projeto de Lula contra supersalários, ainda sem confirmação oficial",
+      "motivo": "aguardando-fato",
+      "pauta": "lula-envio-projeto-supersalarios-14-dezembro"
+    }
+  ],
+  "bloqueios": [],
+  "pr": null
+}
