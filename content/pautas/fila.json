@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T12:26:00-03:00",
+  "atualizadoEm": "2026-12-14T15:23:00-03:00",
   "pautas": [
     {
       "id": "lula-envio-projeto-supersalarios-14-dezembro",
@@ -12,7 +12,7 @@
       ],
       "falta": "mensagem no Diário Oficial, número do projeto ou nota do Planalto confirmando o envio",
       "primeiraVezVisto": "2026-12-14T09:22:00-03:00",
-      "ultimaRevisao": "2026-12-14T12:26:00-03:00",
+      "ultimaRevisao": "2026-12-14T15:23:00-03:00",
       "status": "aberta"
     },
     {
@@ -3023,6 +3023,17 @@
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-12-14T04:41:00-03:00",
       "ultimaRevisao": "2026-12-14T04:41:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "lula-convite-marcos-pereira-portos-aeroportos",
+      "rotina": "noticias",
+      "tema": "Convite de Lula a Marcos Pereira (Republicanos) para o Ministério de Portos e Aeroportos, relatado por aliados",
+      "motivo": "aguardando-fato",
+      "falta": "confirmação do Planalto, de Marcos Pereira ou do Republicanos",
+      "fontesAbertas": [],
+      "primeiraVezVisto": "2026-12-14T15:23:00-03:00",
+      "ultimaRevisao": "2026-12-14T15:23:00-03:00",
       "status": "aberta"
     }
   ]
