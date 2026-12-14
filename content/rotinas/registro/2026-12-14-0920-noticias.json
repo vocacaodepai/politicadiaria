@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-14T09:20:23-03:00",
+  "fim": "2026-12-14T09:24:00-03:00",
+  "branch": "claude/pd-noticias-20261214-0920",
+  "publicou": ["focus-ipca-2026-5-20-pib-2027-14-dezembro"],
+  "descartou": [
+    {
+      "tema": "Envio ao Congresso do projeto de Lula contra supersalários",
+      "motivo": "aguardando-fato",
+      "pauta": "lula-envio-projeto-supersalarios-14-dezembro"
+    }
+  ],
+  "bloqueios": [],
+  "pr": null
+}
