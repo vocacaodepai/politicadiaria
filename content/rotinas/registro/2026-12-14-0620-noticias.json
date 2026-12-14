@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-14T06:20:05-03:00",
+  "fim": "2026-12-14T06:26:00-03:00",
+  "branch": "claude/pd-noticias-20261214-0620",
+  "publicou": ["stf-vota-veto-policiais-gabinetes-ministros"],
+  "descartou": [],
+  "bloqueios": [{ "host": "noticias.stf.jus.br", "erro": "http-403" }],
+  "pr": null
+}
