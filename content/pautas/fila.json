@@ -1,6 +1,20 @@
 {
-  "atualizadoEm": "2026-12-14T06:26:00-03:00",
+  "atualizadoEm": "2026-12-14T09:24:00-03:00",
   "pautas": [
+    {
+      "id": "lula-envio-projeto-supersalarios-14-dezembro",
+      "rotina": "noticias",
+      "tema": "Envio ao Congresso do projeto de Lula contra supersalários, anunciado para 14 de dezembro",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/14/lula-envia-congresso-projeto-contra-supersalarios",
+        "https://revistaforum.com.br/politica/supersalarios-lula-envia-projeto"
+      ],
+      "falta": "mensagem no Diário Oficial, número do projeto ou nota do Planalto confirmando o envio",
+      "primeiraVezVisto": "2026-12-14T09:30:00-03:00",
+      "ultimaRevisao": "2026-12-14T09:30:00-03:00",
+      "status": "aberta"
+    },
     {
       "id": "pl-processo-administrativo-antifaccao-cgu",
       "rotina": "noticias",
