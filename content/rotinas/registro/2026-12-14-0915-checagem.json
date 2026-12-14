@@ -1,0 +1,27 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-14T09:15:20-03:00",
+  "fim": "2026-12-14T09:19:30-03:00",
+  "branch": "claude/pd-checagem-20261214-0918",
+  "publicou": [
+    "lula-nao-foi-substituido-por-clone-nem-sosia",
+    "video-pombos-capturados-e-do-mexico-nao-da-argentina",
+    "pedido-de-auditoria-externa-ignora-observadores-internacionais"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    {
+      "host": "www.tse.jus.br",
+      "erro": "http-403"
+    },
+    {
+      "host": "www.maisgoias.com.br",
+      "erro": "http-403"
+    },
+    {
+      "host": "www.tre-pe.jus.br",
+      "erro": "http-403"
+    }
+  ],
+  "pr": null
+}

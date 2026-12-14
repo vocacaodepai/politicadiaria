@@ -11,8 +11,8 @@
         "https://revistaforum.com.br/politica/supersalarios-lula-envia-projeto"
       ],
       "falta": "mensagem no Diário Oficial, número do projeto ou nota do Planalto confirmando o envio",
-      "primeiraVezVisto": "2026-12-14T09:30:00-03:00",
-      "ultimaRevisao": "2026-12-14T09:30:00-03:00",
+      "primeiraVezVisto": "2026-12-14T09:22:00-03:00",
+      "ultimaRevisao": "2026-12-14T09:22:00-03:00",
       "status": "aberta"
     },
     {
@@ -3009,9 +3009,10 @@
         "https://www.boatos.org/politica/lula-apareceu-com-cinco-dedos-na-mao-esquerda-em-video-com-ovos.html"
       ],
       "primeiraVezVisto": "2026-12-13T18:20:00-03:00",
-      "ultimaRevisao": "2026-12-13T18:20:00-03:00",
-      "status": "aberta",
-      "falta": "vídeo original da live de 28/11 aberto ou segunda checagem independente"
+      "ultimaRevisao": "2026-12-14T09:19:30-03:00",
+      "status": "publicada",
+      "falta": "vídeo original da live de 28/11 aberto ou segunda checagem independente",
+      "slug": "lula-nao-foi-substituido-por-clone-nem-sosia"
     },
     {
       "id": "livro-a-formacao-das-almas-jose-murilo",
