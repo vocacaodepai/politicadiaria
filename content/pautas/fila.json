@@ -2998,6 +2998,17 @@
       "ultimaRevisao": "2026-12-13T18:20:00-03:00",
       "status": "aberta",
       "falta": "vídeo original da live de 28/11 aberto ou segunda checagem independente"
+    },
+    {
+      "id": "livro-a-formacao-das-almas-jose-murilo",
+      "rotina": "livros",
+      "tema": "Resenha de A Formação das Almas, de José Murilo de Carvalho (Companhia das Letras, ISBN 9788571641280)",
+      "motivo": "fonte-bloqueada",
+      "falta": "foto da capa (a da Open Library é a folha de rosto)",
+      "fontesAbertas": [],
+      "primeiraVezVisto": "2026-12-14T04:41:00-03:00",
+      "ultimaRevisao": "2026-12-14T04:41:00-03:00",
+      "status": "aberta"
     }
   ]
 }
