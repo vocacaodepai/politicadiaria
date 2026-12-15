@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T15:23:40-03:00",
+  "atualizadoEm": "2026-12-15T18:18:00-03:00",
   "pautas": [
     {
       "id": "lula-envio-projeto-supersalarios-14-dezembro",
@@ -3043,11 +3043,13 @@
       "motivo": "fonte-unica",
       "falta": "segunda checagem aberta ou registro oficial",
       "fontesAbertas": [
-        "https://www.aosfatos.org/noticias/trump-brasil-presentao-ano-novo/"
+        "https://www.aosfatos.org/noticias/trump-brasil-presentao-ano-novo/",
+        "https://www.agencialupa.org/verificacao/2026/12/15/e-falso-que-trump-prometeu-presentao-ao-brasil-no-ano-novo/"
       ],
       "primeiraVezVisto": "2026-12-14T18:20:00-03:00",
-      "ultimaRevisao": "2026-12-14T18:20:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-15T18:17:00-03:00",
+      "status": "publicada",
+      "slug": "trump-nao-prometeu-presentao-ao-brasil-apos-reveillon"
     },
     {
       "id": "video-nikolas-contra-cla-bolsonaro-manipulado",
@@ -3115,8 +3117,9 @@
       ],
       "falta": "segunda checagem independente aberta; a lista de comunicados da Casa Branca de 2 a 14/12 não cita o Brasil, mas só os títulos foram lidos",
       "primeiraVezVisto": "2026-12-15T09:19:10-03:00",
-      "ultimaRevisao": "2026-12-15T09:19:10-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-15T18:17:00-03:00",
+      "status": "publicada",
+      "slug": "trump-nao-prometeu-presentao-ao-brasil-apos-reveillon"
     },
     {
       "id": "video-lula-ovos-cinco-dedos-espelhado",

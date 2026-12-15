@@ -1,0 +1,10 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-15T18:16:48-03:00",
+  "fim": "2026-12-15T18:18:00-03:00",
+  "branch": "claude/pd-checagem-20261215-1816",
+  "publicou": ["trump-nao-prometeu-presentao-ao-brasil-apos-reveillon"],
+  "descartou": [],
+  "bloqueios": [{ "host": "www.estadao.com.br", "erro": "outro", "detalhe": "Estadão Verifica não abriu na ferramenta de leitura" }],
+  "pr": null
+}
