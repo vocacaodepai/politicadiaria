@@ -2,6 +2,8 @@ import { getPexelsImage } from "@/lib/pexels";
 import { getPixabayImage } from "@/lib/pixabay";
 import { getWikimediaImage } from "@/lib/wikimedia";
 import { getGoogleCseWikimediaImage } from "@/lib/google-cse";
+import { BrandCover } from "@/components/cover/BrandCover";
+import { CoverImg } from "@/components/cover/CoverImg";
 
 export type CoverOverride = { url: string; width: number; height: number; credit: string; creditUrl: string };
 
@@ -38,74 +40,34 @@ async function resolveCoverPhoto(query: string, seed: number, override?: CoverOv
   return (await getPexelsImage(query, seed)) ?? (await getPixabayImage(query, seed));
 }
 
-// Fallback quando não há foto: gradiente escuro com um brilho da marca,
-// coerente com o tema (funciona no claro e no escuro).
-const GLOWS = ["#1D4ED8", "#F59E0B", "#3B82F6", "#0EA5E9", "#B45309", "#6366F1"];
-
-function FallbackCover({
-  seed,
-  className,
-  label,
-}: {
-  seed: number;
-  className?: string;
-  label?: string;
-}) {
-  const glow = GLOWS[seed % GLOWS.length];
-  const id = `cover-${seed}`;
-  return (
-    <div className={`relative overflow-hidden bg-ink ${className ?? ""}`} aria-hidden="true">
-      <svg viewBox="0 0 400 240" className="h-full w-full" preserveAspectRatio="xMidYMid slice">
-        <defs>
-          <radialGradient id={id} cx="75%" cy="20%" r="80%">
-            <stop offset="0%" stopColor={glow} stopOpacity="0.55" />
-            <stop offset="60%" stopColor={glow} stopOpacity="0.08" />
-            <stop offset="100%" stopColor="#0A1224" stopOpacity="0" />
-          </radialGradient>
-          <pattern id={`${id}-grid`} width="24" height="24" patternUnits="userSpaceOnUse">
-            <path d="M24 0H0V24" fill="none" stroke="#ffffff" strokeOpacity="0.06" strokeWidth="1" />
-          </pattern>
-        </defs>
-        <rect width="400" height="240" fill="#0A1224" />
-        <rect width="400" height="240" fill={`url(#${id}-grid)`} />
-        <rect width="400" height="240" fill={`url(#${id})`} />
-        {label && (
-          <text
-            x="20"
-            y="212"
-            fill="#ffffff"
-            fillOpacity="0.55"
-            fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
-            fontSize="11"
-            letterSpacing="1.5"
-          >
-            {label.toUpperCase()}
-          </text>
-        )}
-      </svg>
-    </div>
-  );
-}
-
 /**
- * Capa do artigo: Wikimedia Commons → Google CSE (restrito ao Wikimedia) →
- * Pexels → Pixabay → gradiente. Sempre com width/height (evita CLS) e
- * crédito visível da foto (licença). `priority` marca a imagem principal da
- * página (LCP).
+ * Capa padrão do site: um quadro 16:9 (`ratio="video"`, o padrão) com a foto cortada
+ * para preencher. Cascata: Wikimedia Commons → Google CSE (restrito ao Wikimedia) →
+ * Pexels → Pixabay → capa da marca (`BrandCover`). A foto vem em miniaturas de tamanho
+ * padrão com `srcSet`, sempre com width/height (sem salto de layout) e crédito visível.
+ * Se a foto falhar no navegador, o `CoverImg` troca pela capa da marca.
+ * `priority` marca a imagem principal da página (LCP).
+ *
+ * Produto (livro) não passa por aqui: usa `ProductCover`, que mostra o produto inteiro
+ * no mesmo quadro (ver `components/cover/ArticleCover.tsx`).
  */
 export async function CoverImage({
   query,
   seed,
   alt,
-  className,
+  className = "",
   priority = false,
   sizes = "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw",
   showCredit = true,
   creditPlacement = "overlay",
   label,
+  title,
   override,
+  ratio = "video",
+  missing = "brand",
 }: {
-  query: string;
+  /** Frase de busca da foto. Sem ela, a capa da marca. */
+  query?: string;
   seed: number;
   alt: string;
   className?: string;
@@ -114,29 +76,37 @@ export async function CoverImage({
   showCredit?: boolean;
   /** Crédito sobre a foto (cards) ou abaixo dela (página de artigo, para não parecer anúncio). */
   creditPlacement?: "overlay" | "below";
-  /** Texto pequeno impresso no fallback (ex.: categoria). */
+  /** Rótulo pequeno da capa da marca (tópico, categoria, ano). */
   label?: string;
-  /** Foto real do produto (self-hosted), usada no lugar do banco de imagens quando presente. */
+  /** Título impresso na capa da marca quando não há foto (só em capas grandes). */
+  title?: string;
+  /** Foto escolhida à mão (self-hosted), no lugar da busca. */
   override?: CoverOverride;
+  /** "video" = quadro 16:9 padrão; "free" = o tamanho vem do `className` (destaque de altura livre). */
+  ratio?: "video" | "free";
+  /** Sem foto: "brand" mostra a capa da marca; "hide" não mostra nada (abertura de página). */
+  missing?: "brand" | "hide";
 }) {
-  const photo = await resolveCoverPhoto(query, seed, override);
+  const photo = query || override ? await resolveCoverPhoto(query ?? "", seed, override) : null;
+  const frame = ratio === "video" ? "aspect-video" : "";
 
   if (!photo) {
-    return <FallbackCover seed={seed} className={className} label={label} />;
+    if (missing === "hide") return null;
+    return <BrandCover seed={seed} label={label} title={title} className={`${frame} ${className}`} />;
   }
 
   const img = (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
+    <CoverImg
       src={photo.url}
+      srcSet={"srcSet" in photo ? photo.srcSet : undefined}
+      sizes={sizes}
       alt={alt}
       width={photo.width}
       height={photo.height}
-      sizes={sizes}
-      loading={priority ? "eager" : "lazy"}
-      fetchPriority={priority ? "high" : "auto"}
-      decoding={priority ? "sync" : "async"}
-      className="h-full w-full object-cover"
+      priority={priority}
+      seed={seed}
+      label={label}
+      title={title}
     />
   );
   const creditText = override ? `Foto: ${override.credit}` : `Foto: ${(photo as { photographer: string; source: string }).photographer} / ${(photo as { photographer: string; source: string }).source}`;
@@ -148,8 +118,8 @@ export async function CoverImage({
       rel="noopener noreferrer nofollow"
       className={
         creditPlacement === "below"
-          ? "mt-2 block font-mono text-[11px] text-muted transition hover:text-foreground"
-          : "absolute bottom-1.5 right-2 rounded bg-ink/60 px-1.5 py-0.5 font-mono text-[10px] text-white/75 backdrop-blur-sm transition hover:text-white"
+          ? "mt-2 block text-[11px] text-muted transition hover:text-foreground"
+          : "absolute bottom-1.5 right-2 bg-ink/60 px-1.5 py-0.5 text-[10px] text-white/80 backdrop-blur-sm transition hover:text-white"
       }
     >
       {creditText}
@@ -158,15 +128,15 @@ export async function CoverImage({
 
   if (creditPlacement === "below") {
     return (
-      <figure className={className ?? ""}>
-        <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-border bg-surface-2">{img}</div>
+      <figure className={className}>
+        <div className="relative aspect-video w-full overflow-hidden border border-border bg-surface-2">{img}</div>
         {credit && <figcaption>{credit}</figcaption>}
       </figure>
     );
   }
 
   return (
-    <div className={`relative overflow-hidden bg-surface-2 ${className ?? ""}`}>
+    <div className={`relative overflow-hidden bg-surface-2 ${frame} ${className}`}>
       {img}
       {credit}
     </div>

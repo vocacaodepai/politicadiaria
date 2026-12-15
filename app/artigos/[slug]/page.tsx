@@ -223,8 +223,8 @@ export default async function ArticlePage({ params }: { params: Params }) {
                   query={article.imageQuery}
                   seed={article.seed}
                   alt={article.title}
-                  className="aspect-[3/4] w-full rounded-lg"
-                  sizes="220px"
+                  className="w-full"
+                  sizes="(max-width: 768px) 100vw, 440px"
                   showCredit
                   label={label}
                   override={article.coverImage}
@@ -243,6 +243,7 @@ export default async function ArticlePage({ params }: { params: Params }) {
               creditPlacement="below"
               label={label}
               override={article.coverImage}
+              missing="hide"
             />
           )}
         </Container>

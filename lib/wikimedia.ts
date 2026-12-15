@@ -25,6 +25,35 @@ type CommonsImageInfo = {
   };
 };
 
+// Tamanhos padrão de miniatura do Wikimedia (os que ficam em cache no CDN deles).
+const THUMB_STEPS = [330, 500, 960, 1280, 1920];
+const THUMBABLE = /\.(jpe?g|png|webp|gif)$/i;
+
+/**
+ * URL da foto sempre em miniatura de tamanho padrão, nunca o arquivo original.
+ * Quando o original é menor que o tamanho pedido, a API devolve o próprio original
+ * (`thumbnail_unscaled`), e o Wikimedia bloqueia esse link fora do site deles (HTTP 429):
+ * a foto aparecia quebrada. Aqui o original vira miniatura e ganha `srcSet`, para o
+ * navegador baixar só o tamanho que vai mostrar (cartão pequeno não baixa 1920 px).
+ */
+export function commonsSizes(info: { url: string; thumburl?: string; width: number }): { url: string; srcSet?: string } {
+  const base = (info.thumburl || info.url).split("?")[0];
+  const steps = THUMB_STEPS.filter((w) => w < info.width);
+  let make: ((w: number) => string) | null = null;
+  const thumb = base.match(/^(.*\/thumb\/.+\/(?:[a-z]+-page\d+-)?)\d+px-([^/]+)$/);
+  if (thumb) {
+    make = (w) => `${thumb[1]}${w}px-${thumb[2]}`;
+  } else {
+    const orig = info.url.split("?")[0].match(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/([0-9a-f]\/[0-9a-f]{2})\/([^/]+)$/);
+    if (orig && THUMBABLE.test(orig[2])) {
+      make = (w) => `https://upload.wikimedia.org/wikipedia/commons/thumb/${orig[1]}/${orig[2]}/${w}px-${orig[2]}`;
+    }
+  }
+  if (!make || steps.length === 0) return { url: base };
+  const main = steps.includes(960) ? 960 : steps[steps.length - 1];
+  return { url: make(main), srcSet: steps.map((w) => `${make!(w)} ${w}w`).join(", ") };
+}
+
 function toStockPhoto(title: string, info: CommonsImageInfo, query: string): StockPhoto | null {
   // Sem metadado de licença explícito, não arrisca publicar a foto.
   const license = info.extmetadata?.LicenseShortName?.value;
@@ -33,8 +62,10 @@ function toStockPhoto(title: string, info: CommonsImageInfo, query: string): Sto
   const artist = info.extmetadata?.Artist?.value ? stripHtml(info.extmetadata.Artist.value) : "Wikimedia Commons";
   const pageUrl = `https://commons.wikimedia.org/wiki/${encodeURIComponent(title)}`;
 
+  const sized = commonsSizes(info);
   return {
-    url: info.thumburl || info.url,
+    url: sized.url,
+    srcSet: sized.srcSet,
     width: info.width,
     height: info.height,
     alt: query,

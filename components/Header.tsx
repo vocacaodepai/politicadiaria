@@ -153,8 +153,8 @@ export function Header() {
             ),
           )}
         </nav>
-        <div className="lg:hidden">
-          <div className="mx-auto flex w-full max-w-7xl items-center gap-4 overflow-x-auto px-4 no-scrollbar sm:px-6">
+        <nav aria-label="Seções" className="lg:hidden">
+          <div className="nav-fade mx-auto flex w-full max-w-7xl items-center gap-5 overflow-x-auto px-4 pr-10 no-scrollbar sm:px-6">
             {PRIMARY_NAV.filter((i) => i.href !== "/sobre").map((i) => (
               <Link
                 key={i.href}
@@ -165,7 +165,7 @@ export function Header() {
               </Link>
             ))}
           </div>
-        </div>
+        </nav>
       </div>
     </header>
   );

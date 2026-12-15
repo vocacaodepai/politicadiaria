@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { type Article, getCategory } from "@/lib/articles";
-import { CoverImage } from "@/components/CoverImage";
+import { ArticleCover } from "@/components/cover/ArticleCover";
 import { formatDate, readingTime } from "@/lib/seo";
 
 /** Bloco "Próximo artigo →" de largura total: card horizontal com a categoria. */
@@ -28,17 +28,8 @@ export function NextArticle({ article }: { article?: Article }) {
             {formatDate(article.date, "short")} · {readingTime(article.content)} min de leitura
           </p>
         </div>
-        <div className="order-first aspect-[16/9] sm:order-none sm:aspect-auto sm:h-full">
-          <CoverImage
-            query={article.imageQuery}
-            seed={article.seed}
-            alt=""
-            className="h-full w-full"
-            sizes="(max-width: 640px) 100vw, 280px"
-            showCredit={false}
-            label={label}
-            override={article.coverImage}
-          />
+        <div className="relative z-20 order-first sm:order-none sm:self-center sm:p-4">
+          <ArticleCover article={article} label={label} sizes="(max-width: 640px) 100vw, 280px" />
         </div>
       </article>
     </section>

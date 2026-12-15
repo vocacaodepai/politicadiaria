@@ -13,14 +13,16 @@ export function HistoriaCard({ item, featured = false }: { item: HistoryArticle;
         featured ? "flex-col md:flex-row md:gap-6" : "flex-col sm:flex-row"
       }`}
     >
-      <div className={`shrink-0 ${featured ? "md:w-[46%]" : "sm:w-40"}`}>
+      <div className={`shrink-0 ${featured ? "md:w-[46%]" : "sm:w-48"}`}>
         <CoverImage
           query={item.imageQuery}
           seed={newsImageSeed(item.slug)}
           alt=""
           showCredit={false}
           label={String(item.year)}
-          className={`w-full ${featured ? "aspect-[16/10]" : "aspect-[16/10] sm:aspect-[4/3]"}`}
+          title={item.title}
+          sizes={featured ? "(max-width: 768px) 100vw, 46vw" : "(max-width: 640px) 100vw, 160px"}
+          className="w-full"
         />
       </div>
       <div className="min-w-0">

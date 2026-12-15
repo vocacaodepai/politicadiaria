@@ -655,3 +655,66 @@ h3 {
   outline: 2px solid var(--ring);
   outline-offset: 3px;
 }
+
+/* ---------- Capas padrão (12/12/2026) ---------- */
+/* Todas as capas do site usam o quadro 16:9. Foto: preenche o quadro (CoverImage).
+   Produto: inteiro, sem corte, no "palco" abaixo (ProductCover). Sem foto: capa da marca. */
+:root {
+  --stage-top: #ffffff;
+  --stage-mid: #f3f1ec;
+  --stage-floor: #e4e0d6;
+  --stage-shadow: rgba(18, 18, 18, 0.28);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --stage-top: #34342f;
+    --stage-mid: #232321;
+    --stage-floor: #171716;
+    --stage-shadow: rgba(0, 0, 0, 0.6);
+  }
+}
+:root[data-theme="dark"] {
+  --stage-top: #34342f;
+  --stage-mid: #232321;
+  --stage-floor: #171716;
+  --stage-shadow: rgba(0, 0, 0, 0.6);
+}
+
+/* Palco do produto: luz de cima, chão levemente mais escuro e sombra de contato. */
+.product-cover {
+  background:
+    radial-gradient(42% 9% at 50% 94%, var(--stage-shadow), transparent 70%),
+    linear-gradient(180deg, transparent 0 88%, color-mix(in srgb, var(--stage-floor) 60%, transparent) 88% 100%),
+    radial-gradient(90% 80% at 50% 28%, var(--stage-top), var(--stage-mid) 55%, var(--stage-floor) 100%);
+}
+.product-cover-img {
+  filter: drop-shadow(0 10px 14px var(--stage-shadow)) drop-shadow(0 2px 3px var(--stage-shadow));
+}
+
+/* Capa da marca: tinta, grade fina e brilho na cor da seção (--glow, por item). */
+.brand-cover {
+  background:
+    radial-gradient(90% 80% at 85% 0%, color-mix(in srgb, var(--glow, #1d4ed8) 55%, transparent), transparent 62%),
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px) 0 0 / 24px 24px,
+    #0f1115;
+}
+.brand-cover::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 3px;
+  background: var(--glow, #1d4ed8);
+}
+
+/* Preço: quando o preço ao vivo da Amazon (/amz/preco.js) aparece na caixa,
+   esconde o preço de referência do texto para não mostrar dois valores. */
+[data-preco]:has(.amz-preco) .preco-estimado {
+  display: none;
+}
+
+/* Menu de seções no celular: esmaece a borda direita para mostrar que dá para rolar. */
+.nav-fade {
+  mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 40px), transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 40px), transparent 100%);
+}
