@@ -49,9 +49,9 @@ export const article: Article = {
       "O mesmo texto aponta pressupostos sobre o lugar do Itamaraty que ficam sem exame",
       "É um volume extenso e denso, com cerca de 780 páginas, pouco indicado para consulta apressada",
     ],
-    price: "R$ 100 a R$ 298 nas ofertas listadas pela Estante Virtual, verificado em 01/12/2026; a Livraria da Travessa marcava o título como indisponível e a página da Amazon Brasil não abriu para conferência",
+    price: "Edição digital (Kindle) a R$ 12,90, verificado em 15/12/2026; a Livraria da Travessa marcava o título impresso como indisponível em 01/12/2026",
     bestFor: "Quem estuda relações internacionais, prepara concurso para a diplomacia ou quer entender a política externa em perspectiva longa.",
-    url: "https://www.amazon.com.br/s?k=9788589309806&tag=politicadiaria-20",
+    url: "https://www.amazon.com.br/dp/B08WHKYP5T?tag=politicadiaria-20",
     affiliate: true,
     ctaLabel: "Ver o livro de Ricupero na Amazon",
     productImage: {
@@ -95,7 +95,7 @@ export const article: Article = {
     <p>A revista também destaca a discussão da Política Externa Independente, praticada entre 1961 e 1964. Um dos episódios narrados envolve o chanceler San Tiago Dantas, que teria evitado telefonemas do primeiro-ministro e do presidente e assim não ter de fazer concessões aos Estados Unidos numa reunião em Punta del Este. O resenhista considera o relato plausível, embora pouco documentado antes.</p>
 
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/s?k=9788589309806&tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver A diplomacia na construção do Brasil na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B08WHKYP5T?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver A diplomacia na construção do Brasil na Amazon ↗</a>
     </div>
 
     <h2>Rigor, erros e o mito da infalibilidade</h2>
@@ -119,7 +119,7 @@ export const article: Article = {
     <p>Não serve a quem busca um texto curto de introdução, uma teoria das relações internacionais ou uma história feita a partir do ponto de vista dos grupos excluídos das decisões.</p>
 
     <h2>Edição indicada, preço, leituras seguintes e nota</h2>
-    <p>A edição conferida é a da Versal Editores, de 2017, com ISBN 978-85-89309-80-6. A resenha de Almeida informa 780 páginas, e a ficha da Open Library registra 721. Em 01/12/2026, a Estante Virtual listava ofertas de R$ 100 a R$ 298, e a Livraria da Travessa marcava o título como indisponível. A página da Amazon Brasil não abriu para conferência nessa data.</p>
+    <p>A edição conferida é a da Versal Editores, de 2017, com ISBN 978-85-89309-80-6. A resenha de Almeida informa 780 páginas, e a ficha da Open Library registra 721. Em 01/12/2026, a Livraria da Travessa marcava o título impresso como indisponível. Em 15/12/2026, o link de compra desta página leva à edição digital (Kindle) da mesma obra, a R$ 12,90.</p>
     <p>A <a href="https://www.gov.br/funag/en/content-centers/news/funag-launches-rubens-ricuperos-work-in-english-about-the-history-of-brazils-international-relations-with-the-world" rel="noopener noreferrer nofollow" target="_blank">Fundação Alexandre de Gusmão anunciou</a> em dezembro de 2025 o lançamento da obra em inglês. Quem comprar em português deve conferir o período indicado na capa e o ISBN.</p>
     <p>Para aprofundar o personagem central, há a biografia <a href="/artigos/juca-paranhos-barao-do-rio-branco-villafane-companhia-das-letras">Juca Paranhos, o Barão do Rio Branco</a>, de Luís Cláudio Villafañe. O período joanino está em <a href="/artigos/d-joao-vi-no-brasil-oliveira-lima-topbooks">D. João VI no Brasil</a>, de Oliveira Lima, e o Segundo Reinado em <a href="/artigos/d-pedro-ii-jose-murilo-de-carvalho-companhia-das-letras">D. Pedro II</a>, de José Murilo de Carvalho.</p>
     <p>Para a disputa colonial anterior ao recorte, vale <a href="/artigos/o-negocio-do-brasil-evaldo-cabral-de-mello-capivara">O negócio do Brasil</a>, de Evaldo Cabral de Mello. Em escala mundial, o site já resenhou <a href="/artigos/diplomacia-kissinger-saraiva">Diplomacia</a>, de Henry Kissinger.</p>

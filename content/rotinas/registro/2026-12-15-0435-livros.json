@@ -1,0 +1,17 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-15T04:35:31-03:00",
+  "fim": "2026-12-15T04:45:00-03:00",
+  "branch": "claude/pd-livros-20261215-0435",
+  "publicou": [],
+  "descartou": [
+    { "tema": "Getúlio 2 (1930-1945), de Lira Neto", "motivo": "fonte-bloqueada", "pauta": "livro-getulio-2-lira-neto" },
+    { "tema": "Liberais e antiliberais, de Bolívar Lamounier", "motivo": "fonte-bloqueada", "pauta": "livro-liberais-e-antiliberais-lamounier" },
+    { "tema": "A letra da lei, de Linda Colley", "motivo": "fonte-bloqueada", "pauta": "livro-a-letra-da-lei-colley" }
+  ],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "http-5xx" },
+    { "host": "covers.openlibrary.org", "erro": "outro", "detalhe": "sem capa para os ISBNs" }
+  ],
+  "pr": null
+}
