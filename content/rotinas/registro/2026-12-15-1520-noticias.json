@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-15T15:20:26-03:00",
+  "fim": "2026-12-15T15:23:40-03:00",
+  "branch": "claude/pd-noticias-20261215-1520",
+  "publicou": ["carmen-lucia-vota-validar-lei-dosimetria-7-a-0"],
+  "descartou": [],
+  "bloqueios": [{ "host": "noticias.stf.jus.br", "erro": "http-403" }],
+  "pr": null
+}
