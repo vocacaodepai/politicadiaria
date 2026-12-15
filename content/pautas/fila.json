@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T06:24:00-03:00",
+  "atualizadoEm": "2026-12-15T09:25:00-03:00",
   "pautas": [
     {
       "id": "lula-envio-projeto-supersalarios-14-dezembro",
@@ -3102,6 +3102,33 @@
       ],
       "primeiraVezVisto": "2026-12-15T04:35:00-03:00",
       "ultimaRevisao": "2026-12-15T04:35:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "trump-presentao-brasileiros-reveillon",
+      "rotina": "checagem",
+      "tema": "Posts dizem que Trump anunciou um “presentão” aos brasileiros depois do Réveillon (Aos Fatos: falso, sem registro nas redes de Trump nem nos sites oficiais)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/trump-brasil-presentao-ano-novo/",
+        "https://www.whitehouse.gov/briefings-statements/"
+      ],
+      "falta": "segunda checagem independente aberta; a lista de comunicados da Casa Branca de 2 a 14/12 não cita o Brasil, mas só os títulos foram lidos",
+      "primeiraVezVisto": "2026-12-15T09:19:10-03:00",
+      "ultimaRevisao": "2026-12-15T09:19:10-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-lula-ovos-cinco-dedos-espelhado",
+      "rotina": "checagem",
+      "tema": "Vídeo de Lula com cesta de ovos teria mostrado cinco dedos na mão esquerda (Boatos.org: vídeo espelhado de live de 28/11)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.boatos.org/politica/lula-apareceu-com-cinco-dedos-na-mao-esquerda-em-video-com-ovos.html"
+      ],
+      "falta": "segunda checagem independente aberta ou o vídeo original da live (Instagram não abriu)",
+      "primeiraVezVisto": "2026-12-15T09:19:10-03:00",
+      "ultimaRevisao": "2026-12-15T09:19:10-03:00",
       "status": "aberta"
     }
   ]

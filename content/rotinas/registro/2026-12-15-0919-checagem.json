@@ -1,0 +1,19 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-15T09:19:10-03:00",
+  "fim": "2026-12-15T09:25:00-03:00",
+  "branch": "claude/pd-checagem-20261215-1000",
+  "publicou": [],
+  "descartou": [
+    { "tema": "Vídeo de Lula sobre PT ter quebrado o país (trecho de 2016)", "motivo": "ja-publicado" },
+    { "tema": "Lula barrado em resort de Trump no G20", "motivo": "ja-publicado" },
+    { "tema": "Trump e o “presentão” aos brasileiros depois do Réveillon", "motivo": "fonte-unica", "pauta": "trump-presentao-brasileiros-reveillon" },
+    { "tema": "Vídeo de Lula com ovos e cinco dedos na mão esquerda", "motivo": "fonte-unica", "pauta": "video-lula-ovos-cinco-dedos-espelhado" }
+  ],
+  "bloqueios": [
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "leitura recusada pela ferramenta" },
+    { "host": "www.estadao.com.br", "erro": "outro", "detalhe": "leitura recusada pela ferramenta" },
+    { "host": "noticias.uol.com.br", "erro": "outro", "detalhe": "leitura recusada pela ferramenta" }
+  ],
+  "pr": null
+}
