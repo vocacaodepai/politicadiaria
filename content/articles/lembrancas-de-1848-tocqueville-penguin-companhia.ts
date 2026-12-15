@@ -48,9 +48,9 @@ export const article: Article = {
       "Julga com dureza quase todos os colegas, o que pede conferência em outras fontes",
       "Os nomes e disputas da França de 1848 pedem algum contexto prévio",
     ],
-    price: "Preço varia por vendedor; não foi possível confirmar um valor atual em 13/12/2026",
+    price: "Edição digital (Kindle) a R$ 34,90, verificado em 15/12/2026",
     bestFor: "Leitores de história política que querem ver uma revolução pelos olhos de quem a viveu no Parlamento e desconfiava dela.",
-    url: "https://www.amazon.com.br/s?k=9788563560261&tag=politicadiaria-20",
+    url: "https://www.amazon.com.br/dp/B00LUU7SRM?tag=politicadiaria-20",
     affiliate: true,
     ctaLabel: "Ver Lembranças de 1848 na Amazon",
     productImage: {
@@ -92,7 +92,7 @@ export const article: Article = {
     <p><strong>Ensina a desconfiar do consenso de véspera.</strong> Um dos fios do relato é a surpresa dos próprios governantes. Quem tinha cargo, informação e experiência não viu o tamanho da crise. Para o leitor de política, é um lembrete de que maioria parlamentar e rotina institucional não garantem contato com o que se passa fora do plenário.</p>
 
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/s?k=9788563560261&tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver Lembranças de 1848 na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B00LUU7SRM?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver Lembranças de 1848 na Amazon ↗</a>
     </div>
 
     <h2>Limites e críticas feitas à obra</h2>
@@ -118,7 +118,7 @@ export const article: Article = {
     <h2>Nota final e critérios</h2>
     <p>A nota é a média simples de cinco critérios. <strong>Clareza, 8,5:</strong> a narrativa segue os acontecimentos em ordem, com um observador que sabe separar o essencial. <strong>Profundidade, 9,0:</strong> une cena, personagem e análise de regime.</p>
     <p><strong>Rigor e fontes, 7,5:</strong> é memória, não pesquisa documental, e carrega as preferências de quem escreve. <strong>Atualidade, 8,5:</strong> as perguntas sobre crise de regime seguem vivas. <strong>Leitura, 9,0:</strong> os retratos e a franqueza tornam o texto envolvente.</p>
-    <p>Não confirmamos um preço atual em 13/12/2026. Compare vendedores e confira se a edição é a traduzida por Modesto Florenzano. Os botões desta página levam à busca na Amazon e geram comissão ao site, sem custo extra para o leitor.</p>
+    <p>Em 15/12/2026, o link de compra desta página leva à edição digital (Kindle) da mesma obra, a R$ 34,90. Quem prefere o livro impresso deve conferir se a edição é a traduzida por Modesto Florenzano. Os botões desta página geram comissão ao site, sem custo extra para o leitor.</p>
   `,
   faq: [
     {

@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T21:35:00-03:00",
+  "atualizadoEm": "2026-12-15T04:40:00-03:00",
   "pautas": [
     {
       "id": "lula-envio-projeto-supersalarios-14-dezembro",
@@ -3060,6 +3060,48 @@
       ],
       "primeiraVezVisto": "2026-12-14T18:20:00-03:00",
       "ultimaRevisao": "2026-12-14T18:20:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "livro-getulio-2-lira-neto",
+      "rotina": "livros",
+      "tema": "Resenha de Getúlio 2 (1930-1945), de Lira Neto (Companhia das Letras, 2013, 632 páginas, ISBN 9788535923049)",
+      "motivo": "fonte-bloqueada",
+      "falta": "foto do livro: Amazon Brasil devolve bloqueio (503) e Open Library sem capa para o ISBN",
+      "fontesAbertas": [
+        "https://www.companhiadasletras.com.br/livro/9788535923049/getulio-2-1930-1945",
+        "https://ihu.unisinos.br/noticias/522726-biografia-propoe-visao-menos-maniqueista-sobre-getulio"
+      ],
+      "primeiraVezVisto": "2026-12-15T04:35:00-03:00",
+      "ultimaRevisao": "2026-12-15T04:35:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "livro-liberais-e-antiliberais-lamounier",
+      "rotina": "livros",
+      "tema": "Resenha de Liberais e antiliberais, de Bolívar Lamounier (Companhia das Letras, 2016, 152 páginas, ISBN 9788535928334)",
+      "motivo": "fonte-bloqueada",
+      "falta": "foto do livro: Amazon Brasil devolve bloqueio e Open Library sem capa para o ISBN",
+      "fontesAbertas": [
+        "https://www.companhiadasletras.com.br/livro/9788535928334/liberais-e-antiliberais",
+        "https://www.scielo.br/j/bpsr/a/8zNS9xwTMyLF3qmR7rPdqGG/"
+      ],
+      "primeiraVezVisto": "2026-12-15T04:35:00-03:00",
+      "ultimaRevisao": "2026-12-15T04:35:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "livro-a-letra-da-lei-colley",
+      "rotina": "livros",
+      "tema": "Resenha de A letra da lei, de Linda Colley (Zahar, 2022, 472 páginas, ISBN 9786559790791)",
+      "motivo": "fonte-bloqueada",
+      "falta": "foto do livro: Amazon Brasil devolve bloqueio (503) e Open Library sem capa para o ISBN",
+      "fontesAbertas": [
+        "https://www.companhiadasletras.com.br/livro/9786559790791/a-letra-da-lei",
+        "https://www.timeshighereducation.com/books/gun-ship-and-pen-linda-colley"
+      ],
+      "primeiraVezVisto": "2026-12-15T04:35:00-03:00",
+      "ultimaRevisao": "2026-12-15T04:35:00-03:00",
       "status": "aberta"
     }
   ]

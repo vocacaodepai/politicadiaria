@@ -49,9 +49,9 @@ export const article: Article = {
       "Há objeção sobre a distância entre o debate do século 18 e a política do século 21",
       "Um resenhista discorda do autor sobre o quanto o conservadorismo americano atual descende de Burke ou de Paine",
     ],
-    price: "R$ 21,00 (outros vendedores, mais frete) a R$ 64,90, verificado em 05/12/2026",
+    price: "Edição digital (Kindle) a R$ 42,90, verificado em 15/12/2026",
     bestFor: "Leitores que querem entender o conservadorismo de Burke em contraste direto com o radicalismo de Paine, antes de ir aos textos originais.",
-    url: "https://www.amazon.com.br/dp/8501109053?tag=politicadiaria-20",
+    url: "https://www.amazon.com.br/dp/B074569TQS?tag=politicadiaria-20",
     affiliate: true,
     ctaLabel: "Ver O Grande Debate na Amazon",
     productImage: {
@@ -87,7 +87,7 @@ export const article: Article = {
 
     <h2>Sobre o autor e a edição brasileira</h2>
     <p>Segundo a página da editora americana Basic Books, Levin é pesquisador do American Enterprise Institute, em Washington, fundador e editor da revista <em>National Affairs</em>. É, portanto, um intelectual identificado com o campo conservador dos Estados Unidos, e o leitor deve saber disso ao avaliar o livro.</p>
-    <p>A edição brasileira saiu pela Record em 29 de junho de 2017, com tradução de Alessandra Bonrruquer, 294 páginas e ISBN 978-85-01-10905-7. A loja da editora marcava o título como esgotado na consulta feita para esta resenha, mas a Amazon Brasil ainda listava ofertas.</p>
+    <p>A edição brasileira saiu pela Record em 29 de junho de 2017, com tradução de Alessandra Bonrruquer, 294 páginas e ISBN 978-85-01-10905-7. A loja da editora marcava o título como esgotado na consulta feita para esta resenha. Em 15/12/2026, o link de compra desta página leva à edição digital (Kindle) da mesma obra, a R$ 42,90.</p>
 
     <h2>O que o livro faz bem</h2>
     <p><strong>Trata Burke como reformador.</strong> Petranovich observa que o livro procura mostrar um Burke que não era reacionário nem simples defensor da ordem existente, e sim um partidário da mudança gradual. A distinção importa para quem usa "conservador" como sinônimo de imobilidade.</p>
@@ -95,7 +95,7 @@ export const article: Article = {
     <p><strong>Liga ideias a decisões.</strong> Direitos individuais e deveres sociais, alcance da razão e escolha entre revolução e reforma são os eixos destacados pela Publishers Weekly. São perguntas que reaparecem sempre que se discute uma nova constituição ou uma reforma do Estado.</p>
 
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/8501109053?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver O Grande Debate na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B074569TQS?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver O Grande Debate na Amazon ↗</a>
     </div>
 
     <h2>Limites e críticas feitas à obra</h2>
@@ -131,7 +131,7 @@ export const article: Article = {
     },
     {
       question: "Qual é a edição brasileira?",
-      answer: "A edição é da Record, lançada em junho de 2017, com tradução de Alessandra Bonrruquer, 294 páginas e ISBN 978-85-01-10905-7. A loja da editora indicava o título como esgotado, mas havia ofertas na Amazon Brasil na data de verificação desta resenha.",
+      answer: "A edição é da Record, lançada em junho de 2017, com tradução de Alessandra Bonrruquer, 294 páginas e ISBN 978-85-01-10905-7. A loja da editora indicava o título como esgotado. Em 15/12/2026, o link de compra desta página leva à edição digital (Kindle) da mesma obra.",
     },
     {
       question: "Preciso ler Burke antes?",
