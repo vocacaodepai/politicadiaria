@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-14T21:20:20-03:00",
+  "fim": "2026-12-14T21:35:00-03:00",
+  "branch": "claude/pd-noticias-20261214-2130",
+  "publicou": ["stf-maioria-policiais-gabinetes-mendonca-vista"],
+  "descartou": [],
+  "bloqueios": [{ "host": "noticias.stf.jus.br", "erro": "http-403" }],
+  "pr": null
+}

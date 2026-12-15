@@ -30,6 +30,7 @@ export const item: NewsItem = {
 
     <p>Como se trata de regra interna, quem decide são os próprios ministros. A Constituição dá aos tribunais competência para elaborar seus regimentos e organizar suas secretarias, e a proposta segue esse caminho, sem passar pela Câmara ou pelo Senado.</p>
     <p>Antes de chegar ao plenário, o tema passou pela Comissão de Regimento Interno, formada por Moraes, Nunes Marques e Luiz Fux.</p>
+    <p>Atualizado em 14/12/2026: durante o julgamento, Mendonça e Fux afirmaram que a comissão não se manifestou sobre o texto antes da votação. O placar chegou a <a href="/noticias/stf-maioria-policiais-gabinetes-mendonca-vista">6 a 1, e Mendonça pediu vista</a>.</p>
 
     <h2>Quem apoia e quem critica</h2>
     <p>Segundo a CNN, o diretor-geral da Polícia Federal, Andrei Rodrigues, apoia a proposta, por entender que ela afasta dúvidas sobre investigadores lotados em gabinetes e reduz suspeitas de atuação política. A mesma emissora informa que o Ministério da Justiça tem avaliação contrária e considera necessária a presença desses servidores.</p>
