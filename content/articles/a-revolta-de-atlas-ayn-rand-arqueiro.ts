@@ -15,21 +15,21 @@ export const article: Article = {
   author: "Equipe Política Diária",
   keyPoints: [
     "A Revolta de Atlas, publicado por Ayn Rand em 1957, imagina um país em decadência no qual industriais, cientistas e artistas se recusam a continuar sustentando um Estado que se apossa do que produzem.",
-    "O box brasileiro da Arqueiro, lançado em 2010 com tradução creditada a Paulo Henrique Britto, soma 1232 páginas em três volumes.",
+    "A edição de luxo da Arqueiro, de 2021, reúne os três volumes em caixa e soma 1504 páginas.",
     "A nota 6,8 reconhece a força da defesa da liberdade econômica e desconta os personagens esquemáticos e o tom de panfleto apontados desde o lançamento.",
   ],
   sources: [
     { label: "Editora Arqueiro: ficha técnica de A Revolta de Atlas", url: "https://www.editoraarqueiro.com.br/ebooks/revolta-de-atlas-a/" },
     { label: "Whittaker Chambers: Big Sister Is Watching You, National Review, 1957", url: "https://whittakerchambers.org/articles/nr/bigsister/" },
     { label: "New Ideal: carta de Leonard Peikoff em resposta a Chambers", url: "https://newideal.aynrand.org/p/reply-to-whittaker-chambers" },
-    { label: "Círculo Livraria: edição de luxo de A Revolta de Atlas", url: "https://www.circulolivraria.com.br/livros/a-revolta-de-atlas-edicao-de-luxo-3-volumes" },
+    { label: "Martins Fontes Paulista: ficha da edição de luxo (2021, 1504 páginas)", url: "https://www.martinsfontespaulista.com.br/a-revolta-de-atlas---edicao-luxo-948481/p" },
   ],
   review: {
-    tool: "A revolta de Atlas (box com 3 volumes)",
+    tool: "A revolta de Atlas (edição de luxo em 3 volumes)",
     bookAuthor: "Ayn Rand",
     publisher: "Arqueiro",
-    year: 2010,
-    pages: 1232,
+    year: 2021,
+    pages: 1504,
     score: 6.8,
     criteria: [
       { label: "Clareza", score: 8.0 },
@@ -48,19 +48,19 @@ export const article: Article = {
       "O romance interrompe a trama para entregar a mensagem, o que pesa em mais de mil páginas",
       "A moral sem religião e a elite de produtores são rejeitadas por parte da própria direita",
     ],
-    price: "R$ 54,99 (e-book) a R$ 169,90 (box em edição de luxo), verificado em 04/12/2026",
+    price: "R$ 103,78 na Amazon (edição de luxo), consultado em 15/12/2026",
     bestFor: "Quem quer conhecer um romance central para parte do pensamento liberal e libertário e tem paciência para uma obra longa e combativa.",
-    url: "https://www.amazon.com.br/dp/8599296833?tag=politicadiaria-20",
+    url: "https://www.amazon.com.br/dp/6555651563?tag=politicadiaria-20",
     affiliate: true,
     ctaLabel: "Ver A Revolta de Atlas na Amazon",
     productImage: {
-      url: "https://covers.openlibrary.org/b/isbn/9788599296837-L.jpg",
-      alt: "Capa do livro A revolta de Atlas, de Ayn Rand, edição Arqueiro 2010",
-      asin: "8599296833",
-      width: 346,
+      url: "https://m.media-amazon.com/images/I/41mvjZocWEL._SL500_.jpg",
+      alt: "Capa do livro A revolta de Atlas, de Ayn Rand, edição de luxo Arqueiro 2021",
+      asin: "6555651563",
+      width: 348,
       height: 500,
-      source: "openlibrary",
-      verifiedAt: "2026-12-04",
+      source: "amazon",
+      verifiedAt: "2026-12-16",
     },
   },
   content: `
@@ -83,10 +83,10 @@ export const article: Article = {
     <h2>Sobre a autora e a edição brasileira</h2>
     <p>Ayn Rand nasceu em 1905, em São Petersburgo, na Rússia czarista, e mais tarde viveu nos Estados Unidos. A experiência do confisco do comércio da família depois da revolução aparece nas notas biográficas divulgadas por livrarias brasileiras. <em>A Revolta de Atlas</em>, de 1957, veio depois de <em>A Nascente</em>, que Chambers cita como o sucesso anterior da autora.</p>
     <p>A ficha da Arqueiro para o EAN 978-85-99296-83-7 informa lançamento em 27/09/2010, título original <em>Atlas Shrugged</em>, tradução creditada a Paulo Henrique Britto, 1232 páginas e peso de 1,68 quilo. São três volumes em caixa única, com 352, 384 e 496 páginas, vendidos apenas em conjunto. A editora registra que a obra já havia saído no Brasil nos anos 1980 como <em>Quem é John Galt?</em>.</p>
-    <p>Há também uma edição de luxo mais recente, com outro ISBN e outra paginação. Antes de comprar, confira o código na página da loja. O link desta resenha aponta para o box de 2010.</p>
+    <p>O link desta resenha aponta agora para a edição de luxo em três volumes em caixa, lançada em 2021, com 1504 páginas e ISBN 978-85-6555-156-0, segundo a <a href="https://www.martinsfontespaulista.com.br/a-revolta-de-atlas---edicao-luxo-948481/p" rel="noopener noreferrer nofollow" target="_blank">ficha da Martins Fontes Paulista</a>. A paginação é diferente da do box de 2010, então confira o código na página da loja.</p>
 
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/8599296833?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver A Revolta de Atlas na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/6555651563?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver A Revolta de Atlas na Amazon ↗</a>
     </div>
 
     <h2>A crítica que veio da direita</h2>
@@ -112,7 +112,7 @@ export const article: Article = {
 
     <h2>A quem serve, edição e preço</h2>
     <p>O box serve a quem quer entender uma referência frequente em círculos liberais e libertários, e a leitores de romances longos com tese declarada. Serve menos a quem busca personagens ambíguos, concisão ou uma exposição acadêmica de economia. Quem prefere começar curto pode ler antes um dos ensaios citados acima.</p>
-    <p>Em 04/12/2026, a ficha da Arqueiro mostrava R$ 54,99 junto ao e-book, e a Círculo Livraria anunciava o box em <a href="https://www.circulolivraria.com.br/livros/a-revolta-de-atlas-edicao-de-luxo-3-volumes" rel="noopener noreferrer nofollow" target="_blank">edição de luxo</a> a R$ 169,90. Não confirmamos nessa data o preço do box impresso de 2010, que pode variar ou estar esgotado. A compra pelo botão acima gera comissão ao site, sem custo extra para o leitor.</p>
+    <p>Em 15/12/2026, a edição de luxo aparecia na Amazon a R$ 103,78, valor que pode mudar. Quem encontrar o box de 2010 em outra loja deve saber que ele tem outra paginação. A compra pelo botão acima gera comissão ao site, sem custo extra para o leitor.</p>
 
     <h2>Nota final e critérios</h2>
     <p>A nota é a média simples de cinco critérios. <strong>Clareza, 8,0:</strong> ninguém termina sem saber o que a autora defende. <strong>Profundidade, 6,5:</strong> a tese é ampla, mas os adversários são simplificados.</p>
@@ -133,7 +133,7 @@ export const article: Article = {
     },
     {
       question: "Quantas páginas tem o box de A Revolta de Atlas?",
-      answer: "A ficha da Arqueiro informa 1232 páginas no box lançado em 2010, divididas em três volumes de 352, 384 e 496 páginas, que não são vendidos separadamente. Existe uma edição de luxo posterior, com ISBN e paginação diferentes, por isso vale conferir antes de comprar.",
+      answer: "A edição de luxo de 2021, em três volumes em caixa, tem 1504 páginas. O box anterior da Arqueiro, lançado em 2010, soma 1232 páginas em volumes de 352, 384 e 496. São ISBNs diferentes, por isso vale conferir o código antes de comprar.",
     },
     {
       question: "Preciso conhecer a filosofia de Ayn Rand antes de ler?",

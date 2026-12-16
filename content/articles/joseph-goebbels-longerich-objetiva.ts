@@ -49,9 +49,9 @@ export const article: Article = {
       "Segundo a Publishers Weekly, falta contexto histórico mais amplo em vários trechos e sobra descrição",
       "Volume longo e denso, escrito para o leitor alemão, que exige fôlego de quem não conhece o período",
     ],
-    price: "R$ 144,90 na Martins Fontes Paulista, com disponibilidade a confirmar na página, verificado em 18/11/2026; a página da Amazon Brasil não abriu para conferência nessa data",
+    price: "Edição digital (Kindle) a R$ 24,90, consultado em 15/12/2026",
     bestFor: "Quem quer entender como a propaganda, a ambição pessoal e a lealdade a um líder funcionaram dentro de um regime totalitário.",
-    url: "https://www.amazon.com.br/dp/853900559X?tag=politicadiaria-20",
+    url: "https://www.amazon.com.br/dp/B00JFCU60I?tag=politicadiaria-20",
     affiliate: true,
     ctaLabel: "Ver Joseph Goebbels na Amazon",
     productImage: {
@@ -83,7 +83,7 @@ export const article: Article = {
     <p>O original alemão saiu em 2010. A edição brasileira chegou em 2014, com tradução de Luiz A. de Araújo, e a americana, pela Random House, em 2015, com tradução de Alan Bance, Jeremy Noakes e Lesley Sharpe.</p>
 
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/853900559X?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver Joseph Goebbels na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B00JFCU60I?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver Joseph Goebbels na Amazon ↗</a>
     </div>
 
     <h2>O que o livro faz bem</h2>
@@ -102,7 +102,7 @@ export const article: Article = {
     <p>Não serve a quem procura uma introdução rápida ao Terceiro Reich. Para o panorama da guerra, <a href="/artigos/segunda-guerra-mundial-martin-gilbert-objetiva">A Segunda Guerra Mundial</a>, de Martin Gilbert, é ponto de partida melhor. Quem quer comparar com outro totalitarismo do século 20 encontra em <a href="/artigos/stalin-paradoxos-do-poder-kotkin-objetiva">Stálin: Paradoxos do Poder</a>, de Stephen Kotkin, uma biografia de fôlego parecido.</p>
 
     <h2>Edição indicada, preço e leituras seguintes</h2>
-    <p>A edição brasileira é da Objetiva, lançada em 25 de março de 2014, com 816 páginas, acabamento em brochura, tradução de Luiz A. de Araújo e ISBN 978-85-390-0559-8. Em 18/11/2026, a Martins Fontes Paulista exibia o preço de R$ 144,90, com sinais contraditórios sobre a disponibilidade. A página da Amazon Brasil não abriu para conferência nessa data, e o valor atualizado aparece no botão de compra.</p>
+    <p>A edição brasileira é da Objetiva, lançada em 25 de março de 2014, com 816 páginas, acabamento em brochura, tradução de Luiz A. de Araújo e ISBN 978-85-390-0559-8. Em 18/11/2026, a Martins Fontes Paulista exibia o preço de R$ 144,90, com sinais contraditórios sobre a disponibilidade. O botão de compra desta página leva à edição digital (Kindle) da mesma obra, a R$ 24,90 em 15/12/2026.</p>
     <p>Depois deste livro, vale ler o lado de quem enfrentou o regime. <a href="/artigos/churchill-andrew-roberts-companhia-das-letras">Churchill</a>, de Andrew Roberts, mostra a liderança britânica no mesmo período. Para entender o ambiente de massas que favoreceu os totalitarismos, <a href="/artigos/a-rebeliao-das-massas-ortega-y-gasset-vide">A Rebelião das Massas</a>, de Ortega y Gasset, escrito antes da ascensão nazista, continua uma referência.</p>
 
     <h2>Nota final e critérios</h2>

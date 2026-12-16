@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T04:35:00-03:00",
+  "atualizadoEm": "2026-12-16T04:40:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -2013,14 +2013,14 @@
       "rotina": "livros",
       "tema": "Resenha de Dinheiro, Eleições e Poder, de Bruno Carazza (Companhia das Letras, 2018, ISBN 9788535931259)",
       "motivo": "fonte-unica",
-      "falta": "resenha com análise crítica da obra que possa ser aberta (só coluna favorável e textos de divulgação); capa conferida na Open Library",
       "fontesAbertas": [
         "https://www.companhiadasletras.com.br/9788535931259-dinheiro--eleicoes-e-poder-2291/p",
         "https://exame.com/colunistas/sergio-praca/dinheiro-eleicoes-e-poder-o-melhor-livro-de-2018/"
       ],
       "primeiraVezVisto": "2026-11-28T05:16:10-03:00",
-      "ultimaRevisao": "2026-12-04T05:23:24-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-16T04:30:00-03:00",
+      "status": "publicada",
+      "slug": "dinheiro-eleicoes-e-poder-bruno-carazza-companhia-das-letras"
     },
     {
       "id": "livro-o-seculo-do-nada-corcao",
@@ -2562,11 +2562,11 @@
       "rotina": "livros",
       "tema": "Resenha de A Fronda dos Mazombos, de Evaldo Cabral de Mello (Editora 34, 2003, 495 páginas, ISBN 9788573262742)",
       "motivo": "fonte-unica",
-      "falta": "resenha crítica publicada sobre este livro que possa ser aberta; capa conferida na Open Library",
       "fontesAbertas": [],
       "primeiraVezVisto": "2026-12-04T05:23:24-03:00",
-      "ultimaRevisao": "2026-12-04T05:23:24-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-16T04:30:00-03:00",
+      "status": "publicada",
+      "slug": "a-fronda-dos-mazombos-evaldo-cabral-de-mello-editora-34"
     },
     {
       "id": "lula-ministros-vai-demorar-mulheres-stf-3-dezembro",
