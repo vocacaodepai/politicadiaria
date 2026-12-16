@@ -1,0 +1,18 @@
+{
+  "rotina": "congresso",
+  "inicio": "2026-12-16T03:50:18-03:00",
+  "fim": "2026-12-16T04:35:00-03:00",
+  "branch": "claude/pd-congresso-20261216-0350",
+  "publicou": [],
+  "descartou": [
+    {
+      "tema": "Atualização dos dados do Congresso com gastos da cota da Câmara incompletos em 2025 e 2026",
+      "motivo": "numeros-divergentes",
+      "pauta": "congresso-cota-camara-arquivo-sem-passagens-sigepa"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.camara.leg.br", "erro": "outro", "detalhe": "CSV da cota sem passagens SIGEPA: 2026 inteiro e quase todo agosto a dezembro de 2025" }
+  ],
+  "pr": null
+}
