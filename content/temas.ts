@@ -53,6 +53,7 @@ export const temas: Tema[] = [
       "A PEC 221/2019 foi aprovada pelo Senado em dois turnos em 14 de outubro de 2026 e promulgada como Emenda Constitucional 141 em 16 de outubro. O texto reduz a jornada semanal de 44 para 42 horas em 60 dias e para 40 horas em até 14 meses, sem corte de salário, o que leva à escala 5x2. As ADIs 8041 e 8042, relatadas pelo ministro Flávio Dino no STF, discutem a transição. Esta página reúne, em ordem cronológica, a votação, a regulamentação e o processo no Supremo.",
     noticias: [
       "pec-fim-escala-6x1-senado-votacao",
+      "jornada-42-horas-comeca-escala-5x2",
       "pec-6x1-aprovada-senado-promulgacao",
       "durigan-credito-empresas-fim-escala-6x1",
       "emenda-141-promulgada-fim-escala-6x1",

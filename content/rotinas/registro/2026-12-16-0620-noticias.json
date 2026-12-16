@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-16T06:20:19-03:00",
+  "fim": "2026-12-16T06:30:00-03:00",
+  "branch": "claude/pd-noticias-20261216-0620",
+  "publicou": ["jornada-42-horas-comeca-escala-5x2", "camara-aprova-mp-desenrola-3-mei"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
