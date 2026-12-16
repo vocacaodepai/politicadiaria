@@ -1,6 +1,20 @@
 {
-  "atualizadoEm": "2026-12-15T18:18:00-03:00",
+  "atualizadoEm": "2026-12-15T21:24:00-03:00",
   "pautas": [
+    {
+      "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
+      "rotina": "noticias",
+      "tema": "Câmara aprova em votação simbólica a MPV 1.393/2026 (Desenrola Brasil 3.0) na forma de projeto de lei de conversão, ressalvados os destaques",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://atlaspublico.com.br/camara/noticias/camara-aprova-mp-do-desenrola-brasil-3-0-em-votacao-111185",
+        "https://www.camara.leg.br/noticias/1329832-comissao-aprova-medida-provisoria-do-desenrola-brasil-3-0-com-inclusao-de-meis"
+      ],
+      "primeiraVezVisto": "2026-12-15T21:20:00-03:00",
+      "ultimaRevisao": "2026-12-15T21:24:00-03:00",
+      "status": "aberta",
+      "falta": "nota da Agência Câmara ou ficha de tramitação sobre o plenário, relator e mudanças do PLV (só o agregador Atlas Público relata)"
+    },
     {
       "id": "lula-envio-projeto-supersalarios-14-dezembro",
       "rotina": "noticias",

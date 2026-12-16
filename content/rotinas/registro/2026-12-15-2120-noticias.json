@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-15T21:20:27-03:00",
+  "fim": "2026-12-15T21:24:30-03:00",
+  "branch": "claude/pd-noticias-20261215-2140",
+  "publicou": ["stf-maioria-6-a-0-contra-adiar-jornada-42-horas"],
+  "descartou": [
+    {
+      "tema": "Câmara aprova a MPV 1.393/2026 (Desenrola Brasil 3.0) em plenário",
+      "motivo": "fonte-unica",
+      "pauta": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro"
+    }
+  ],
+  "bloqueios": [{ "host": "noticias.stf.jus.br", "erro": "http-403" }],
+  "pr": null
+}
