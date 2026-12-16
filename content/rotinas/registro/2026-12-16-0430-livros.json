@@ -1,0 +1,20 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-16T04:30:06-03:00",
+  "fim": "2026-12-16T04:40:00-03:00",
+  "branch": "claude/pd-livros-20261216-0430",
+  "publicou": [
+    "a-ditadura-acabada-elio-gaspari-intrinseca",
+    "a-fronda-dos-mazombos-evaldo-cabral-de-mello-editora-34",
+    "dinheiro-eleicoes-e-poder-bruno-carazza-companhia-das-letras"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    {
+      "host": "www.amazon.com.br",
+      "erro": "http-5xx",
+      "detalhe": "capas dos livros novos vieram da Open Library"
+    }
+  ],
+  "pr": null
+}

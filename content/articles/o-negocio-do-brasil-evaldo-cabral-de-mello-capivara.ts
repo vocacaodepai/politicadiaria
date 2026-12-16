@@ -49,9 +49,9 @@ export const article: Article = {
       "Rende mais para quem já conhece o básico sobre a ocupação holandesa, porque a guerra não é o centro",
       "As edições da Capivara e de bolso apareciam fora de estoque nas editoras na data da verificação",
     ],
-    price: "R$ 60,00 na Capivara e R$ 74,90 na edição de bolso da Companhia das Letras, ambas fora de estoque, verificado em 25/11/2026",
+    price: "Edição digital (Kindle) a R$ 39,90, consultado em 15/12/2026",
     bestFor: "Quem se interessa por história do Brasil colonial e diplomacia e quer entender como uma guerra vencida ainda precisou ser negociada.",
-    url: "https://www.amazon.com.br/s?k=9788589063531&tag=politicadiaria-20",
+    url: "https://www.amazon.com.br/dp/B009WVX8BG?tag=politicadiaria-20",
     affiliate: true,
     ctaLabel: "Ver O Negócio do Brasil na Amazon",
     productImage: {
@@ -87,7 +87,7 @@ export const article: Article = {
     <p>A <a href="https://www.estadao.com.br/cultura/literatura/o-negocio-do-brasil--de-evaldo-cabral-de-mello--ganha-edicao-ilustrada-com-imagens-da-epoca/" rel="noopener noreferrer nofollow" target="_blank">reportagem do Estadão sobre a edição ilustrada</a> situa o livro em uma trilogia sobre o domínio holandês, ao lado de <em>Olinda Restaurada</em> e <em>Rubro Veio</em>. O primeiro trata da guerra e do açúcar que a sustentou, e o segundo, do imaginário da restauração pernambucana.</p>
 
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/s?k=9788589063531&tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver O Negócio do Brasil na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B009WVX8BG?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver O Negócio do Brasil na Amazon ↗</a>
     </div>
 
     <h2>O que o livro faz bem</h2>
@@ -110,7 +110,7 @@ export const article: Article = {
     <h2>Edição indicada, preço e leituras seguintes</h2>
     <p>A edição indicada é a ilustrada da <a href="https://editoracapivara.com.br/produto/o-negocio-do-brasilportugal-os-paises-baixose-o-nordeste-1641-1669/" rel="noopener noreferrer nofollow" target="_blank">Capivara</a>, de 2015, com 272 páginas, formato 30 por 23 centímetros, capa semiflexível e ISBN 978-85-89063-53-1. As legendas são de Pedro Corrêa do Lago e Julio Bandeira. Em 25/11/2026, a editora indicava R$ 60,00 e falta de estoque.</p>
     <p>As imagens têm função na leitura. A reportagem do Estadão cita pinturas, muitas de Frans Post, além de manuscritos, gravuras e folhas de rosto, e relata o pedido do autor para que não faltasse o retrato de George Downing, representante inglês em Haia.</p>
-    <p>A alternativa é a edição da Companhia de Bolso, de 2011, com 336 páginas, anunciada por R$ 74,90 e também sem estoque na data. A primeira edição saiu pela Topbooks em 1998. A página da Amazon Brasil não abriu para conferência, e a disponibilidade atualizada aparece no botão de compra.</p>
+    <p>A alternativa é a edição da Companhia de Bolso, de 2011, com 336 páginas, anunciada por R$ 74,90 e também sem estoque na data. A primeira edição saiu pela Topbooks em 1998. O botão de compra desta página leva à edição digital (Kindle) da mesma obra, a R$ 39,90 em 15/12/2026. Não confirmamos se ela traz as imagens da edição ilustrada.</p>
     <p>Para continuar, <a href="/artigos/raizes-do-brasil-sergio-buarque">Raízes do Brasil</a> e <a href="/artigos/os-donos-do-poder-faoro-resenha">Os Donos do Poder</a> discutem a herança portuguesa na formação do Estado. Sobre a economia da colônia, a resenha de <a href="/artigos/historia-do-brasil-com-empreendedores-caldeira-mameluco">História do Brasil com Empreendedores</a>, de Jorge Caldeira, apresenta outra releitura do período.</p>
 
     <h2>Nota final e critérios</h2>
