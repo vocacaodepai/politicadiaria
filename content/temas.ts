@@ -77,6 +77,7 @@ export const temas: Tema[] = [
       "escala-5x2-fux-volta-votacao-virtual-4-a-0",
       "agu-defende-decreto-5x2-gonet-pede-adiar",
       "dino-voto-manter-5x2-16-dezembro",
+      "stf-maioria-6-a-0-contra-adiar-jornada-42-horas",
     ],
   },
   {
