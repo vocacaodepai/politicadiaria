@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-19T21:20:29-03:00",
+  "fim": "2026-12-19T21:25:00-03:00",
+  "branch": "claude/pd-noticias-20261219-2120",
+  "publicou": ["stf-reforma-tributaria-1-janeiro-acordo-1-marco"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
