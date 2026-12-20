@@ -1,0 +1,21 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-20T09:18:00-03:00",
+  "fim": "2026-12-20T09:19:45-03:00",
+  "branch": "claude/pd-checagem-20261220-0918",
+  "publicou": [
+    "lula-nao-anunciou-aulas-obrigatorias-candomble-umbanda-escolas-2027",
+    "lula-aplaudido-g20-miami-video-e-de-julho-de-2024"
+  ],
+  "descartou": [
+    { "tema": "Janja excluída da foto oficial das primeiras-damas do G20", "motivo": "fonte-unica", "pauta": "foto-janja-excluida-primeiras-damas-g20" },
+    { "tema": "Vídeo do ministro suíço Merz rindo, atribuído a Lula", "motivo": "fonte-unica", "pauta": "video-ministro-suico-merz-rindo-atribuido-a-lula" }
+  ],
+  "bloqueios": [
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "leitura recusada pela ferramenta" },
+    { "host": "www.reuters.com", "erro": "outro", "detalhe": "leitura recusada pela ferramenta" },
+    { "host": "checamos.afp.com", "erro": "outro", "detalhe": "leitura recusada pela ferramenta" },
+    { "host": "www.tse.jus.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
