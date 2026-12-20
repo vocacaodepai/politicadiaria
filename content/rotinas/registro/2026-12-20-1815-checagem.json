@@ -1,0 +1,23 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-20T18:15:24-03:00",
+  "fim": "2026-12-20T18:19:00-03:00",
+  "branch": "claude/pd-checagem-20261220-1815",
+  "publicou": [
+    "video-lula-cinco-dedos-mao-esquerda-e-espelhado",
+    "video-maranhao-pobreza-estatua-havan-e-de-tefe-amazonas"
+  ],
+  "descartou": [
+    {
+      "tema": "Vídeo de briga entre operários apresentado como protesto na fábrica da BYD em Camaçari",
+      "motivo": "fonte-unica",
+      "pauta": "video-briga-operarios-nao-e-protesto-byd-camacari"
+    }
+  ],
+  "bloqueios": [
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "fetch recusado" },
+    { "host": "factcheck.afp.com", "erro": "outro", "detalhe": "fetch recusado" },
+    { "host": "checamos.afp.com", "erro": "outro", "detalhe": "fetch recusado" }
+  ],
+  "pr": null
+}
