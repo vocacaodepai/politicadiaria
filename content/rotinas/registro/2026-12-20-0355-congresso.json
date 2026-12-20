@@ -1,0 +1,10 @@
+{
+  "rotina": "congresso",
+  "inicio": "2026-12-20T03:55:00-03:00",
+  "fim": "2026-12-20T04:40:00-03:00",
+  "branch": "claude/pd-congresso-20261220-0417",
+  "publicou": ["data/congresso"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
