@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-20T09:20:24-03:00",
+  "fim": "2026-12-20T09:23:00-03:00",
+  "branch": "claude/pd-noticias-20261220-0920",
+  "publicou": ["stf-aprova-sumula-vinculante-pautas-bomba-impacto-orcamentario"],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "noticias.stf.jus.br", "erro": "http-403" },
+    { "host": "www.spacemoney.com.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
