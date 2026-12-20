@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-20T15:22:50-03:00",
+  "fim": "2026-12-20T15:26:00-03:00",
+  "branch": "claude/pd-noticias-20261220-1522",
+  "publicou": [
+    "congresso-derruba-vetos-reajustes-servidores-pedagio-idade-pm",
+    "lula-live-escala-5x2-conquista-critica-empresarios-stf"
+  ],
+  "descartou": [],
+  "bloqueios": [{ "host": "www.correio24horas.com.br", "erro": "http-403" }],
+  "pr": null
+}
