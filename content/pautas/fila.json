@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T06:30:00-03:00",
+  "atualizadoEm": "2026-12-20T09:19:45-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -3146,6 +3146,33 @@
       "falta": "segunda checagem independente aberta ou o vídeo original da live (Instagram não abriu)",
       "primeiraVezVisto": "2026-12-15T09:19:10-03:00",
       "ultimaRevisao": "2026-12-15T09:19:10-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "foto-janja-excluida-primeiras-damas-g20",
+      "rotina": "checagem",
+      "tema": "Posts dizem que Janja foi excluída da foto oficial das primeiras-damas do G20 (Aos Fatos: falso, a primeira-dama não viajou a Miami, segundo a Secom)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/janja-excluida-foto-oficial-g20/",
+        "https://www.cbsnews.com/miami/news/melania-trump-hosts-g20-luncheon-at-vizcaya-announces-global-nuclear-education-initiative/"
+      ],
+      "falta": "nota da Secom ou do Planalto, ou segunda checagem aberta (g1, Reuters e AFP não abriram nesta rodada); a CBS confirma só o almoço de 14/12 e não cita Janja",
+      "primeiraVezVisto": "2026-12-20T09:19:00-03:00",
+      "ultimaRevisao": "2026-12-20T09:19:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-ministro-suico-merz-rindo-atribuido-a-lula",
+      "rotina": "checagem",
+      "tema": "Vídeo do então ministro suíço Hans-Rudolf Merz rindo no Parlamento (2010) circula com legenda dizendo que ele ri de Lula (Boatos.org: falso)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.boatos.org/politica/video-mostra-politico-estrangeiro-rindo-de-lula-e-dizendo-que-ele-virou-piada-fora-do-brasil.html"
+      ],
+      "falta": "registro da AP de 2010 (YouTube abriu sem conteúdo) ou segunda checagem independente",
+      "primeiraVezVisto": "2026-12-20T09:19:00-03:00",
+      "ultimaRevisao": "2026-12-20T09:19:00-03:00",
       "status": "aberta"
     }
   ]
