@@ -54,6 +54,7 @@ export const temas: Tema[] = [
     noticias: [
       "pec-fim-escala-6x1-senado-votacao",
       "jornada-42-horas-comeca-escala-5x2",
+      "lula-live-escala-5x2-conquista-critica-empresarios-stf",
       "pec-6x1-aprovada-senado-promulgacao",
       "durigan-credito-empresas-fim-escala-6x1",
       "emenda-141-promulgada-fim-escala-6x1",
