@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-20T12:20:20-03:00",
+  "fim": "2026-12-20T12:23:40-03:00",
+  "branch": "claude/pd-noticias-20261220-1220",
+  "publicou": ["congresso-aprova-orcamento-2027-7-5-trilhoes-emendas-sancao"],
+  "descartou": [],
+  "bloqueios": [{ "host": "www.band.com.br", "erro": "http-403" }],
+  "pr": null
+}
