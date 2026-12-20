@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T09:19:45-03:00",
+  "atualizadoEm": "2026-12-20T18:19:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -3174,6 +3174,48 @@
       "primeiraVezVisto": "2026-12-20T09:19:00-03:00",
       "ultimaRevisao": "2026-12-20T09:19:00-03:00",
       "status": "aberta"
+    },
+    {
+      "id": "video-briga-operarios-nao-e-protesto-byd-camacari",
+      "rotina": "checagem",
+      "tema": "Vídeo de briga entre operários apresentado como protesto na fábrica da BYD em Camaçari (Lupa: gravado em 2019 na Rússia)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.agencialupa.org/verificacao/2026/12/15/e-falso-que-video-de-briga-entre-trabalhadores-mostre-protesto-na-fabrica-da-byd-na-bahia/"
+      ],
+      "falta": "segunda checagem aberta: g1, AFP e Reuters não abriram nesta rodada",
+      "primeiraVezVisto": "2026-12-20T18:10:00-03:00",
+      "ultimaRevisao": "2026-12-20T18:10:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-lula-cinco-dedos-mao-esquerda",
+      "rotina": "checagem",
+      "tema": "Vídeo espelhado que simula cinco dedos na mão esquerda de Lula (Aos Fatos e Lupa: original de 28/11 no perfil de Janja)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/lula-cinco-dedos-mao-esquerda/",
+        "https://www.agencialupa.org/verificacao/2026/12/17/video-de-lula-e-editado-para-simular-cinco-dedos-na-mao-esquerda/"
+      ],
+      "primeiraVezVisto": "2026-12-20T18:10:00-03:00",
+      "ultimaRevisao": "2026-12-20T18:17:00-03:00",
+      "status": "publicada",
+      "slug": "video-lula-cinco-dedos-mao-esquerda-e-espelhado"
+    },
+    {
+      "id": "video-maranhao-pobreza-estatua-havan",
+      "rotina": "checagem",
+      "tema": "Vídeo de casa alagada em Tefé (AM) atribuído ao Maranhão para criticar a ação do MP contra a estátua da Havan (Lupa)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.agencialupa.org/verificacao/2026/12/16/posts-usam-imagens-descontextualizadas-para-associar-maranhao-a-pobreza-e-criticar-acao-contra-havan/",
+        "https://www.metropoles.com/colunas/grande-angular/mp-aciona-a-justica-contra-estatua-da-havan-poluicao-visual",
+        "https://www.migalhas.com.br/quentes/454061/poluicao-mp-ma-cobra-meio-milhao-da-havan-por-estatua-da-liberdade"
+      ],
+      "primeiraVezVisto": "2026-12-20T18:10:00-03:00",
+      "ultimaRevisao": "2026-12-20T18:18:00-03:00",
+      "status": "publicada",
+      "slug": "video-maranhao-pobreza-estatua-havan-e-de-tefe-amazonas"
     }
   ]
 }
