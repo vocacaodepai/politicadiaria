@@ -1,0 +1,16 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-21T18:17:00-03:00",
+  "fim": "2026-12-21T18:21:00-03:00",
+  "branch": "claude/pd-checagem-20261221-1817",
+  "publicou": [],
+  "descartou": [
+    { "tema": "Vídeo de Flávio Bolsonaro desembarcando em SP apresentado como recente", "motivo": "fonte-unica", "pauta": "video-flavio-bolsonaro-desembarcando-sp-nao-e-recente" },
+    { "tema": "Alegação de banco secreto do governo cubano descoberto pelos EUA", "motivo": "fonte-unica", "pauta": "eua-banco-secreto-governo-cubano" }
+  ],
+  "bloqueios": [
+    { "host": "comprova.org", "erro": "timeout" },
+    { "host": "www.justicaeleitoral.jus.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
