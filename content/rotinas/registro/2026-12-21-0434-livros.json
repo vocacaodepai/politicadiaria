@@ -1,0 +1,17 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-21T04:34:00-03:00",
+  "fim": "2026-12-21T04:40:00-03:00",
+  "branch": "claude/pd-livros-20261221-0434",
+  "publicou": ["continente-selvagem-keith-lowe-zahar"],
+  "descartou": [
+    { "tema": "A praça e a torre, de Niall Ferguson", "motivo": "fonte-bloqueada", "pauta": "livro-a-praca-e-a-torre-niall-ferguson" },
+    { "tema": "Kissinger 1923-1968: o idealista, de Niall Ferguson", "motivo": "fonte-bloqueada", "pauta": "livro-kissinger-1923-1968-o-idealista-niall-ferguson" },
+    { "tema": "Economia Básica, volume I, de Thomas Sowell", "motivo": "fonte-bloqueada", "pauta": "livro-economia-basica-sowell" }
+  ],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "http-5xx", "detalhe": "503 nas páginas dos três ISBN-10" },
+    { "host": "covers.openlibrary.org", "erro": "http-404", "detalhe": "sem capa para os três ISBNs (imagem de 1x1 pixel)" }
+  ],
+  "pr": null
+}

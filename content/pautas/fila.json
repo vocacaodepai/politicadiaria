@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T21:22:00-03:00",
+  "atualizadoEm": "2026-12-21T04:40:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -1526,12 +1526,12 @@
     {
       "id": "livro-a-praca-e-a-torre-niall-ferguson",
       "rotina": "livros",
-      "tema": "Resenha de A Praça e a Torre, de Niall Ferguson (Crítica, 2019, ISBN 9788542215007)",
+      "tema": "Resenha de A Praça e a Torre, de Niall Ferguson (Crítica/Planeta, 2019, 608 páginas, ISBN 9788542215007)",
       "motivo": "fonte-bloqueada",
-      "falta": "foto do livro: Amazon Brasil devolve página de verificação e Open Library sem capa; páginas da edição brasileira não confirmadas",
-      "fontesAbertas": [],
+      "falta": "foto do livro: Amazon Brasil bloqueada (503 em 21/12/2026) e Open Library sem capa para o ISBN 9788542215007",
+      "fontesAbertas": ["https://www.planetadelivros.com.br/livro-a-praca-e-a-torre/292220"],
       "primeiraVezVisto": "2026-11-21T04:30:17-03:00",
-      "ultimaRevisao": "2026-12-03T04:47:22-03:00",
+      "ultimaRevisao": "2026-12-21T04:40:00-03:00",
       "status": "aberta"
     },
     {
@@ -1903,12 +1903,12 @@
     {
       "id": "livro-economia-basica-sowell",
       "rotina": "livros",
-      "tema": "Resenha de Economia Básica, de Thomas Sowell (Alta Books, 2018, ISBN 9788550802398)",
+      "tema": "Resenha de Economia Básica, volume I, de Thomas Sowell (Alta Books, 5ª edição, 2018, 368 páginas, ISBN 9788550802381); serve à cota do ano seguinte (2027)",
       "motivo": "fonte-bloqueada",
-      "falta": "foto do livro: Amazon Brasil devolve página de verificação e Open Library sem capa; ficha da editora a conferir",
-      "fontesAbertas": [],
+      "falta": "foto do livro: Amazon Brasil bloqueada (503 em 21/12/2026) e Open Library sem capa para o ISBN 9788550802381",
+      "fontesAbertas": ["https://altabooks.com.br/produto/economia-basica/"],
       "primeiraVezVisto": "2026-11-27T05:15:00-03:00",
-      "ultimaRevisao": "2026-12-03T04:47:22-03:00",
+      "ultimaRevisao": "2026-12-21T04:40:00-03:00",
       "status": "aberta"
     },
     {
@@ -3241,6 +3241,19 @@
       "falta": "nota do Planalto ou texto de segundo veículo (a CNN Brasil confirmou só pela manchete); anúncio feito em live",
       "primeiraVezVisto": "2026-12-20T21:20:00-03:00",
       "ultimaRevisao": "2026-12-20T21:22:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "livro-kissinger-1923-1968-o-idealista-niall-ferguson",
+      "rotina": "livros",
+      "tema": "Resenha de Kissinger 1923-1968: o idealista, de Niall Ferguson (Crítica/Planeta, 2023, 1.008 páginas, ISBN 9788542221848)",
+      "motivo": "fonte-bloqueada",
+      "fontesAbertas": [
+        "https://www.planetadelivros.com.br/livro-kissinger-1923-1968/375947"
+      ],
+      "falta": "foto do livro: Amazon Brasil bloqueada (503) e Open Library sem capa para o ISBN 9788542221848",
+      "primeiraVezVisto": "2026-12-21T04:34:00-03:00",
+      "ultimaRevisao": "2026-12-21T04:34:00-03:00",
       "status": "aberta"
     }
   ]
