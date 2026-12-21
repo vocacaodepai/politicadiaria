@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T04:40:00-03:00",
+  "atualizadoEm": "2026-12-21T06:25:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -3227,8 +3227,9 @@
       ],
       "falta": "texto da MP no Planalto ou no Diário Oficial (ambos sem abrir) ou segundo veículo com os valores e a homologação por Fux",
       "primeiraVezVisto": "2026-12-20T21:20:00-03:00",
-      "ultimaRevisao": "2026-12-20T21:22:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-21T06:25:00-03:00",
+      "status": "publicada",
+      "slug": "mp-1408-brb-depositos-judiciais-caixa-3-bilhoes"
     },
     {
       "id": "lula-anuncia-audo-faleiro-itamaraty-permanencia-tres-ministros",

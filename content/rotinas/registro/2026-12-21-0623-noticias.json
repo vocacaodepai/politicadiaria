@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-21T06:23:31-03:00",
+  "fim": "2026-12-21T06:25:00-03:00",
+  "branch": "claude/pd-noticias-20261221-0623",
+  "publicou": ["mp-1408-brb-depositos-judiciais-caixa-3-bilhoes"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
