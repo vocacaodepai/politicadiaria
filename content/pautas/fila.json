@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T09:18:00-03:00",
+  "atualizadoEm": "2026-12-21T12:23:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -3239,10 +3239,11 @@
       "fontesAbertas": [
         "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros"
       ],
-      "falta": "nota do Planalto ou texto de segundo veículo (a CNN Brasil confirmou só pela manchete); anúncio feito em live",
+      "falta": "nota do Planalto; Brasil de Fato e SBT News abertos em 21/12 (Band deu 403); anúncio feito em live",
       "primeiraVezVisto": "2026-12-20T21:20:00-03:00",
-      "ultimaRevisao": "2026-12-20T21:22:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-21T12:23:00-03:00",
+      "status": "publicada",
+      "slug": "lula-anuncia-audo-faleiro-itamaraty-mauro-vieira"
     },
     {
       "id": "livro-kissinger-1923-1968-o-idealista-niall-ferguson",
