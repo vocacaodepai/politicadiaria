@@ -3272,6 +3272,32 @@
       "ultimaRevisao": "2026-12-21T09:18:00-03:00",
       "status": "publicada",
       "slug": "pix-nao-sera-taxado-2027-cbs-incide-sobre-bens-e-servicos"
+    },
+    {
+      "id": "video-flavio-bolsonaro-desembarcando-sp-nao-e-recente",
+      "rotina": "checagem",
+      "tema": "Vídeo de Flávio Bolsonaro desembarcando em São Paulo apresentado como recente (Aos Fatos: não é recente)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/video-flavio-bolsonaro-desembarcando-sp/"
+      ],
+      "falta": "segunda fonte independente aberta sobre data e local do vídeo",
+      "primeiraVezVisto": "2026-12-21T18:17:00-03:00",
+      "ultimaRevisao": "2026-12-21T18:17:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "eua-banco-secreto-governo-cubano",
+      "rotina": "checagem",
+      "tema": "Alegação de que os EUA descobriram um banco secreto mantido pelo governo cubano (Aos Fatos: falso)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/eua-banco-secreto-governo-cubano/"
+      ],
+      "falta": "segunda checagem ou fonte primária aberta; foco internacional, baixa prioridade",
+      "primeiraVezVisto": "2026-12-21T18:17:00-03:00",
+      "ultimaRevisao": "2026-12-21T18:17:00-03:00",
+      "status": "aberta"
     }
   ]
 }
