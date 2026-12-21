@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-20T21:20:28-03:00",
+  "fim": "2026-12-20T21:22:00-03:00",
+  "branch": "claude/pd-noticias-20261220-2120",
+  "publicou": [],
+  "descartou": [
+    { "tema": "MP 1.408/2026 e depósitos judiciais do BRB", "motivo": "fonte-unica", "pauta": "mpv-1408-2026-brb-depositos-judiciais-caixa-3-bilhoes" },
+    { "tema": "Audo Faleiro no Itamaraty e permanência de três ministros", "motivo": "fonte-unica", "pauta": "lula-anuncia-audo-faleiro-itamaraty-permanencia-tres-ministros" }
+  ],
+  "bloqueios": [
+    { "host": "www.planalto.gov.br", "erro": "http-403" },
+    { "host": "www.in.gov.br", "erro": "outro", "detalhe": "socket hang up" }
+  ],
+  "pr": null
+}

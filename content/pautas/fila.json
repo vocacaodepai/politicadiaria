@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T18:19:00-03:00",
+  "atualizadoEm": "2026-12-20T21:22:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -3216,6 +3216,32 @@
       "ultimaRevisao": "2026-12-20T18:18:00-03:00",
       "status": "publicada",
       "slug": "video-maranhao-pobreza-estatua-havan-e-de-tefe-amazonas"
+    },
+    {
+      "id": "mpv-1408-2026-brb-depositos-judiciais-caixa-3-bilhoes",
+      "rotina": "noticias",
+      "tema": "Medida Provisória 1.408/2026 cria plano de emergência para depósitos judiciais e precatórios no BRB, com empréstimo de R$ 3 bilhões da Caixa",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb"
+      ],
+      "falta": "texto da MP no Planalto ou no Diário Oficial (ambos sem abrir) ou segundo veículo com os valores e a homologação por Fux",
+      "primeiraVezVisto": "2026-12-20T21:20:00-03:00",
+      "ultimaRevisao": "2026-12-20T21:22:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "lula-anuncia-audo-faleiro-itamaraty-permanencia-tres-ministros",
+      "rotina": "noticias",
+      "tema": "Lula anuncia o embaixador Audo Faleiro no Itamaraty no lugar de Mauro Vieira e a permanência de Esther Dweck, Luiz Marinho e Margareth Menezes",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros"
+      ],
+      "falta": "nota do Planalto ou texto de segundo veículo (a CNN Brasil confirmou só pela manchete); anúncio feito em live",
+      "primeiraVezVisto": "2026-12-20T21:20:00-03:00",
+      "ultimaRevisao": "2026-12-20T21:22:00-03:00",
+      "status": "aberta"
     }
   ]
 }
