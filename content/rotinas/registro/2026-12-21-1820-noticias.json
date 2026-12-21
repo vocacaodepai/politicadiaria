@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-21T18:20:23-03:00",
+  "fim": "2026-12-21T18:22:00-03:00",
+  "branch": "claude/pd-noticias-20261221-1845",
+  "publicou": ["obsolescencia-programada-camara-envia-sancao-lula"],
+  "descartou": [],
+  "bloqueios": [{ "host": "atlaspublico.com.br", "erro": "captcha" }],
+  "pr": null
+}
