@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T06:25:00-03:00",
+  "atualizadoEm": "2026-12-21T09:18:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -3256,6 +3256,21 @@
       "primeiraVezVisto": "2026-12-21T04:34:00-03:00",
       "ultimaRevisao": "2026-12-21T04:34:00-03:00",
       "status": "aberta"
+    },
+    {
+      "id": "boato-imposto-pix-2027-pedreiro-faxineira-manicure",
+      "rotina": "checagem",
+      "tema": "Mensagem diz que o Pix terá imposto em janeiro de 2027 para pedreiro, faxineira e manicure (Boatos.org: falso; cartilha da Receita/Fazenda de 18/12/2026)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.boatos.org/politica/governo-lula-vai-cobrar-imposto-do-pix-a-partir-de-janeiro-de-2027.html",
+        "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+      ],
+      "primeiraVezVisto": "2026-12-21T09:17:34-03:00",
+      "ultimaRevisao": "2026-12-21T09:18:00-03:00",
+      "status": "publicada",
+      "slug": "pix-nao-sera-taxado-2027-cbs-incide-sobre-bens-e-servicos"
     }
   ]
 }
