@@ -49,9 +49,9 @@ export const article: Article = {
       "A resenha da Esboços considera insuficiente a análise sobre a União Soviética e o início da Guerra Fria",
       "Para a H-Soz-Kult, falta reflexão sobre conceitos e o norte da Europa e a União Soviética são menos cobertos",
     ],
-    price: "R$ 144,90 no site da Companhia das Letras, que marcava o título como indisponível, verificado em 29/11/2026; a página da Amazon Brasil não abriu para conferência nessa data",
+    price: "Edição digital (Kindle) a R$ 49,90, verificado em 21/12/2026; o site da Companhia das Letras marcava o título impresso como indisponível em 29/11/2026",
     bestFor: "Quem já conhece o enredo da Segunda Guerra e quer saber o que aconteceu com a população europeia nos anos seguintes.",
-    url: "https://www.amazon.com.br/s?k=9788537816448&tag=politicadiaria-20",
+    url: "https://www.amazon.com.br/dp/B06WWGJQPG?tag=politicadiaria-20",
     affiliate: true,
     ctaLabel: "Ver Continente selvagem na Amazon",
     productImage: {
@@ -87,7 +87,7 @@ export const article: Article = {
     <p>A Europa Oriental ocupa boa parte do volume. Estão ali as atrocidades do Exército Vermelho no avanço até Berlim e os métodos usados para instalar regimes aliados de Moscou. Ao comparar os dois campos, o autor sustenta, na página 353 da edição brasileira, que o modelo ocidental imperfeito "era sem dúvida o menor de dois males".</p>
 
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/s?k=9788537816448&tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver Continente selvagem na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B06WWGJQPG?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver Continente selvagem na Amazon ↗</a>
     </div>
 
     <h3>Sobre o autor</h3>
@@ -112,7 +112,7 @@ export const article: Article = {
     <p>Não serve a quem procura uma história militar das batalhas ou um estudo detido da reconstrução econômica. Leitores sensíveis a descrições de violência contra civis devem saber que elas são frequentes.</p>
 
     <h2>Edição indicada, preço, leituras seguintes e nota</h2>
-    <p>A edição indicada é a brochura da Zahar lançada em 23 de março de 2017, com tradução de Rachel Botelho e Paulo Schiller, 520 páginas segundo a editora e ISBN 978-85-378-1644-8. Em 29/11/2026, o site informava R$ 144,90 e marcava o título como indisponível. A página da Amazon Brasil não abriu para conferência nessa data, e preço e estoque atuais aparecem no botão de compra.</p>
+    <p>A edição indicada é a brochura da Zahar lançada em 23 de março de 2017, com tradução de Rachel Botelho e Paulo Schiller, 520 páginas segundo a editora e ISBN 978-85-378-1644-8. Em 29/11/2026, o site da Companhia das Letras informava o título impresso como indisponível. Em 21/12/2026, o botão desta página leva à edição digital (Kindle) do mesmo título, que aparecia a R$ 49,90. Preço e estoque podem mudar.</p>
     <p>Para o conflito que antecede o recorte, há <a href="/artigos/segunda-guerra-mundial-martin-gilbert-objetiva">A Segunda Guerra Mundial</a>, de Martin Gilbert, e <a href="/artigos/hitler-ian-kershaw-companhia-das-letras">Hitler</a>, de Ian Kershaw. O lado soviético pode ser acompanhado em <a href="/artigos/stalin-paradoxos-do-poder-kotkin-objetiva">Stálin</a>, de Stephen Kotkin, e o balanço mais amplo do regime em <a href="/artigos/livro-negro-comunismo-courtois-bertrand-brasil">O livro negro do comunismo</a>.</p>
     <p>Sobre responsabilidade e julgamento depois do nazismo, a continuação é <a href="/artigos/eichmann-em-jerusalem-hannah-arendt">Eichmann em Jerusalém</a>, de Hannah Arendt. Quem se interessa por decisões em momentos de crise pode ler <a href="/artigos/catastrofe-niall-ferguson-critica">Catástrofe</a>, de Niall Ferguson, ou a biografia <a href="/artigos/churchill-andrew-roberts-companhia-das-letras">Churchill</a>, de Andrew Roberts.</p>
     <p>A nota 8,2 é a média simples de cinco critérios com o mesmo peso: clareza 8,5, profundidade 8,5, rigor e fontes 7,5, atualidade 8,0 e leitura 8,5. A obra amplia a compreensão do pós-guerra com narrativa firme. Perde pontos pelas dúvidas levantadas sobre conceitos, fontes e a interpretação geopolítica.</p>
@@ -132,7 +132,7 @@ export const article: Article = {
     },
     {
       question: "Qual edição em português comprar?",
-      answer: "A edição conferida é a da Zahar, de março de 2017, com tradução de Rachel Botelho e Paulo Schiller, 520 páginas segundo a editora e ISBN 978-85-378-1644-8. Em 29/11/2026, o site informava R$ 144,90 e o título como indisponível. Compare ofertas antes de comprar.",
+      answer: "A edição conferida é a da Zahar, de março de 2017, com tradução de Rachel Botelho e Paulo Schiller, 520 páginas segundo a editora e ISBN 978-85-378-1644-8. Em 29/11/2026, o site da editora marcava o título impresso como indisponível. Em 21/12/2026, a edição digital (Kindle) aparecia a R$ 49,90. Compare ofertas antes de comprar.",
     },
     {
       question: "É preciso conhecer a Segunda Guerra antes de ler?",
