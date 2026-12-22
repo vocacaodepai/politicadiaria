@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-21T21:24:00-03:00",
+  "fim": "2026-12-21T21:26:30-03:00",
+  "branch": "claude/pd-noticias-20261221-2124",
+  "publicou": [
+    "senado-aprova-pl-1290-custas-justica-trabalho-sancao",
+    "fachin-sessao-extraordinaria-decisoes-monocraticas-gilmar"
+  ],
+  "descartou": [],
+  "bloqueios": [{ "host": "noticias.stf.jus.br", "erro": "http-403" }],
+  "pr": null
+}
