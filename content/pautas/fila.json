@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T21:26:30-03:00",
+  "atualizadoEm": "2026-12-22T06:23:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -3297,6 +3297,20 @@
       "falta": "segunda checagem ou fonte primária aberta; foco internacional, baixa prioridade",
       "primeiraVezVisto": "2026-12-21T18:17:00-03:00",
       "ultimaRevisao": "2026-12-21T18:17:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "senado-aprova-pl-1893-negociacao-coletiva-servico-publico",
+      "rotina": "noticias",
+      "tema": "Senado aprova em 21/12 o PL 1.893/2026 (negociação coletiva no serviço público) com a Emenda 4, de Randolfe Rodrigues; o texto volta à Câmara",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/21/negociacao-coletiva-no-servico-publico-volta-a-camara-com-mudanca-do-senado",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/177125"
+      ],
+      "falta": "segunda fonte independente (CNN e Agência Brasil não tinham a matéria), placar e dados da aprovação na Câmara; só há Agência Senado e a ficha do Senado",
+      "primeiraVezVisto": "2026-12-22T06:22:00-03:00",
+      "ultimaRevisao": "2026-12-22T06:22:00-03:00",
       "status": "aberta"
     }
   ]
