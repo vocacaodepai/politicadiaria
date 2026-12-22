@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-22T09:20:28-03:00",
+  "fim": "2026-12-22T09:24:00-03:00",
+  "branch": "claude/pd-noticias-20261222-0920",
+  "publicou": ["camara-adia-lei-geral-ia-fevereiro-motta-recesso"],
+  "descartou": [
+    { "tema": "Inquérito sobre Motta e Vorcaro autorizado por Mendonça", "motivo": "fonte-unica", "pauta": "motta-inquerito-master-mendonca-nota-21-dezembro" },
+    { "tema": "Ofício de Davi à Casa Civil sobre restrições da UE à carne", "motivo": "sem-angulo", "pauta": "davi-oficio-366-carne-ue-reciprocidade" }
+  ],
+  "bloqueios": [],
+  "pr": null
+}
