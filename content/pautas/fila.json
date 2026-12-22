@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T06:23:00-03:00",
+  "atualizadoEm": "2026-12-22T08:50:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -3311,6 +3311,19 @@
       "falta": "segunda fonte independente (CNN e Agência Brasil não tinham a matéria), placar e dados da aprovação na Câmara; só há Agência Senado e a ficha do Senado",
       "primeiraVezVisto": "2026-12-22T06:22:00-03:00",
       "ultimaRevisao": "2026-12-22T06:22:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-flavio-bolsonaro-desembarcando-sp-dezembro-2025",
+      "rotina": "checagem",
+      "tema": "Vídeo apresentado como chegada recente de Flávio Bolsonaro a São Paulo (Aos Fatos: publicado por ele em 1º de dezembro de 2025)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/video-flavio-bolsonaro-desembarcando-sp/"
+      ],
+      "falta": "segunda checagem independente ou o post original aberto; só o Aos Fatos tem a apuração",
+      "primeiraVezVisto": "2026-12-22T08:50:00-03:00",
+      "ultimaRevisao": "2026-12-22T08:50:00-03:00",
       "status": "aberta"
     }
   ]
