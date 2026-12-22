@@ -1,0 +1,12 @@
+{
+  "rotina": "congresso",
+  "inicio": "2026-12-22T03:50:21-03:00",
+  "fim": "2026-12-22T04:29:00-03:00",
+  "branch": "claude/pd-congresso-20261222-0000",
+  "publicou": [],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "dadosabertos.camara.leg.br", "erro": "timeout", "detalhe": "coleta nao terminou em duas execucoes (590 s e 1700 s); dados parciais descartados" }
+  ],
+  "pr": null
+}
