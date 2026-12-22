@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T09:24:00-03:00",
+  "atualizadoEm": "2026-12-22T18:19:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -3364,6 +3364,47 @@
       "falta": "resposta do Planalto ou do Itamaraty; hoje só há a Agência Senado",
       "primeiraVezVisto": "2026-12-22T09:20:00-03:00",
       "ultimaRevisao": "2026-12-22T09:24:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "video-flavio-bolsonaro-chegando-sao-paulo-dezembro-2025",
+      "rotina": "checagem",
+      "tema": "Vídeo de Flávio Bolsonaro dizendo que acabou de chegar a São Paulo, apresentado como recente (Aos Fatos e Boatos.org: publicado em 1º/12/2025)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/video-flavio-bolsonaro-desembarcando-sp/",
+        "https://www.boatos.org/politica/flavio-bolsonaro-acabou-de-chegar-no-aeroporto-de-sao-paulo-em-dezembro-de-2026.html",
+        "https://www.instagram.com/reel/DRurnsikbRX/"
+      ],
+      "primeiraVezVisto": "2026-12-22T18:05:00-03:00",
+      "ultimaRevisao": "2026-12-22T18:19:00-03:00",
+      "status": "publicada",
+      "slug": "video-flavio-bolsonaro-chegando-sao-paulo-e-de-dezembro-de-2025"
+    },
+    {
+      "id": "posts-reuters-bloomberg-trump-operacao-brasil-maduro",
+      "rotina": "checagem",
+      "tema": "Posts dizem que Reuters e Bloomberg noticiaram que Trump avalia operação no Brasil após revelações de Maduro (Aos Fatos: as agências não publicaram isso)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.aosfatos.org/noticias/reuters-bloomberg-trump-operacao-brasil/"
+      ],
+      "falta": "segunda checagem independente aberta ou acesso às páginas da Reuters e da Bloomberg (reuters.com e bloomberg.com não abriram)",
+      "primeiraVezVisto": "2026-12-22T18:05:00-03:00",
+      "ultimaRevisao": "2026-12-22T18:19:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "videos-janja-casa-praia-11-milhoes",
+      "rotina": "checagem",
+      "tema": "Vídeos dizem que Janja comprou casa de praia de R$ 11 milhões (Boatos.org: falso; imagens da casa seriam de um escritório de arquitetura)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.boatos.org/politica/janja-comprou-uma-casa-de-praia-de-r-11-milhoes.html"
+      ],
+      "falta": "segunda checagem independente ou origem das imagens da casa em fonte aberta",
+      "primeiraVezVisto": "2026-12-22T18:05:00-03:00",
+      "ultimaRevisao": "2026-12-22T18:19:00-03:00",
       "status": "aberta"
     }
   ]
