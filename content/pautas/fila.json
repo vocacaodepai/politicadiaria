@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T08:50:00-03:00",
+  "atualizadoEm": "2026-12-22T09:24:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -3324,6 +3324,46 @@
       "falta": "segunda checagem independente ou o post original aberto; só o Aos Fatos tem a apuração",
       "primeiraVezVisto": "2026-12-22T08:50:00-03:00",
       "ultimaRevisao": "2026-12-22T08:50:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "camara-adia-lei-geral-ia-fevereiro-motta",
+      "rotina": "noticias",
+      "tema": "Motta adia para fevereiro de 2027 a votação do PL 2338/23 (marco legal da inteligência artificial); misoginia, maioridade penal e Simples também ficam para 2027",
+      "motivo": "aguardando-fato",
+      "fontesAbertas": [
+        "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro",
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro"
+      ],
+      "primeiraVezVisto": "2026-12-22T09:20:00-03:00",
+      "ultimaRevisao": "2026-12-22T09:24:00-03:00",
+      "status": "publicada",
+      "slug": "camara-adia-lei-geral-ia-fevereiro-motta-recesso"
+    },
+    {
+      "id": "motta-inquerito-master-mendonca-nota-21-dezembro",
+      "rotina": "noticias",
+      "tema": "Mendonça autoriza inquérito sobre relações de Hugo Motta com Daniel Vorcaro; Motta diz em nota que o inquérito comprovará sua conduta",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta"
+      ],
+      "falta": "inquérito tramita sob sigilo e o STF não o oficializou; segunda fonte independente ou decisão confirmada",
+      "primeiraVezVisto": "2026-12-22T09:20:00-03:00",
+      "ultimaRevisao": "2026-12-22T09:24:00-03:00",
+      "status": "aberta"
+    },
+    {
+      "id": "davi-oficio-366-carne-ue-reciprocidade",
+      "rotina": "noticias",
+      "tema": "Davi Alcolumbre envia à Casa Civil o Ofício 366/2026, de 12 senadores, pedindo contramedidas à restrição da UE à carne, aves e mel do Brasil",
+      "motivo": "sem-angulo",
+      "fontesAbertas": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/21/carne-brasileira-davi-envia-ao-governo-pedido-de-resposta-a-restricoes-da-ue"
+      ],
+      "falta": "resposta do Planalto ou do Itamaraty; hoje só há a Agência Senado",
+      "primeiraVezVisto": "2026-12-22T09:20:00-03:00",
+      "ultimaRevisao": "2026-12-22T09:24:00-03:00",
       "status": "aberta"
     }
   ]
