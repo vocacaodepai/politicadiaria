@@ -1,0 +1,17 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-22T18:05:00-03:00",
+  "fim": "2026-12-22T18:19:00-03:00",
+  "branch": "claude/pd-checagem-20261222-1900",
+  "publicou": ["video-flavio-bolsonaro-chegando-sao-paulo-e-de-dezembro-de-2025"],
+  "descartou": [
+    { "tema": "Posts sobre Reuters e Bloomberg e operação dos EUA no Brasil", "motivo": "fonte-unica", "pauta": "posts-reuters-bloomberg-trump-operacao-brasil-maduro" },
+    { "tema": "Vídeos sobre casa de praia de R$ 11 milhões atribuída a Janja", "motivo": "fonte-unica", "pauta": "videos-janja-casa-praia-11-milhoes" }
+  ],
+  "bloqueios": [
+    { "host": "www.reuters.com", "erro": "outro", "detalhe": "página não abriu na ferramenta" },
+    { "host": "www.bloomberg.com", "erro": "http-403" },
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "página não abriu na ferramenta" }
+  ],
+  "pr": null
+}
