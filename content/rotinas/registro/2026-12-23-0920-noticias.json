@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-23T09:20:00-03:00",
+  "fim": "2026-12-23T09:24:00-03:00",
+  "branch": "claude/pd-noticias-20261223-0922",
+  "publicou": [
+    "moraes-reduz-pena-mais-50-condenados-dosimetria-220",
+    "motta-diz-inquerito-master-comprovara-conduta-stf-mendonca"
+  ],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
