@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-24T09:23:10-03:00",
+  "fim": "2026-12-24T09:25:00-03:00",
+  "branch": "claude/pd-noticias-20261224-0923",
+  "publicou": [
+    "lula-decreto-licenca-paternidade-salario-paternidade-2027",
+    "indulto-natalino-2026-decreto-13218-mulheres-deficiencia"
+  ],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
