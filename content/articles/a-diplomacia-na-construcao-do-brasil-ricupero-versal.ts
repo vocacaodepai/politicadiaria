@@ -49,7 +49,7 @@ export const article: Article = {
       "O mesmo texto aponta pressupostos sobre o lugar do Itamaraty que ficam sem exame",
       "É um volume extenso e denso, com cerca de 780 páginas, pouco indicado para consulta apressada",
     ],
-    price: "Edição digital (Kindle) a R$ 12,90, verificado em 15/12/2026; a Livraria da Travessa marcava o título impresso como indisponível em 01/12/2026",
+    price: "Edição digital (Kindle) a R$ 44,90, verificado em 26/12/2026; a Livraria da Travessa marcava o título impresso como indisponível em 01/12/2026",
     bestFor: "Quem estuda relações internacionais, prepara concurso para a diplomacia ou quer entender a política externa em perspectiva longa.",
     url: "https://www.amazon.com.br/dp/B08WHKYP5T?tag=politicadiaria-20",
     affiliate: true,
@@ -57,7 +57,7 @@ export const article: Article = {
     productImage: {
       url: "https://covers.openlibrary.org/b/id/13157694-L.jpg",
       alt: "Capa do livro A diplomacia na construção do Brasil, de Rubens Ricupero, edição Versal 2017",
-      asin: "8589309800",
+      asin: "B08WHKYP5T",
       width: 354,
       height: 500,
       source: "openlibrary",
