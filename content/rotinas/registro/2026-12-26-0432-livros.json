@@ -1,0 +1,15 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-26T04:32:00-03:00",
+  "fim": "2026-12-26T04:32:30-03:00",
+  "branch": "claude/pd-livros-20261226-registro",
+  "publicou": [],
+  "descartou": [
+    { "tema": "Origens do Totalitarismo, de Hannah Arendt (Companhia das Letras)", "motivo": "fonte-bloqueada" }
+  ],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "captcha", "detalhe": "pagina de bloqueio para acesso automatizado; sem foto do livro" },
+    { "host": "covers.openlibrary.org", "erro": "outro", "detalhe": "imagem do ISBN e folha de rosto, nao a capa" }
+  ],
+  "pr": null
+}
