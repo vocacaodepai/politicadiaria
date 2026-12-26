@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-26T09:20:20-03:00",
+  "fim": "2026-12-26T09:30:00-03:00",
+  "branch": "claude/pd-noticias-20261226-0920",
+  "publicou": [
+    "dino-destaque-referendo-acordo-reforma-tributaria-plenario-fisico",
+    "gilmar-zanin-votam-limitar-decisoes-individuais-stf-fux-diverge"
+  ],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
