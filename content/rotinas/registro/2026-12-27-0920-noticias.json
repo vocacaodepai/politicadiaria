@@ -1,0 +1,13 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-27T09:20:22-03:00",
+  "fim": "2026-12-27T09:23:30-03:00",
+  "branch": "claude/pd-noticias-20261227-0920",
+  "publicou": [
+    "lula-anuncia-kassab-cidades-fatima-bezerra-mulheres-20-nomes",
+    "congresso-promulga-decreto-sustar-resolucao-258-conanda-aborto-legal"
+  ],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
