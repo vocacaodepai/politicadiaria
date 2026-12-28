@@ -1,0 +1,16 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-28T18:00:00-03:00",
+  "fim": "2026-12-28T18:22:00-03:00",
+  "branch": "claude/pd-checagem-20261228-1825",
+  "publicou": ["janja-nao-comprou-casa-luxo-beira-mar-video-e-montagem"],
+  "descartou": [
+    { "tema": "Conta gov.br no passaporte e controle de férias", "motivo": "fonte-unica", "pauta": "passaporte-govbr-controle-ferias-populacao" }
+  ],
+  "bloqueios": [
+    { "host": "www.estadao.com.br", "erro": "outro", "detalhe": "Estadão Verifica não abriu na ferramenta" },
+    { "host": "g1.globo.com", "erro": "outro", "detalhe": "Fato ou Fake não abriu na ferramenta" },
+    { "host": "noticias.uol.com.br", "erro": "outro", "detalhe": "UOL Confere não abriu na ferramenta" }
+  ],
+  "pr": null
+}
