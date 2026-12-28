@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T09:30:00-03:00",
+  "atualizadoEm": "2026-12-28T18:21:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -3404,8 +3404,9 @@
       ],
       "falta": "segunda checagem independente ou origem das imagens da casa em fonte aberta",
       "primeiraVezVisto": "2026-12-22T18:05:00-03:00",
-      "ultimaRevisao": "2026-12-22T18:19:00-03:00",
-      "status": "aberta"
+      "ultimaRevisao": "2026-12-28T18:21:00-03:00",
+      "status": "publicada",
+      "slug": "janja-nao-comprou-casa-luxo-beira-mar-video-e-montagem"
     },
     {
       "id": "lula-pobre-nao-tem-onde-dormir-que-durma-na-rua",
@@ -3420,6 +3421,19 @@
       "ultimaRevisao": "2026-12-25T18:17:00-03:00",
       "status": "publicada",
       "slug": "lula-nao-disse-pobre-sem-onde-dormir-que-durma-na-rua"
+    },
+    {
+      "id": "passaporte-govbr-controle-ferias-populacao",
+      "rotina": "checagem",
+      "tema": "Vídeo diz que exigir conta gov.br no passaporte serviria para controlar as férias da população (Estadão Verifica via Terra; PF e Ministério da Gestão negam)",
+      "motivo": "fonte-unica",
+      "fontesAbertas": [
+        "https://www.terra.com.br/noticias/brasil/politica/e-falso-que-solicitacao-de-passaporte-pelo-govbr-permitira-controle-de-ferias-da-populacao,8039184ff56c0fc01ed897209888bb51emd6i5kp.html"
+      ],
+      "falta": "nota própria da PF ou do Ministério da Gestão, ou segunda checagem independente; o título da checagem diz falso e o texto conclui enganoso",
+      "primeiraVezVisto": "2026-12-28T18:00:00-03:00",
+      "ultimaRevisao": "2026-12-28T18:21:00-03:00",
+      "status": "aberta"
     }
   ]
 }
