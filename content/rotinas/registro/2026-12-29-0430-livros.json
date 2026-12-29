@@ -1,0 +1,15 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-29T04:30:00-03:00",
+  "fim": "2026-12-29T04:33:00-03:00",
+  "branch": "claude/pd-livros-20261229-registro",
+  "publicou": [],
+  "descartou": [
+    { "tema": "Ordem e decadência política, de Francis Fukuyama (Rocco)", "motivo": "fonte-bloqueada", "pauta": "livro-ordem-e-decadencia-politica-fukuyama" }
+  ],
+  "bloqueios": [
+    { "host": "www.amazon.com.br", "erro": "http-5xx", "detalhe": "503 para acesso automatizado; sem foto do livro e sem navegador disponível" },
+    { "host": "covers.openlibrary.org", "erro": "outro", "detalhe": "imagem de 1 pixel para o ISBN, sem capa" }
+  ],
+  "pr": null
+}
