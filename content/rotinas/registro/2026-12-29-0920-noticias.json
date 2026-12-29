@@ -1,0 +1,12 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-29T09:20:21-03:00",
+  "fim": "2026-12-29T09:24:30-03:00",
+  "branch": "claude/pd-noticias-20261229-0920",
+  "publicou": ["lula-carta-conselho-seguranca-onu-cuba"],
+  "descartou": [
+    { "tema": "Disputa pelas presidências da Câmara e do Senado em 1º de fevereiro de 2027", "motivo": "ja-publicado" }
+  ],
+  "bloqueios": [{ "host": "www.bnews.com.br", "erro": "http-403" }],
+  "pr": null
+}
