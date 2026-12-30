@@ -4,8 +4,8 @@ export const article: Article = {
   slug: "choque-de-civilizacoes-huntington-objetiva",
   title: "O Choque de Civilizações: resenha e nota do livro de Huntington",
   seoTitle: "O Choque de Civilizações, de Huntington: resenha e nota",
-  excerpt: "Análise editorial de O Choque de Civilizações, de Samuel Huntington: a tese sobre cultura e conflito, a edição da Objetiva, as críticas feitas à obra e a nota.",
-  metaDescription: "Análise editorial de O Choque de Civilizações, de Samuel Huntington: a tese sobre cultura e conflito, a edição da Objetiva, as críticas feitas à obra e a nota.",
+  excerpt: "Análise editorial de O Choque de Civilizações, de Samuel Huntington: a tese sobre cultura e conflito, a edição de bolso, as críticas à obra e a nota.",
+  metaDescription: "Análise editorial de O Choque de Civilizações, de Samuel Huntington: a tese sobre cultura e conflito, a edição de bolso, as críticas à obra e a nota.",
   category: "politica-internacional",
   date: "2026-10-21",
   readTime: 8,
@@ -22,7 +22,7 @@ export const article: Article = {
   author: "Equipe Política Diária",
   keyPoints: [
     "O livro sustenta que, no mundo pós-Guerra Fria, a principal fonte de conflito é cultural e civilizacional, e não ideológica ou econômica, tese que o autor desenvolveu a partir de um artigo de 1993 na revista Foreign Affairs.",
-    "A edição brasileira da Objetiva tem 456 páginas segundo a ficha da própria editora, com tradução de M.H.C. Côrtes, e hoje aparece mais em sebos e livrarias de usados do que em lançamentos.",
+    "A edição indicada é a de bolso da Ponto de Leitura, ISBN 9788539000746. A primeira edição brasileira saiu pela Objetiva, com tradução de M.H.C. Côrtes.",
     "A nota 7,2 premia a clareza do argumento e o alcance do debate que provocou, e desconta o rigor: críticos apontam categorias arbitrárias, ênfase excessiva em cultura e fatos recentes que contrariam a previsão.",
   ],
   sources: [
@@ -34,9 +34,7 @@ export const article: Article = {
   review: {
     tool: "O Choque de Civilizações e a Recomposição da Ordem Mundial",
     bookAuthor: "Samuel P. Huntington",
-    publisher: "Objetiva",
-    year: 1997,
-    pages: 456,
+    publisher: "Ponto de Leitura",
     score: 7.2,
     criteria: [
       { label: "Clareza", score: 8.0 },
@@ -53,25 +51,25 @@ export const article: Article = {
     cons: [
       "As categorias de civilização são contestadas como arbitrárias e pouco sensíveis às divisões internas de cada bloco",
       "A ênfase na cultura como fator principal de conflito é criticada por subestimar interesses econômicos e disputas dentro da mesma civilização",
-      "Livro longo, de 456 páginas na edição da Objetiva, escrito nos anos 1990, com exemplos que o leitor precisa atualizar sozinho",
+      "Livro longo, escrito nos anos 1990, com exemplos que o leitor precisa atualizar sozinho",
     ],
-    price: "Preço não verificado em 21/10/2026; a edição da Objetiva circula sobretudo em usados, confira o valor na Amazon antes de comprar",
+    price: "R$ 153,99, verificado em 29/12/2026 (varia por loja)",
     bestFor: "Quem estuda ou acompanha relações internacionais e quer conhecer, no texto original, a tese que mais marcou o debate sobre cultura e conflito depois da Guerra Fria.",
-    url: "https://www.amazon.com.br/dp/8573021306?tag=politicadiaria-20",
+    url: "https://www.amazon.com.br/dp/8539000741?tag=politicadiaria-20",
     affiliate: true,
     ctaLabel: "Ver O Choque de Civilizações na Amazon",
     productImage: {
-      url: "https://m.media-amazon.com/images/I/51d4IAimCUL._SL1000_.jpg",
-      alt: "Capa do livro O Choque de Civilizações e a Recomposição da Ordem Mundial, de Samuel P. Huntington, edição Objetiva 1997",
-      asin: "8573021306",
-      width: 1000,
-      height: 1000,
+      url: "https://m.media-amazon.com/images/I/51OI0h4ZMJL._SL1500_.jpg",
+      alt: "Capa do livro O Choque de Civilizações e a Recomposição da Ordem Mundial, de Samuel P. Huntington, edição de bolso Ponto de Leitura",
+      asin: "8539000741",
+      width: 353,
+      height: 500,
       source: "amazon",
-      verifiedAt: "2026-10-25",
+      verifiedAt: "2026-12-30",
     },
   },
   content: `
-    <p>Poucas obras de política internacional escritas nos anos 1990 continuam sendo citadas com tanta frequência quanto <em>O Choque de Civilizações</em>. O livro do cientista político americano Samuel Huntington propõe que, encerrada a Guerra Fria, o mundo passaria a se dividir menos por ideologia e mais por cultura e religião. Esta é uma análise editorial da obra, feita a partir da ficha da edição brasileira, do catálogo da editora e de fontes públicas citadas no texto.</p>
+    <p>Poucas obras de política internacional escritas nos anos 1990 continuam sendo citadas com tanta frequência quanto <em>O Choque de Civilizações</em>. O livro do cientista político americano Samuel Huntington propõe que, encerrada a Guerra Fria, o mundo passaria a se dividir menos por ideologia e mais por cultura e religião. Esta é uma análise editorial da obra, feita a partir do catálogo da Objetiva e de fontes públicas citadas no texto.</p>
 
     <h2>Veredito da redação</h2>
     <p>É um livro que vale conhecer pelo que provocou, mesmo para quem discorda dele. O ponto forte é a ideia central, simples de enunciar e capaz de organizar um debate inteiro. O ponto fraco é o método: a divisão do mundo em civilizações é contestada por muitos especialistas, e alguns conflitos recentes ocorreram dentro de uma mesma civilização, e não entre elas.</p>
@@ -92,7 +90,7 @@ export const article: Article = {
     <p>Entre as obras anteriores ao <em>Choque</em>, o mesmo verbete cita <em>O Soldado e o Estado</em> (1957), <em>A Ordem Política nas Sociedades em Mudança</em> (1968) e <em>A Terceira Onda</em> (1991). A trajetória explica o tom do livro: o de um acadêmico de relações internacionais com experiência em assessoria de governo e interesse em ordem política, estabilidade e instituições.</p>
 
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/8573021306?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver O Choque de Civilizações na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/8539000741?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver O Choque de Civilizações na Amazon ↗</a>
     </div>
 
     <h2>O que o livro faz bem</h2>
@@ -111,7 +109,7 @@ export const article: Article = {
     <p>Não serve a quem procura um manual de previsão ou uma análise atual de países específicos: o texto é dos anos 1990 e usa dados da época. Também não é a melhor porta de entrada para quem nunca leu nada de relações internacionais, porque assume algum repertório sobre Guerra Fria, Oriente Médio e Ásia.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição indicada é a da Objetiva, com tradução de M.H.C. Côrtes e ISBN-10 8573021306, descrita pela editora como um ensaio de 456 páginas. A edição aparece como primeira edição, de 1997, em ficha de livraria, e há uma quinta edição de 2001 registrada com outro ISBN, o 9788570112293, também de 456 páginas, segundo a <a href="https://www.travessa.com.br/o-choque-de-civilizacoes-e-a-recomposicao-da-ordem-mundial-5-ed-2001/artigo/e64fa925-971d-452b-bf24-7441266d0b80" rel="noopener noreferrer nofollow" target="_blank">Travessa</a>. O preço não foi verificado em 21/10/2026 e a disponibilidade varia. A compra pelo link do site gera comissão, sem custo extra para o leitor.</p>
+    <p>A edição indicada é a de bolso da Ponto de Leitura, ISBN-10 8539000741. A edição da Objetiva, com tradução de M.H.C. Côrtes e ISBN-10 8573021306, é descrita pela editora como um ensaio de 456 páginas. Ela aparece como primeira edição, de 1997, em ficha de livraria, e há uma quinta edição de 2001 registrada com outro ISBN, o 9788570112293, também de 456 páginas, segundo a <a href="https://www.travessa.com.br/o-choque-de-civilizacoes-e-a-recomposicao-da-ordem-mundial-5-ed-2001/artigo/e64fa925-971d-452b-bf24-7441266d0b80" rel="noopener noreferrer nofollow" target="_blank">Travessa</a>. O preço da edição de bolso consultado na Amazon Brasil em 29/12/2026 foi de R$ 153,99, e varia por loja. A compra pelo link do site gera comissão, sem custo extra para o leitor.</p>
 
     <h2>Livros para ler depois</h2>
     <p>Depois do <em>Choque</em>, o caminho natural é ler os dois lados do debate. De um lado, Fukuyama e a resenha de <a href="/artigos/fukuyama-o-fim-da-historia-rocco">O Fim da História</a>. De outro, as análises de Kissinger e Marshall já citadas. Todas as análises do site estão na <a href="/reviews">lista de resenhas</a>.</p>
@@ -131,7 +129,7 @@ export const article: Article = {
     },
     {
       question: "Quantas páginas tem a edição brasileira?",
-      answer: "A ficha da Objetiva descreve um ensaio de 456 páginas, com tradução de M.H.C. Côrtes. A quinta edição, de 2001, registrada em livraria com outro ISBN, também aparece com 456 páginas. Confira a ficha do exemplar antes de comprar usado.",
+      answer: "Depende da edição. A ficha da Objetiva descreve um ensaio de 456 páginas, com tradução de M.H.C. Côrtes. A de bolso da Ponto de Leitura, indicada aqui, tem formato menor e paginação diferente. Confira a ficha do exemplar antes de comprar.",
     },
     {
       question: "Quais são as principais críticas ao livro?",
