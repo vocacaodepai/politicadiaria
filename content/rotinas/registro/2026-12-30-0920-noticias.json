@@ -1,0 +1,16 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-30T09:20:19-03:00",
+  "fim": "2026-12-30T09:35:00-03:00",
+  "branch": "claude/pd-noticias-20261230-0920",
+  "publicou": [
+    "desemprego-novembro-2026-5-por-cento-pnad",
+    "lei-15601-contrato-primeiro-emprego-jovens-18-29"
+  ],
+  "descartou": [],
+  "bloqueios": [
+    { "host": "agenciadenoticias.ibge.gov.br", "erro": "http-403" },
+    { "host": "www.in.gov.br", "erro": "http-403" }
+  ],
+  "pr": null
+}
