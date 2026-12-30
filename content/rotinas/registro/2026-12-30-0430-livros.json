@@ -1,0 +1,14 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-30T04:30:00-03:00",
+  "fim": "2026-12-30T04:33:00-03:00",
+  "branch": "claude/pd-livros-20261230-troca",
+  "publicou": [
+    "o-abolicionismo-joaquim-nabuco-best-seller",
+    "choque-de-civilizacoes-huntington-objetiva",
+    "livro-negro-comunismo-courtois-bertrand-brasil"
+  ],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
