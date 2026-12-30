@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T04:33:00-03:00",
+  "atualizadoEm": "2026-12-30T04:35:00-03:00",
   "pautas": [
     {
       "id": "camara-aprova-mpv-1393-desenrola-3-plenario-15-dezembro",
@@ -2904,15 +2904,15 @@
     {
       "id": "congresso-cota-camara-arquivo-sem-passagens-sigepa",
       "rotina": "congresso",
-      "tema": "Arquivos anuais da cota da Câmara sem as passagens SIGEPA (2026 e parte de 2025); dados do Congresso não atualizados",
+      "tema": "Arquivos anuais da cota da Câmara incompletos, com totais negativos; dados do Congresso não atualizados",
       "motivo": "numeros-divergentes",
-      "falta": "Ano-2026.csv.zip voltar a trazer as passagens SIGEPA e Ano-2025.csv.zip voltar a trazer as de agosto a dezembro",
+      "falta": "arquivos Ano-AAAA.csv.zip da Câmara voltarem com todas as categorias de despesa (em 30/12 a soma da cota ficou negativa)",
       "fontesAbertas": [
         "https://dadosabertos.camara.leg.br/api/v2/deputados/104552/despesas?ano=2025&mes=9",
         "https://dadosabertos.camara.leg.br/api/v2/deputados/104552/despesas?ano=2026&mes=3"
       ],
       "primeiraVezVisto": "2026-12-10T04:29:09-03:00",
-      "ultimaRevisao": "2026-12-16T04:35:00-03:00",
+      "ultimaRevisao": "2026-12-30T04:35:00-03:00",
       "status": "aberta"
     },
     {

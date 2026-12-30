@@ -1,0 +1,18 @@
+{
+  "rotina": "congresso",
+  "inicio": "2026-12-30T03:50:06-03:00",
+  "fim": "2026-12-30T04:36:00-03:00",
+  "branch": "claude/pd-congresso-20261230-0350",
+  "publicou": ["alcolumbre-convoca-sessao-solene-congresso-nacional"],
+  "descartou": [
+    {
+      "tema": "Atualização dos dados do Congresso com gastos da cota da Câmara negativos",
+      "motivo": "numeros-divergentes",
+      "pauta": "congresso-cota-camara-arquivo-sem-passagens-sigepa"
+    }
+  ],
+  "bloqueios": [
+    { "host": "www.camara.leg.br", "erro": "outro", "detalhe": "CSV da cota veio incompleto, com totais negativos; dados não mesclados" }
+  ],
+  "pr": null
+}
