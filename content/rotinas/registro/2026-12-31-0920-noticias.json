@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2026-12-31T09:20:22-03:00",
+  "fim": "2026-12-31T09:30:00-03:00",
+  "branch": "claude/pd-noticias-20261231-0920",
+  "publicou": ["gasolina-pis-cofins-volta-janeiro-2027", "lei-streaming-sancionada-vetos-cota-condecine"],
+  "descartou": [],
+  "bloqueios": [{ "host": "www.moneytimes.com.br", "erro": "http-403" }],
+  "pr": null
+}
