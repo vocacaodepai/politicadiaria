@@ -1,0 +1,10 @@
+{
+  "rotina": "livros",
+  "inicio": "2026-12-31T04:30:00-03:00",
+  "fim": "2026-12-31T04:32:00-03:00",
+  "branch": "claude/pd-livros-20261231-0430",
+  "publicou": ["os-donos-do-poder-faoro-resenha", "o-opio-dos-intelectuais-raymond-aron-tres-estrelas"],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}
