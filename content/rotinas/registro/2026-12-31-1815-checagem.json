@@ -1,0 +1,10 @@
+{
+  "rotina": "checagem",
+  "inicio": "2026-12-31T18:15:00-03:00",
+  "fim": "2026-12-31T18:20:00-03:00",
+  "branch": "claude/pd-checagem-20261231-1815",
+  "publicou": ["exercito-do-lula-nao-convocado-lutar-em-cuba"],
+  "descartou": [],
+  "bloqueios": [{ "host": "g1.globo.com", "erro": "outro", "detalhe": "WebFetch não abre o domínio" }],
+  "pr": null
+}
