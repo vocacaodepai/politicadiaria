@@ -4,8 +4,8 @@ export const article: Article = {
   slug: "os-intelectuais-e-a-sociedade-sowell-e-realizacoes",
   title: "O que Sowell ensina sobre intelectuais e poder",
   seoTitle: "O que Sowell ensina sobre intelectuais e poder",
-  excerpt: "Análise editorial de Os Intelectuais e a Sociedade, de Thomas Sowell: a tese sobre quem forma a opinião pública, a edição da É Realizações, as críticas à obra e a nota.",
-  metaDescription: "Análise editorial de Os Intelectuais e a Sociedade, de Thomas Sowell: a tese sobre quem forma a opinião pública, a edição da É Realizações, as críticas e a nota.",
+  excerpt: "Análise editorial de Os Intelectuais e a Sociedade, de Thomas Sowell: a tese sobre quem forma a opinião pública, a edição da Avis Rara, as críticas à obra e a nota.",
+  metaDescription: "Análise editorial de Os Intelectuais e a Sociedade, de Thomas Sowell: a tese sobre quem forma a opinião pública, a edição da Avis Rara, as críticas e a nota.",
   category: "ideias-politicas",
   date: "2026-10-18",
   readTime: 9,
@@ -15,20 +15,20 @@ export const article: Article = {
   author: "Equipe Política Diária",
   keyPoints: [
     "Os Intelectuais e a Sociedade, do economista Thomas Sowell, examina o papel de quem trabalha com ideias e argumenta que essa influência raramente vem acompanhada de responsabilidade pelos resultados.",
-    "A edição brasileira é da É Realizações, de outubro de 2011, com 510 páginas e ISBN-13 9788580330182, segundo a ficha da Open Library; a edição original americana é de 2010.",
+    "A edição indicada é a da Avis Rara, de 2025, com 576 páginas e tradução de Fábio Alberti; a edição original americana é de 2010.",
     "A nota 7,5 premia a clareza e a leitura envolvente e desconta o rigor: o livro generaliza sobre uma categoria muito ampla e é criticado por escolher os exemplos que sustentam a tese.",
   ],
   sources: [
-    { label: "Open Library: Os Intelectuais e a Sociedade (É Realizações, ISBN 9788580330182)", url: "https://openlibrary.org/isbn/9788580330182" },
+    { label: "Livraria da Travessa: Intelectuais e a sociedade, Avis Rara (ficha da edição)", url: "https://www.travessa.com.br/intelectuais-e-a-sociedade-o-impacto-desastroso-de-ideias-descoladas-do-mundo-real/artigo/d03df61e-adba-42e7-86ac-8506c844a8fc" },
     { label: "Wikipedia: Intellectuals and Society", url: "https://en.wikipedia.org/wiki/Intellectuals_and_Society" },
     { label: "Wikipedia: Thomas Sowell", url: "https://en.wikipedia.org/wiki/Thomas_Sowell" },
   ],
   review: {
-    tool: "Os Intelectuais e a Sociedade",
+    tool: "Intelectuais e a Sociedade",
     bookAuthor: "Thomas Sowell",
-    publisher: "É Realizações",
-    year: 2011,
-    pages: 510,
+    publisher: "Avis Rara",
+    year: 2025,
+    pages: 576,
     score: 7.5,
     criteria: [
       { label: "Clareza", score: 8.5 },
@@ -47,19 +47,19 @@ export const article: Article = {
       "Há quem veja seleção de exemplos favoráveis à tese e pouca atenção a casos que a contrariam; a própria obra reconhece que os padrões atravessam correntes, mas as críticas mais duras recaem sobre a esquerda",
       "Ensaio longo para o ritmo do argumento: o leitor encontra o mesmo raciocínio aplicado a muitos temas, com repetição",
     ],
-    price: "Preço não verificado: a Amazon Brasil não abriu para conferência em 18/10/2026; confira o valor na página da edição",
+    price: "R$ 85,20, verificado em 01/01/2027",
     bestFor: "Quem quer um argumento articulado sobre o papel de professores, jornalistas e formadores de opinião, para discutir com os próprios critérios, concordando ou não.",
-    url: "https://www.amazon.com.br/s?k=9788580330182&tag=politicadiaria-20",
+    url: "https://www.amazon.com.br/dp/6559578380?tag=politicadiaria-20",
     affiliate: true,
-    ctaLabel: "Ver Os Intelectuais e a Sociedade na Amazon",
+    ctaLabel: "Ver Intelectuais e a Sociedade na Amazon",
     productImage: {
-      url: "https://m.media-amazon.com/images/I/91QUZPiTklL._SL1500_.jpg",
-      alt: "Capa do livro Os Intelectuais e a Sociedade, de Thomas Sowell, edição É Realizações 2011",
-      asin: "8580330181",
-      width: 1018,
-      height: 1500,
+      url: "https://m.media-amazon.com/images/I/51Vl-S-JQKL._SL500_.jpg",
+      alt: "Capa do livro Intelectuais e a Sociedade, de Thomas Sowell, edição Avis Rara 2025",
+      asin: "6559578380",
+      width: 344,
+      height: 500,
       source: "amazon",
-      verifiedAt: "2026-10-25",
+      verifiedAt: "2027-01-01",
     },
   },
   content: `
@@ -84,7 +84,7 @@ export const article: Article = {
     <p><strong>Estilo direto.</strong> Sowell escreve para o leitor geral. Define os termos, evita a linguagem acadêmica e apresenta cada ponto com exemplos. A leitura é fluida mesmo nos trechos que lidam com economia, direito e história. Quem tem receio de livros de teoria política encontra aqui uma porta de entrada amigável, ao lado de títulos como <a href="/artigos/como-ser-um-conservador-scruton-record">Como Ser um Conservador</a>, de Scruton.</p>
 
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/s?k=9788580330182&amp;tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver Os Intelectuais e a Sociedade na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/6559578380?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver Intelectuais e a Sociedade na Amazon ↗</a>
     </div>
 
     <p><strong>Repertório de casos.</strong> O livro percorre episódios de diferentes países e décadas, o que dá ao leitor material para comparar. Mesmo quem discorda da leitura de um caso específico sai com exemplos para pesquisar por conta própria, e isso é um mérito de um ensaio que quer provocar o debate.</p>
@@ -94,14 +94,14 @@ export const article: Article = {
     <p>A segunda crítica é de método. Uma objeção possível é que os exemplos tendem a confirmar a tese, com poucos casos em que intelectuais acertaram contra a corrente ou em que a pressão do público e do mercado também gerou erros. A <a href="https://en.wikipedia.org/wiki/Intellectuals_and_Society" rel="noopener noreferrer nofollow" target="_blank">ficha da obra</a> registra duas leituras opostas: uma resenha favorável do filósofo libertário David Gordon, de 2010, e uma resenha negativa de Aidan Byrne, da Universidade de Wolverhampton, publicada em 2012 pela revista da LSE e retirada do ar em 2020, que atacava a visão do livro sobre a herança da escravidão. A existência dos dois textos mostra que a recepção é dividida.</p>
     <p>A terceira ressalva é de equilíbrio. O próprio livro afirma que os padrões descritos atravessam correntes, mas a maior parte dos casos críticos recai sobre a esquerda. Para quem busca uma análise simétrica, vale combinar a leitura com obras que examinem os erros de formadores de opinião de outros campos. A resenha segue a mesma régua para todos: descreve a posição do autor sem carimbar pessoas.</p>
     <p>Há ainda uma questão de leitura prática. O teste que o autor propõe, olhar os resultados e não as intenções, é simples de enunciar e difícil de aplicar: resultados dependem de prazos, de métricas e de comparações com o que teria acontecido sem a política em questão. O leitor atento percebe que o critério ajuda a fazer perguntas melhores, mas não resolve sozinho as discordâncias sobre o que conta como sucesso ou fracasso de uma ideia.</p>
-    <p>Por fim, o livro é longo. A edição brasileira tem 510 páginas, e o raciocínio central cabe em poucas. Leitores que preferem um argumento mais enxuto podem achar a repetição cansativa.</p>
+    <p>Por fim, o livro é longo. A edição da Avis Rara tem 576 páginas, e o raciocínio central cabe em poucas. Leitores que preferem um argumento mais enxuto podem achar a repetição cansativa.</p>
 
     <h2>A quem serve e a quem não serve</h2>
     <p>O livro serve a estudantes de ciências humanas, jornalistas, professores e eleitores que queiram um critério para avaliar o que leem. É também uma boa leitura para quem acompanha o <a href="/noticias">noticiário político</a> e a cobertura de boatos em <a href="/checagem">checagem</a>, porque ensina a perguntar quem se beneficia, quem responde e que evidência sustenta cada afirmação.</p>
     <p>Não serve a quem procura uma pesquisa empírica sobre intelectuais, nem a quem espera uma análise do Brasil: o foco é a experiência americana e britânica. Para o lado brasileiro, o leitor pode combinar o livro com <a href="/artigos/pare-de-acreditar-no-governo-garschagen-record">Pare de Acreditar no Governo</a>, de Bruno Garschagen.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição indicada é a da É Realizações, publicada em 4 de outubro de 2011, com 510 páginas e ISBN-13 978-85-8033-018-2 (ISBN-10 8580330181), conforme a <a href="https://openlibrary.org/isbn/9788580330182" rel="noopener noreferrer nofollow" target="_blank">ficha da Open Library</a>. O nome do tradutor não consta na ficha consultada e não foi verificado. A página da Amazon Brasil não abriu para conferência em 18/10/2026, por isso o botão usa a busca por ISBN-13 e o preço não foi verificado; confira o valor atual na loja. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição indicada é a da Avis Rara, de 2025, com o título <em>Intelectuais e a Sociedade: o impacto desastroso de ideias descoladas do mundo real</em>, 576 páginas, tradução de Fábio Alberti e ISBN 978-65-5957-838-2, conforme a <a href="https://www.travessa.com.br/intelectuais-e-a-sociedade-o-impacto-desastroso-de-ideias-descoladas-do-mundo-real/artigo/d03df61e-adba-42e7-86ac-8506c844a8fc" rel="noopener noreferrer nofollow" target="_blank">ficha da Livraria da Travessa</a>. Em 01/01/2027, a Amazon Brasil listava o livro por R$ 85,20. Preços mudam; confira o valor atual na loja. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h2>Livros para ler depois</h2>
     <p>Quem quiser entender a tradição de que o livro se aproxima pode ler <a href="/artigos/a-democracia-na-america-tocqueville-edipro">A Democracia na América</a>, de Tocqueville, e <a href="/artigos/mises-as-seis-licoes-lvm">As Seis Lições</a>, de Mises. Para ver outro modo de discutir o papel das ideias na política, há <a href="/artigos/fukuyama-o-fim-da-historia-rocco">O Fim da História</a>, de Fukuyama. Todas as análises estão na <a href="/reviews">lista de resenhas</a>.</p>
@@ -125,7 +125,7 @@ export const article: Article = {
     },
     {
       question: "Qual a melhor edição de Os Intelectuais e a Sociedade no Brasil?",
-      answer: "A edição disponível em português é a da É Realizações, de 2011, com 510 páginas e ISBN 9788580330182, segundo a Open Library. Confira na loja se há reimpressão mais recente e o preço atual, que não foi verificado nesta análise.",
+      answer: "Esta análise indica a da Avis Rara, de 2025, publicada como Intelectuais e a Sociedade, com 576 páginas, tradução de Fábio Alberti e ISBN 9786559578382. Em 01/01/2027, o preço na Amazon Brasil era de R$ 85,20. Confira o valor atual antes de comprar.",
     },
     {
       question: "O livro ataca um partido ou um campo político?",

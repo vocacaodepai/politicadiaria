@@ -1,0 +1,14 @@
+{
+  "rotina": "livros",
+  "inicio": "2027-01-01T04:30:00-03:00",
+  "fim": "2027-01-01T04:34:30-03:00",
+  "branch": "claude/pd-livros-20270101-0430",
+  "publicou": [
+    "etica-protestante-espirito-capitalismo-weber",
+    "os-intelectuais-e-a-sociedade-sowell-e-realizacoes",
+    "d-joao-vi-no-brasil-oliveira-lima-topbooks"
+  ],
+  "descartou": [],
+  "bloqueios": [],
+  "pr": null
+}

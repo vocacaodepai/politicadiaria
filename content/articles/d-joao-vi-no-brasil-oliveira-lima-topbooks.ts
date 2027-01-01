@@ -4,8 +4,8 @@ export const article: Article = {
   slug: "d-joao-vi-no-brasil-oliveira-lima-topbooks",
   title: "D. João VI no Brasil, de Oliveira Lima: resenha e nota",
   seoTitle: "D. João VI no Brasil, de Oliveira Lima: resenha e nota",
-  excerpt: "Análise editorial de D. João VI no Brasil, de Oliveira Lima: a corte no Rio de 1808 a 1821, as críticas à obra, a edição da Topbooks e a nota final.",
-  metaDescription: "Análise editorial de D. João VI no Brasil, de Oliveira Lima: a corte no Rio de 1808 a 1821, as críticas à obra, a edição da Topbooks e a nota final.",
+  excerpt: "Análise editorial de D. João VI no Brasil, de Oliveira Lima: a corte no Rio de 1808 a 1821, as críticas à obra, a edição da ACD Editores e a nota final.",
+  metaDescription: "Análise editorial de D. João VI no Brasil, de Oliveira Lima: a corte no Rio de 1808 a 1821, as críticas à obra, a edição da ACD Editores e a nota final.",
   category: "historia-politica",
   date: "2026-11-04",
   readTime: 7,
@@ -15,20 +15,20 @@ export const article: Article = {
   author: "Equipe Política Diária",
   keyPoints: [
     "D. João VI no Brasil, de Oliveira Lima, é um clássico da historiografia brasileira que acompanha a corte portuguesa no Rio de Janeiro entre 1808 e 1821 e a formação do Estado que desembocaria na Independência.",
-    "As ressalvas recaem sobre o tamanho (792 páginas na edição da Topbooks), a linguagem de um livro de 1908, o foco na elite política e diplomática e a simpatia do autor pela monarquia, que o leitor deve ter em conta.",
+    "As ressalvas recaem sobre o tamanho (758 páginas na edição da ACD Editores), a linguagem de um livro de 1908, o foco na elite política e diplomática e a simpatia do autor pela monarquia, que o leitor deve ter em conta.",
     "A nota 7,6 premia a profundidade, o rigor e a importância histórica e desconta a leitura longa e o estilo de época, que cobram paciência de quem não é da área.",
   ],
   sources: [
     { label: "Academia Brasileira de Letras: Oliveira Lima, biografia", url: "https://www.academia.org.br/academicos/oliveira-lima/biografia" },
     { label: "Wikipedia: Manuel de Oliveira Lima", url: "https://pt.wikipedia.org/wiki/Manuel_de_Oliveira_Lima" },
-    { label: "Open Library: D. João VI no Brasil, edição da Topbooks (ISBN 9788574751238)", url: "https://openlibrary.org/books/OL25891628M/D._Jo%C3%A3o_VI_no_Brasil" },
+    { label: "Livraria Bertrand: D. João VI no Brasil, ACD Editores (ficha da edição)", url: "https://www.bertrand.pt/livro/d-joao-vi-no-brasil-oliveira-lima/1499000" },
   ],
   review: {
     tool: "D. João VI no Brasil: 1808-1821",
     bookAuthor: "Manuel de Oliveira Lima",
-    publisher: "Topbooks",
-    year: 2006,
-    pages: 792,
+    publisher: "ACD Editores",
+    year: 2009,
+    pages: 758,
     score: 7.6,
     criteria: [
       { label: "Clareza", score: 7.0 },
@@ -43,23 +43,23 @@ export const article: Article = {
       "Ajuda a entender como o Estado brasileiro nasceu antes da Independência, tema que explica instituições e conflitos que seguem na pauta",
     ],
     cons: [
-      "São 792 páginas de prosa de 1908, com construções longas que podem cansar o leitor contemporâneo",
+      "São 758 páginas de prosa de 1908, com construções longas que podem cansar o leitor contemporâneo",
       "O foco é a política da corte e a diplomacia, de modo que a vida de escravizados, trabalhadores e camadas populares ocupa menos espaço",
       "O autor tinha convicções monarquistas, citadas por biógrafos, e a obra reflete a visão de um observador da elite do Império",
     ],
-    price: "Preço não confirmado: a página da Amazon bloqueou a leitura automática em 04/11/2026; veja o valor atual no botão de compra",
+    price: "R$ 390,00, verificado em 31/12/2026",
     bestFor: "Estudantes e professores de história, diplomatas, pesquisadores e leitores que querem a obra de referência sobre a corte no Brasil.",
-    url: "https://www.amazon.com.br/s?k=9788574751238&tag=politicadiaria-20",
+    url: "https://www.amazon.com.br/dp/9728855478?tag=politicadiaria-20",
     affiliate: true,
     ctaLabel: "Ver D. João VI no Brasil na Amazon",
     productImage: {
-      url: "https://covers.openlibrary.org/b/isbn/9788574751238-L.jpg",
-      alt: "Capa do livro D. João VI no Brasil, de Oliveira Lima, edição Topbooks, com prefácio de Wilson Martins",
-      asin: "8574751235",
-      width: 346,
-      height: 500,
-      source: "openlibrary",
-      verifiedAt: "2026-11-04",
+      url: "https://m.media-amazon.com/images/I/316feqi-hjL._SL500_.jpg",
+      alt: "Capa do livro D. João VI no Brasil, de Oliveira Lima, edição ACD Editores 2009",
+      asin: "9728855478",
+      width: 250,
+      height: 369,
+      source: "amazon",
+      verifiedAt: "2027-01-01",
     },
   },
   content: `
@@ -79,16 +79,16 @@ export const article: Article = {
     <p>A mesma fonte registra que o Senado barrou, em 1913, a indicação dele para chefiar a legação em Londres, com menção às suas posições monarquistas. Depois de se aposentar, Lima se instalou em Washington e doou sua biblioteca à Universidade Católica da América. Dado esse percurso, o autor escreveu como observador próximo do tema e com preferências próprias, o que vale registrar sem carimbar nem a obra nem o autor.</p>
 
     <h2>O que o livro faz bem</h2>
-    <p><strong>Reúne o período numa narrativa só.</strong> Poucos livros acompanham os treze anos da corte no Rio com a atenção à correspondência diplomática e às decisões de governo que esta obra tem. É o tipo de texto a que historiadores posteriores voltam, e por isso a edição da Topbooks traz prefácio de Wilson Martins, como mostra a capa.</p>
+    <p><strong>Reúne o período numa narrativa só.</strong> Poucos livros acompanham os treze anos da corte no Rio com a atenção à correspondência diplomática e às decisões de governo que esta obra tem. É o tipo de texto a que historiadores posteriores voltam.</p>
     <p><strong>Liga a corte ao Estado que vem depois.</strong> O leitor interessado em entender de onde vêm a centralização, a burocracia e o peso da capital encontra aqui os primeiros passos. A relação com a leitura sobre a formação do poder no país é direta, e dialoga com <a href="/artigos/os-donos-do-poder-faoro-resenha">Os Donos do Poder</a>, de Raymond Faoro, e <a href="/artigos/raizes-do-brasil-sergio-buarque">Raízes do Brasil</a>, de Sérgio Buarque de Holanda.</p>
     <p><strong>Tem a visão de um diplomata.</strong> A formação do autor aparece na atenção ao jogo entre Portugal, Inglaterra e as demais potências, assunto que também rende a biografia de outro diplomata do Império, <a href="/artigos/juca-paranhos-barao-do-rio-branco-villafane-companhia-das-letras">Juca Paranhos, o Barão do Rio Branco</a>.</p>
 
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/s?k=9788574751238&tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver D. João VI no Brasil na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/9728855478?tag=politicadiaria-20" rel="sponsored noopener noreferrer" target="_blank">Ver D. João VI no Brasil na Amazon ↗</a>
     </div>
 
     <h2>Limites e críticas feitas à obra</h2>
-    <p>A primeira ressalva é de leitura. O livro tem 792 páginas na edição da Topbooks, e a linguagem é a de um historiador do início do século XX, com períodos longos e referências que hoje pedem notas. Para estudantes, isso significa uma entrada mais difícil do que a de livros de divulgação recentes.</p>
+    <p>A primeira ressalva é de leitura. O livro tem 758 páginas na edição da ACD Editores, e a linguagem é a de um historiador do início do século XX, com períodos longos e referências que hoje pedem notas. Para estudantes, isso significa uma entrada mais difícil do que a de livros de divulgação recentes.</p>
     <p>A segunda é de recorte. A obra se concentra na corte, nos ministérios e na diplomacia, e é menos atenta a escravizados, trabalhadores livres e camadas populares do Rio e das províncias, que a historiografia posterior passou a estudar com mais ênfase. A obra também reflete as convicções de um autor monarquista, e o leitor deve lê-la como o retrato que um observador do Império fez do período.</p>
     <p>A terceira é de atualização. Pesquisas desde 1908 trouxeram novos documentos e novos olhares sobre a transferência da corte, e muitos pontos foram revistos. Livros recentes de divulgação, como <a href="/artigos/1808-laurentino-gomes-planeta">1808</a>, de Laurentino Gomes, atualizam a narrativa para o grande público, e o leitor que quer comparar deve ler as duas obras com a mesma régua.</p>
 
@@ -102,8 +102,7 @@ export const article: Article = {
     <p>Não serve a quem quer um resumo de poucas páginas ou uma leitura de entretenimento. Para o mesmo país em outro momento, <a href="/artigos/d-pedro-ii-jose-murilo-de-carvalho-companhia-das-letras">D. Pedro II</a>, de José Murilo de Carvalho, é um caminho mais leve, e <a href="/artigos/o-abolicionismo-joaquim-nabuco-best-seller">O Abolicionismo</a>, de Joaquim Nabuco, complementa o quadro do Império.</p>
 
     <h2>Edição indicada e preço</h2>
-    <p>A edição conferida é a da Topbooks, de 2006 (registro da Open Library), com 792 páginas, prefácio de Wilson Martins e ISBN 978-85-7475-123-8 (ISBN-10 8574751235). A foto vem da Open Library, que registra a capa dessa edição, conferida visualmente pela redação, e que indica tratar-se da quarta edição.</p>
-    <p>A página da Amazon Brasil bloqueou a leitura automática na consulta de 04/11/2026, e por isso o preço não foi confirmado e o botão de compra usa a busca pelo ISBN-13. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
+    <p>A edição indicada é a da ACD Editores, publicada em Portugal em março de 2009, com 758 páginas e ISBN 978-972-8855-47-5, conforme a <a href="https://www.bertrand.pt/livro/d-joao-vi-no-brasil-oliveira-lima/1499000" rel="noopener noreferrer nofollow" target="_blank">ficha da Livraria Bertrand</a>. Por ser uma edição portuguesa, confira o prazo de entrega. Em 31/12/2026, a Amazon Brasil listava o livro por R$ 390,00. Preços mudam; confira o valor atual antes de comprar. A compra pelo link gera comissão para o site, sem custo extra ao leitor.</p>
 
     <h3>Livros para ler depois</h3>
     <p>Para seguir no século XIX brasileiro, vale conferir <a href="/artigos/maua-empresario-do-imperio-jorge-caldeira-companhia-das-letras">Mauá: Empresário do Império</a>, e a <a href="/reviews">lista completa de resenhas</a>.</p>
@@ -126,8 +125,8 @@ export const article: Article = {
       answer: "Manuel de Oliveira Lima (1867-1928) foi diplomata, historiador e jornalista pernambucano, membro fundador da Academia Brasileira de Letras. Serviu em vários países e, depois de se aposentar, viveu em Washington e doou sua biblioteca à Universidade Católica da América.",
     },
     {
-      question: "Quantas páginas tem a edição da Topbooks?",
-      answer: "A edição da Topbooks, registrada pela Open Library com data de 2006, tem 792 páginas, prefácio de Wilson Martins e ISBN 978-85-7475-123-8. É um volume extenso, que costuma ser lido por partes, conforme o interesse do leitor.",
+      question: "Quantas páginas tem a edição da ACD Editores?",
+      answer: "A edição da ACD Editores, publicada em Portugal em março de 2009, tem 758 páginas e ISBN 978-972-8855-47-5, segundo a ficha da Livraria Bertrand. É um volume extenso, que costuma ser lido por partes, conforme o interesse do leitor.",
     },
     {
       question: "O livro tem críticas?",
