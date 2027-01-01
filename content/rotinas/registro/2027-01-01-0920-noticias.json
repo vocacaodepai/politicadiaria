@@ -1,0 +1,10 @@
+{
+  "rotina": "noticias",
+  "inicio": "2027-01-01T09:20:18-03:00",
+  "fim": "2027-01-01T09:35:00-03:00",
+  "branch": "claude/pd-noticias-20270101-0920",
+  "publicou": ["salario-minimo-2027-r-1743", "lei-15623-sancao-diretrizes-orcamentarias"],
+  "descartou": [],
+  "bloqueios": [{ "host": "www.in.gov.br", "erro": "http-403" }],
+  "pr": null
+}
